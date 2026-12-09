@@ -44,10 +44,10 @@ def make_fig6_mediation_capability(econ_dir: Path, out_path: Path) -> None:
     ax0.set_title("A. Empirical Theory of Change: Full Institutional Mediation from Open Tool Adoption to Capital & Cycling Uptake", pad=8)
 
     boxes = [
-        (2, 11, 20, 15, "#e0f2fe", "#0284c7", "1. Open Planning Tool\n(PCT Depth 0–4 &\nTool Ecosystem)", "63/76 LTAs adopt PCT\n(58 at Depth 3–4)"),
-        (28, 11, 20, 15, "#dbeafe", "#1d4ed8", "2. Local Institutional\nCapability\n(ATE Rating 2025)", "7/8 YoY upgrades\nin PCT adopters"),
-        (54, 11, 20, 15, "#ccfbf1", "#0f766e", "3. Per-Capita Capital\nInvestment\n(£/cap ATF & 2026–30)", "£914m aligned;\n2.21× per ATE level"),
-        (80, 11, 18.5, 15, "#fef3c7", "#d97706", "4. Physical Delivery &\nCycling Uptake\n(DfT AADF 2015–25)", "18 built schemes;\n+9.2 idx pts (Top 1/3)"),
+        (2, 11, 20, 15, "#e0f2fe", "#0284c7", "1. Open Planning Tool\n(PCT Depth 0–4 &\nTool Ecosystem)", "73/78 LTAs adopt PCT\n(65 at Depth 3–4)"),
+        (28, 11, 20, 15, "#dbeafe", "#1d4ed8", "2. Local Institutional\nCapability\n(ATE Rating 2025)", "8/8 (100%) upgrades\nin PCT adopters"),
+        (54, 11, 20, 15, "#ccfbf1", "#0f766e", "3. Per-Capita Capital\nInvestment\n(£/cap ATF & 2026–30)", "£914m aligned;\n2.26× per ATE level"),
+        (80, 11, 18.5, 15, "#fef3c7", "#d97706", "4. Physical Delivery &\nCycling Uptake\n(DfT AADF 2015–25)", "37 built schemes (88 km);\n+9.2 idx pts (Top 1/3)"),
     ]
     for x, y, w, h, fc, ec, title, sub in boxes:
         rect = mpatches.FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.6,rounding_size=1.5", facecolor=fc, edgecolor=ec, linewidth=1.8)
@@ -58,10 +58,10 @@ def make_fig6_mediation_capability(econ_dir: Path, out_path: Path) -> None:
     # Arrows between boxes
     arrow_kw = dict(arrowstyle="-|>,head_length=0.6,head_width=0.35", lw=2.0, color="#0f172a")
     ax0.annotate("", xy=(27.6, 18.5), xytext=(22.4, 18.5), arrowprops=arrow_kw)
-    ax0.text(25.0, 26.8, f"Path a = +{med['path_a_pct_to_ate']:.3f}\nTools ρ = +0.289*\n(p = 0.012)", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color="#1d4ed8")
+    ax0.text(25.0, 26.8, f"Path a = +{med['path_a_pct_to_ate']:.3f}\nDepth β = +0.164* (p=0.021)\nTools ρ = +0.315** (p=0.005)", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color="#1d4ed8")
 
     ax0.annotate("", xy=(53.6, 18.5), xytext=(48.4, 18.5), arrowprops=arrow_kw)
-    ax0.text(51.0, 26.8, f"Path b = +{med['path_b_ate_to_log_fut_pc']:.3f}***\nR² = 0.874, p < 10⁻⁶\n(2.21× £/cap per level)", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color="#0f766e")
+    ax0.text(51.0, 26.8, f"Path b = +{med['path_b_ate_to_log_fut_pc']:.3f}***\nR² = 0.873, p < 10⁻⁶\n(2.26× £/cap per level)", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color="#0f766e")
 
     ax0.annotate("", xy=(79.6, 18.5), xytext=(74.4, 18.5), arrowprops=arrow_kw)
     ax0.text(77.0, 26.8, f"Path d = +{c_mod['coef']:.3f}*\n(HC3 p = {c_mod['p']:.3f})\n21–25 ρ = +0.317**", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color="#b45309")
@@ -76,7 +76,7 @@ def make_fig6_mediation_capability(econ_dir: Path, out_path: Path) -> None:
     ax0.text(
         38.0,
         2.3,
-        f"Direct path c' = {med['direct_effect_c_prime']:.3f} (p = 0.41, n.s.)  |  Bootstrap Indirect (a×b) = +{med['indirect_effect_ab']:.3f}* (95% CI [{med['indirect_ci95'][0]:.3f}, {med['indirect_ci95'][1]:.3f}], p = {med['indirect_boot_p']:.3f} → +8.4%/step)",
+        f"Direct path c' = {med['direct_effect_c_prime']:.3f} (p = 0.41, n.s.)  |  Bootstrap Indirect (a×b) = +{med['indirect_effect_ab']:.3f}* (95% CI [{med['indirect_ci95'][0]:.3f}, {med['indirect_ci95'][1]:.3f}], p = {med['indirect_boot_p']:.3f} → +12.9%/step)",
         ha="center",
         va="center",
         fontsize=8.3,
@@ -268,10 +268,12 @@ def make_fig8_investment_and_measurement(econ_dir: Path, out_path: Path) -> None
     did_pct = float(did_sum["within_lta_fe_pct_lift"])
     items = [
         ("Coventry Binley Cycleway\n(Dedicated VivaCity AI Sensors)", 125.0, "#0f766e"),
+        ("Gloucestershire B4063 Spine\n(Dedicated Cycle Counters, Mar 2026)", 100.0, "#0f766e"),
         ("Bennerley Viaduct Greenway\n(DfT AADF Recounted Site)", 82.5, "#0ea5e9"),
+        ("Greater Manchester Chorlton\n(TfGM Dedicated Corridor Counters)", 62.0, "#0f766e"),
         ("Solihull Blossomfield Rd\n(Dedicated Corridor Counters)", 41.0, "#0f766e"),
+        (f"{n_did_schemes} Built Corridors (235 sites)\n(Within-LTA Motor-Road AADF DiD)", did_pct, "#f59e0b" if did_pct >= 0 else "#dc2626"),
         ("Coventry Binley Corridor\n(Adjacent Motor-Road DfT AADF)", -5.6, "#ef4444"),
-        (f"{n_did_schemes} Built Segregated Corridors\n(Within-LTA Motor-Road AADF DiD)", did_pct, "#dc2626"),
     ]
     labels = [x[0] for x in items][::-1]
     vals = [x[1] for x in items][::-1]

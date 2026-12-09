@@ -453,21 +453,35 @@ def run_aggregation(
     else:
         tool_summary = pd.DataFrame()
 
-    # Roll up to all 74 canonical English LTAs
+    # Roll up to all 78 canonical English LTAs (supporting multi-LTA joint LCWIPs like Fylde Coast -> Blackpool + Lancashire, WECA -> WECA + North Somerset)
+    joint_lta_map = {
+        "leg_0137": ["Lancashire", "Blackpool"],
+        "leg_0072": ["West of England Combined Authority", "North Somerset"],
+        "leg_0079": ["West of England Combined Authority", "North Somerset"],
+        "bf_0057_west-of-england-combined": ["West of England Combined Authority", "North Somerset"],
+        "bf_0058_west-of-england-combined": ["West of England Combined Authority", "North Somerset"],
+    }
     lcwip_types = {"main_lcwip", "lcwip_technical_appendix", "lcwip_summary_or_consultation"}
     lta_stats = []
     for _, lrow in lta_df.iterrows():
         lname = lrow["lta_name"]
-        sub_all = docs_df[docs_df["lta_name"] == lname] if not docs_df.empty else pd.DataFrame()
+        joint_ids = [did for did, targets in joint_lta_map.items() if lname in targets]
+        if not docs_df.empty:
+            sub_all = docs_df[(docs_df["lta_name"] == lname) | (docs_df["doc_id"].isin(joint_ids))]
+        else:
+            sub_all = pd.DataFrame()
         sub_lcwip = sub_all[sub_all["doc_type"].isin(lcwip_types)] if not sub_all.empty else pd.DataFrame()
         sub_main = sub_all[sub_all["doc_type"] == "main_lcwip"] if not sub_all.empty else pd.DataFrame()
 
-        active = sub_lcwip if not sub_lcwip.empty else sub_all
-        has_doc = not active.empty
-        mentions_pct = bool(active["mentions_pct"].any()) if has_doc else None
-        max_depth = int(active["pct_usage_depth"].max()) if has_doc else None
-        pct_prio = bool(active["pct_in_prioritisation"].fillna(False).any()) if has_doc else None
+        # Report BOTH strict LCWIP-family metrics AND all-policy-document metrics (prevents glossy summary brochures from hiding technical strategy/business-case PCT evidence!)
+        has_doc = not sub_all.empty
+        mentions_pct_all = bool(sub_all["mentions_pct"].any()) if has_doc else None
+        mentions_pct_lcwip = bool(sub_lcwip["mentions_pct"].any()) if not sub_lcwip.empty else None
+        max_depth_all = int(sub_all["pct_usage_depth"].max()) if has_doc else None
+        max_depth_lcwip = int(sub_lcwip["pct_usage_depth"].max()) if not sub_lcwip.empty else None
+        pct_prio = bool(sub_all["pct_in_prioritisation"].fillna(False).any()) if has_doc else None
 
+        active = sub_all
         scenarios = sorted(
             {
                 s.strip()
@@ -493,8 +507,10 @@ def run_aggregation(
                 "n_lcwip_docs": len(sub_lcwip),
                 "n_main_lcwips": len(sub_main),
                 "has_lcwip_evidence": len(sub_lcwip) > 0,
-                "mentions_pct": mentions_pct,
-                "max_pct_depth": max_depth,
+                "mentions_pct": mentions_pct_all,
+                "mentions_pct_lcwip_only": mentions_pct_lcwip,
+                "max_pct_depth": max_depth_all,
+                "max_pct_depth_lcwip_only": max_depth_lcwip,
                 "pct_in_prioritisation": pct_prio,
                 "pct_scenarios": "; ".join(scenarios),
                 "n_distinct_other_tools": len(tools_u),

@@ -43,8 +43,13 @@ pipeline/data/lcwip.db*
 !pipeline/benchmarks/*.json
 !pipeline/data/backfill_urls.json
 !pipeline/data/backfill_urls.csv
+!pipeline/data/backfill_round2_urls.json
+!pipeline/data/backfill_round2_urls.csv
 !pipeline/data/verified_built_schemes.json
 !pipeline/data/verified_built_schemes.csv
+!pipeline/data/verified_built_schemes_round2.json
+!pipeline/data/verified_built_schemes_round2.csv
+!pipeline/data/wider_policy_evidence.csv
 !pipeline/data/exports/*.csv
 !pipeline/data/exports/*.json
 !pipeline/data/econometrics/*.csv
