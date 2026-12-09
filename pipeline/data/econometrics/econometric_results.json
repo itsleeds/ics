@@ -1,0 +1,1497 @@
+{
+  "data_coverage": {
+    "n_canonical_ltas": 78,
+    "england_pop_2025_sum": 58834812,
+    "n_ltas_with_pop": 78,
+    "n_ltas_with_ate_2025": 77,
+    "n_ate_raw_rows_parsed": 80,
+    "n_ltas_with_dft_aadf": 78,
+    "n_ltas_with_als_cw0302": 43
+  },
+  "analysis1_capability": {
+    "spearman_pct_depth_vs_ate2025": {
+      "rho": 0.26,
+      "p": 0.0224
+    },
+    "spearman_tools_count_vs_ate2025": {
+      "rho": 0.315,
+      "p": 0.0052
+    },
+    "spearman_pct_depth_vs_ate_change": {
+      "rho": 0.242,
+      "p": 0.034
+    },
+    "upgrades_24_25": {
+      "pct_adopters_upgraded": "8/72 (11.1%)",
+      "non_pct_upgraded": "0/5 (0.0%)",
+      "fisher_exact_p": 1.0,
+      "only_downgrade": "Tees Valley Combined Authority (2->1, PCT depth=0)"
+    },
+    "by_pct_depth": [
+      {
+        "pct_depth": 0.0,
+        "n_ltas": 5,
+        "mean_ate_2025": 1.2,
+        "pct_level_2_or_3": 20.0,
+        "pct_level_3": 0.0,
+        "n_upgraded": 0.0,
+        "mean_hist_pc": 8.6,
+        "mean_fut_pc": 7.97,
+        "median_fut_pc": 5.98
+      },
+      {
+        "pct_depth": 1.0,
+        "n_ltas": 4,
+        "mean_ate_2025": 1.25,
+        "pct_level_2_or_3": 25.0,
+        "pct_level_3": 0.0,
+        "n_upgraded": 0.0,
+        "mean_hist_pc": 16.87,
+        "mean_fut_pc": 8.21,
+        "median_fut_pc": 5.94
+      },
+      {
+        "pct_depth": 2.0,
+        "n_ltas": 4,
+        "mean_ate_2025": 1.25,
+        "pct_level_2_or_3": 25.0,
+        "pct_level_3": 0.0,
+        "n_upgraded": 0.0,
+        "mean_hist_pc": 6.22,
+        "mean_fut_pc": 22.06,
+        "median_fut_pc": 10.74
+      },
+      {
+        "pct_depth": 3.0,
+        "n_ltas": 34,
+        "mean_ate_2025": 1.65,
+        "pct_level_2_or_3": 52.9,
+        "pct_level_3": 11.8,
+        "n_upgraded": 3.0,
+        "mean_hist_pc": 12.14,
+        "mean_fut_pc": 11.14,
+        "median_fut_pc": 11.73
+      },
+      {
+        "pct_depth": 4.0,
+        "n_ltas": 30,
+        "mean_ate_2025": 1.83,
+        "pct_level_2_or_3": 60.0,
+        "pct_level_3": 23.3,
+        "n_upgraded": 5.0,
+        "mean_hist_pc": 10.95,
+        "mean_fut_pc": 12.38,
+        "median_fut_pc": 11.9
+      }
+    ],
+    "ols_ate2025": {
+      "label": "OLS: ATE Capability Rating 2025",
+      "n": 77,
+      "r2": 0.4188,
+      "adj_r2": 0.369,
+      "f_p": 0.0,
+      "terms": {
+        "Intercept": {
+          "coef": -1.6183,
+          "se_hc3": 4.0421,
+          "t": -0.4,
+          "p": 0.6889,
+          "ci_low": -9.5405,
+          "ci_high": 6.304
+        },
+        "C(lta_tier)[T.County / Rural Unitary]": {
+          "coef": -0.601,
+          "se_hc3": 0.3377,
+          "t": -1.78,
+          "p": 0.0751,
+          "ci_low": -1.2629,
+          "ci_high": 0.0608
+        },
+        "C(lta_tier)[T.Urban Unitary]": {
+          "coef": -0.5837,
+          "se_hc3": 0.5913,
+          "t": -0.987,
+          "p": 0.3236,
+          "ci_low": -1.7427,
+          "ci_high": 0.5753
+        },
+        "pct_depth": {
+          "coef": 0.1639,
+          "se_hc3": 0.0708,
+          "t": 2.314,
+          "p": 0.0207,
+          "ci_low": 0.0251,
+          "ci_high": 0.3027
+        },
+        "n_distinct_other_tools": {
+          "coef": 0.002,
+          "se_hc3": 0.0028,
+          "t": 0.712,
+          "p": 0.4765,
+          "ci_low": -0.0035,
+          "ci_high": 0.0076
+        },
+        "log_pop": {
+          "coef": 0.2204,
+          "se_hc3": 0.293,
+          "t": 0.752,
+          "p": 0.4518,
+          "ci_low": -0.3538,
+          "ci_high": 0.7947
+        },
+        "log_density": {
+          "coef": 0.0521,
+          "se_hc3": 0.064,
+          "t": 0.813,
+          "p": 0.416,
+          "ci_low": -0.0734,
+          "ci_high": 0.1776
+        }
+      }
+    }
+  },
+  "analysis2_per_capita_funding": {
+    "spearman_ate2025_vs_future_pc": {
+      "rho": 0.789,
+      "p": 0.0
+    },
+    "spearman_ate2025_vs_hist_pc": {
+      "rho": 0.613,
+      "p": 0.0
+    },
+    "spearman_pct_depth_vs_future_pc": {
+      "rho": 0.181,
+      "p": 0.1185
+    },
+    "by_ate_rating_2025": [
+      {
+        "ate_rating_2025": 1.0,
+        "n_ltas": 38,
+        "mean_pct_depth": 2.76,
+        "pct_adopter_share": 89.5,
+        "mean_hist_pc": 8.64,
+        "median_hist_pc": 5.07,
+        "mean_fut_pc": 7.41,
+        "median_fut_pc": 5.98,
+        "mean_dft_chg_1719_2325": -6.96,
+        "median_dft_chg_1719_2325": -9.25,
+        "mean_als_travel_2023": 8.61
+      },
+      {
+        "ate_rating_2025": 2.0,
+        "n_ltas": 28,
+        "mean_pct_depth": 3.18,
+        "pct_adopter_share": 96.4,
+        "mean_hist_pc": 12.24,
+        "median_hist_pc": 9.53,
+        "mean_fut_pc": 15.16,
+        "median_fut_pc": 15.69,
+        "mean_dft_chg_1719_2325": -7.76,
+        "median_dft_chg_1719_2325": -8.09,
+        "mean_als_travel_2023": 6.28
+      },
+      {
+        "ate_rating_2025": 3.0,
+        "n_ltas": 10,
+        "mean_pct_depth": 3.6,
+        "pct_adopter_share": 100.0,
+        "mean_hist_pc": 19.04,
+        "median_hist_pc": 19.22,
+        "mean_fut_pc": 19.25,
+        "median_fut_pc": 19.1,
+        "mean_dft_chg_1719_2325": -5.79,
+        "median_dft_chg_1719_2325": -4.53,
+        "mean_als_travel_2023": 9.12
+      }
+    ],
+    "ols_future_pc_reduced": {
+      "label": "OLS: log(1 + Future 4yr \u00a3/cap) ~ PCT Depth + Controls",
+      "n": 76,
+      "r2": 0.0694,
+      "adj_r2": 0.0029,
+      "f_p": 0.31046,
+      "terms": {
+        "Intercept": {
+          "coef": 3.5918,
+          "se_hc3": 6.5612,
+          "t": 0.547,
+          "p": 0.5841,
+          "ci_low": -9.2679,
+          "ci_high": 16.4516
+        },
+        "C(lta_tier)[T.County / Rural Unitary]": {
+          "coef": -0.0065,
+          "se_hc3": 0.3803,
+          "t": -0.017,
+          "p": 0.9864,
+          "ci_low": -0.7519,
+          "ci_high": 0.7389
+        },
+        "C(lta_tier)[T.Urban Unitary]": {
+          "coef": -0.3703,
+          "se_hc3": 0.9071,
+          "t": -0.408,
+          "p": 0.6831,
+          "ci_low": -2.1482,
+          "ci_high": 1.4075
+        },
+        "pct_depth": {
+          "coef": 0.084,
+          "se_hc3": 0.0515,
+          "t": 1.63,
+          "p": 0.1031,
+          "ci_low": -0.017,
+          "ci_high": 0.1849
+        },
+        "log_pop": {
+          "coef": -0.1139,
+          "se_hc3": 0.4644,
+          "t": -0.245,
+          "p": 0.8063,
+          "ci_low": -1.0242,
+          "ci_high": 0.7964
+        },
+        "log_density": {
+          "coef": 0.0361,
+          "se_hc3": 0.064,
+          "t": 0.564,
+          "p": 0.5727,
+          "ci_low": -0.0894,
+          "ci_high": 0.1616
+        }
+      }
+    },
+    "ols_future_pc_mediated": {
+      "label": "OLS: log(1 + Future 4yr \u00a3/cap) ~ PCT Depth + ATE Rating + Tools + Controls",
+      "n": 76,
+      "r2": 0.8731,
+      "adj_r2": 0.86,
+      "f_p": 0.0,
+      "terms": {
+        "Intercept": {
+          "coef": 4.9243,
+          "se_hc3": 3.6035,
+          "t": 1.367,
+          "p": 0.1718,
+          "ci_low": -2.1386,
+          "ci_high": 11.9871
+        },
+        "C(lta_tier)[T.County / Rural Unitary]": {
+          "coef": 0.5096,
+          "se_hc3": 0.1788,
+          "t": 2.85,
+          "p": 0.0044,
+          "ci_low": 0.1591,
+          "ci_high": 0.86
+        },
+        "C(lta_tier)[T.Urban Unitary]": {
+          "coef": 0.1931,
+          "se_hc3": 0.4149,
+          "t": 0.466,
+          "p": 0.6416,
+          "ci_low": -0.62,
+          "ci_high": 1.0063
+        },
+        "pct_depth": {
+          "coef": -0.0266,
+          "se_hc3": 0.023,
+          "t": -1.153,
+          "p": 0.249,
+          "ci_low": -0.0717,
+          "ci_high": 0.0186
+        },
+        "ate_rating_2025": {
+          "coef": 0.8145,
+          "se_hc3": 0.0776,
+          "t": 10.495,
+          "p": 0.0,
+          "ci_low": 0.6624,
+          "ci_high": 0.9666
+        },
+        "n_distinct_other_tools": {
+          "coef": 0.0014,
+          "se_hc3": 0.0015,
+          "t": 0.975,
+          "p": 0.3297,
+          "ci_low": -0.0014,
+          "ci_high": 0.0043
+        },
+        "log_pop": {
+          "coef": -0.3143,
+          "se_hc3": 0.2708,
+          "t": -1.161,
+          "p": 0.2458,
+          "ci_low": -0.845,
+          "ci_high": 0.2164
+        },
+        "log_density": {
+          "coef": -0.0097,
+          "se_hc3": 0.022,
+          "t": -0.44,
+          "p": 0.6601,
+          "ci_low": -0.0527,
+          "ci_high": 0.0334
+        }
+      }
+    },
+    "ols_hist_pc_reduced": {
+      "label": "OLS: log(1 + Hist ATF \u00a3/cap) ~ PCT Depth + Early LCWIP + Controls",
+      "n": 71,
+      "r2": 0.3298,
+      "adj_r2": 0.267,
+      "f_p": 0.0,
+      "terms": {
+        "Intercept": {
+          "coef": 0.5865,
+          "se_hc3": 1.7765,
+          "t": 0.33,
+          "p": 0.7413,
+          "ci_low": -2.8953,
+          "ci_high": 4.0683
+        },
+        "C(lta_tier)[T.County / Rural Unitary]": {
+          "coef": -0.2846,
+          "se_hc3": 0.1938,
+          "t": -1.468,
+          "p": 0.1421,
+          "ci_low": -0.6645,
+          "ci_high": 0.0953
+        },
+        "C(lta_tier)[T.Urban Unitary]": {
+          "coef": -0.7038,
+          "se_hc3": 0.2943,
+          "t": -2.392,
+          "p": 0.0168,
+          "ci_low": -1.2805,
+          "ci_high": -0.127
+        },
+        "pct_depth": {
+          "coef": 0.0209,
+          "se_hc3": 0.0741,
+          "t": 0.282,
+          "p": 0.778,
+          "ci_low": -0.1244,
+          "ci_high": 0.1661
+        },
+        "early_lcwip_2018_2021": {
+          "coef": 0.1268,
+          "se_hc3": 0.1588,
+          "t": 0.798,
+          "p": 0.4246,
+          "ci_low": -0.1844,
+          "ci_high": 0.438
+        },
+        "log_pop": {
+          "coef": 0.0089,
+          "se_hc3": 0.1377,
+          "t": 0.064,
+          "p": 0.9486,
+          "ci_low": -0.261,
+          "ci_high": 0.2788
+        },
+        "log_density": {
+          "coef": 0.2986,
+          "se_hc3": 0.0825,
+          "t": 3.617,
+          "p": 0.0003,
+          "ci_low": 0.1368,
+          "ci_high": 0.4604
+        }
+      }
+    },
+    "ols_hist_pc_mediated": {
+      "label": "OLS: log(1 + Hist ATF \u00a3/cap) ~ PCT Depth + Early LCWIP + ATE Rating + Controls",
+      "n": 71,
+      "r2": 0.4812,
+      "adj_r2": 0.4236,
+      "f_p": 0.0,
+      "terms": {
+        "Intercept": {
+          "coef": 1.2164,
+          "se_hc3": 1.1284,
+          "t": 1.078,
+          "p": 0.281,
+          "ci_low": -0.9952,
+          "ci_high": 3.4279
+        },
+        "C(lta_tier)[T.County / Rural Unitary]": {
+          "coef": 0.0391,
+          "se_hc3": 0.2248,
+          "t": 0.174,
+          "p": 0.8618,
+          "ci_low": -0.4014,
+          "ci_high": 0.4797
+        },
+        "C(lta_tier)[T.Urban Unitary]": {
+          "coef": -0.3425,
+          "se_hc3": 0.2553,
+          "t": -1.342,
+          "p": 0.1797,
+          "ci_low": -0.8428,
+          "ci_high": 0.1578
+        },
+        "pct_depth": {
+          "coef": -0.0551,
+          "se_hc3": 0.0657,
+          "t": -0.839,
+          "p": 0.4017,
+          "ci_low": -0.1839,
+          "ci_high": 0.0737
+        },
+        "early_lcwip_2018_2021": {
+          "coef": 0.1732,
+          "se_hc3": 0.1429,
+          "t": 1.212,
+          "p": 0.2255,
+          "ci_low": -0.1068,
+          "ci_high": 0.4532
+        },
+        "ate_rating_2025": {
+          "coef": 0.4997,
+          "se_hc3": 0.1195,
+          "t": 4.182,
+          "p": 0.0,
+          "ci_low": 0.2655,
+          "ci_high": 0.7338
+        },
+        "log_pop": {
+          "coef": -0.1032,
+          "se_hc3": 0.0995,
+          "t": -1.037,
+          "p": 0.2998,
+          "ci_low": -0.2983,
+          "ci_high": 0.0919
+        },
+        "log_density": {
+          "coef": 0.2837,
+          "se_hc3": 0.0785,
+          "t": 3.616,
+          "p": 0.0003,
+          "ci_low": 0.1299,
+          "ci_high": 0.4375
+        }
+      }
+    },
+    "bootstrap_mediation_pct_ate_future_pc": {
+      "n": 76,
+      "resamples": 5000,
+      "path_a_pct_to_ate": 0.1478,
+      "path_b_ate_to_log_fut_pc": 0.8238,
+      "indirect_effect_ab": 0.1217,
+      "indirect_ci95": [
+        0.021,
+        0.2127
+      ],
+      "indirect_boot_p": 0.0176,
+      "direct_effect_c_prime": -0.0378,
+      "total_effect_c": 0.084,
+      "pct_lift_per_depth_step_via_ate": 12.94
+    }
+  },
+  "analysis3_counted_only_robustness": {
+    "label": "OLS Robustness: log(DfT Physically Counted-Only Cycles 2023-25 / 2017-19)",
+    "n": 70,
+    "r2": 0.1206,
+    "adj_r2": 0.0214,
+    "f_p": 0.24018,
+    "terms": {
+      "Intercept": {
+        "coef": 0.2956,
+        "se_hc3": 0.183,
+        "t": 1.615,
+        "p": 0.1063,
+        "ci_low": -0.0631,
+        "ci_high": 0.6544
+      },
+      "C(lta_tier)[T.County / Rural Unitary]": {
+        "coef": -0.0745,
+        "se_hc3": 0.06,
+        "t": -1.243,
+        "p": 0.214,
+        "ci_low": -0.192,
+        "ci_high": 0.043
+      },
+      "C(lta_tier)[T.Urban Unitary]": {
+        "coef": -0.0258,
+        "se_hc3": 0.0649,
+        "t": -0.397,
+        "p": 0.6916,
+        "ci_low": -0.153,
+        "ci_high": 0.1015
+      },
+      "pct_depth": {
+        "coef": 0.0025,
+        "se_hc3": 0.0207,
+        "t": 0.121,
+        "p": 0.9038,
+        "ci_low": -0.0381,
+        "ci_high": 0.0431
+      },
+      "ate_rating_2025": {
+        "coef": -0.0301,
+        "se_hc3": 0.0404,
+        "t": -0.745,
+        "p": 0.4562,
+        "ci_low": -0.1093,
+        "ci_high": 0.0491
+      },
+      "log_hist_pc": {
+        "coef": 0.0869,
+        "se_hc3": 0.0453,
+        "t": 1.92,
+        "p": 0.0549,
+        "ci_low": -0.0018,
+        "ci_high": 0.1756
+      },
+      "log_base_cyc": {
+        "coef": -0.0703,
+        "se_hc3": 0.0511,
+        "t": -1.376,
+        "p": 0.1689,
+        "ci_low": -0.1704,
+        "ci_high": 0.0299
+      },
+      "log_density": {
+        "coef": -0.0284,
+        "se_hc3": 0.0326,
+        "t": -0.87,
+        "p": 0.3842,
+        "ci_low": -0.0923,
+        "ci_high": 0.0356
+      }
+    }
+  },
+  "analysis3_cycling_uptake": {
+    "spearman_matrix": {
+      "pct_depth__vs__dft_cycle_pct_chg_1719_2325": {
+        "rho": 0.061,
+        "p": 0.599,
+        "n": 77
+      },
+      "pct_depth__vs__dft_cycle_pct_chg_19_25": {
+        "rho": -0.037,
+        "p": 0.7513,
+        "n": 77
+      },
+      "pct_depth__vs__dft_cycle_pct_chg_21_25": {
+        "rho": -0.152,
+        "p": 0.186,
+        "n": 77
+      },
+      "pct_depth__vs__als_travel_1wk_2023": {
+        "rho": -0.062,
+        "p": 0.697,
+        "n": 42
+      },
+      "pct_depth__vs__als_travel_chg_17_23_pp": {
+        "rho": -0.048,
+        "p": 0.7798,
+        "n": 37
+      },
+      "ate_rating_2025__vs__dft_cycle_pct_chg_1719_2325": {
+        "rho": 0.077,
+        "p": 0.5037,
+        "n": 77
+      },
+      "ate_rating_2025__vs__dft_cycle_pct_chg_19_25": {
+        "rho": 0.088,
+        "p": 0.4459,
+        "n": 77
+      },
+      "ate_rating_2025__vs__dft_cycle_pct_chg_21_25": {
+        "rho": 0.189,
+        "p": 0.1,
+        "n": 77
+      },
+      "ate_rating_2025__vs__als_travel_1wk_2023": {
+        "rho": 0.039,
+        "p": 0.8069,
+        "n": 42
+      },
+      "ate_rating_2025__vs__als_travel_chg_17_23_pp": {
+        "rho": -0.001,
+        "p": 0.9932,
+        "n": 37
+      },
+      "atf_hist_per_capita__vs__dft_cycle_pct_chg_1719_2325": {
+        "rho": 0.136,
+        "p": 0.2565,
+        "n": 71
+      },
+      "atf_hist_per_capita__vs__dft_cycle_pct_chg_19_25": {
+        "rho": 0.086,
+        "p": 0.4745,
+        "n": 71
+      },
+      "atf_hist_per_capita__vs__dft_cycle_pct_chg_21_25": {
+        "rho": 0.337,
+        "p": 0.0041,
+        "n": 71
+      },
+      "atf_hist_per_capita__vs__als_travel_1wk_2023": {
+        "rho": 0.24,
+        "p": 0.1409,
+        "n": 39
+      },
+      "atf_hist_per_capita__vs__als_travel_chg_17_23_pp": {
+        "rho": 0.093,
+        "p": 0.6,
+        "n": 34
+      },
+      "future_4yr_per_capita__vs__dft_cycle_pct_chg_1719_2325": {
+        "rho": 0.129,
+        "p": 0.2663,
+        "n": 76
+      },
+      "future_4yr_per_capita__vs__dft_cycle_pct_chg_19_25": {
+        "rho": 0.034,
+        "p": 0.77,
+        "n": 76
+      },
+      "future_4yr_per_capita__vs__dft_cycle_pct_chg_21_25": {
+        "rho": 0.084,
+        "p": 0.472,
+        "n": 76
+      },
+      "future_4yr_per_capita__vs__als_travel_1wk_2023": {
+        "rho": 0.335,
+        "p": 0.032,
+        "n": 41
+      },
+      "future_4yr_per_capita__vs__als_travel_chg_17_23_pp": {
+        "rho": -0.088,
+        "p": 0.6112,
+        "n": 36
+      },
+      "n_distinct_other_tools__vs__dft_cycle_pct_chg_1719_2325": {
+        "rho": 0.029,
+        "p": 0.8041,
+        "n": 77
+      },
+      "n_distinct_other_tools__vs__dft_cycle_pct_chg_19_25": {
+        "rho": 0.013,
+        "p": 0.9111,
+        "n": 77
+      },
+      "n_distinct_other_tools__vs__dft_cycle_pct_chg_21_25": {
+        "rho": -0.005,
+        "p": 0.9688,
+        "n": 77
+      },
+      "n_distinct_other_tools__vs__als_travel_1wk_2023": {
+        "rho": -0.131,
+        "p": 0.408,
+        "n": 42
+      },
+      "n_distinct_other_tools__vs__als_travel_chg_17_23_pp": {
+        "rho": 0.034,
+        "p": 0.8418,
+        "n": 37
+      }
+    },
+    "ols_dft_log_chg_1719_2325": {
+      "label": "OLS: log(DfT Cycles 2023-25 / 2017-19)",
+      "n": 71,
+      "r2": 0.1596,
+      "adj_r2": 0.0511,
+      "f_p": 0.07948,
+      "terms": {
+        "Intercept": {
+          "coef": 0.1554,
+          "se_hc3": 0.1079,
+          "t": 1.439,
+          "p": 0.1501,
+          "ci_low": -0.0562,
+          "ci_high": 0.3669
+        },
+        "C(lta_tier)[T.County / Rural Unitary]": {
+          "coef": -0.0827,
+          "se_hc3": 0.0432,
+          "t": -1.917,
+          "p": 0.0553,
+          "ci_low": -0.1673,
+          "ci_high": 0.0019
+        },
+        "C(lta_tier)[T.Urban Unitary]": {
+          "coef": -0.0627,
+          "se_hc3": 0.0519,
+          "t": -1.209,
+          "p": 0.2267,
+          "ci_low": -0.1644,
+          "ci_high": 0.039
+        },
+        "pct_depth": {
+          "coef": 0.0089,
+          "se_hc3": 0.0128,
+          "t": 0.695,
+          "p": 0.4873,
+          "ci_low": -0.0162,
+          "ci_high": 0.0341
+        },
+        "ate_rating_2025": {
+          "coef": -0.0425,
+          "se_hc3": 0.0265,
+          "t": -1.605,
+          "p": 0.1084,
+          "ci_low": -0.0945,
+          "ci_high": 0.0094
+        },
+        "log_hist_pc": {
+          "coef": 0.0626,
+          "se_hc3": 0.0265,
+          "t": 2.362,
+          "p": 0.0182,
+          "ci_low": 0.0107,
+          "ci_high": 0.1146
+        },
+        "early_lcwip_2018_2021": {
+          "coef": -0.0236,
+          "se_hc3": 0.0262,
+          "t": -0.899,
+          "p": 0.3685,
+          "ci_low": -0.0749,
+          "ci_high": 0.0278
+        },
+        "log_base_cyc": {
+          "coef": -0.0217,
+          "se_hc3": 0.0298,
+          "t": -0.728,
+          "p": 0.4665,
+          "ci_low": -0.0802,
+          "ci_high": 0.0367
+        },
+        "log_density": {
+          "coef": -0.027,
+          "se_hc3": 0.015,
+          "t": -1.802,
+          "p": 0.0715,
+          "ci_low": -0.0564,
+          "ci_high": 0.0024
+        }
+      }
+    },
+    "ols_dft_log_chg_19_25": {
+      "label": "OLS: log(DfT Cycles 2025 / 2019)",
+      "n": 71,
+      "r2": 0.0687,
+      "adj_r2": -0.0515,
+      "f_p": 0.80744,
+      "terms": {
+        "Intercept": {
+          "coef": -0.0571,
+          "se_hc3": 0.1178,
+          "t": -0.484,
+          "p": 0.6281,
+          "ci_low": -0.288,
+          "ci_high": 0.1739
+        },
+        "C(lta_tier)[T.County / Rural Unitary]": {
+          "coef": -0.0711,
+          "se_hc3": 0.0521,
+          "t": -1.365,
+          "p": 0.1723,
+          "ci_low": -0.1732,
+          "ci_high": 0.031
+        },
+        "C(lta_tier)[T.Urban Unitary]": {
+          "coef": -0.0512,
+          "se_hc3": 0.0631,
+          "t": -0.811,
+          "p": 0.4176,
+          "ci_low": -0.1748,
+          "ci_high": 0.0725
+        },
+        "pct_depth": {
+          "coef": 0.0012,
+          "se_hc3": 0.0144,
+          "t": 0.084,
+          "p": 0.933,
+          "ci_low": -0.0269,
+          "ci_high": 0.0294
+        },
+        "ate_rating_2025": {
+          "coef": -0.0352,
+          "se_hc3": 0.0296,
+          "t": -1.191,
+          "p": 0.2337,
+          "ci_low": -0.0931,
+          "ci_high": 0.0227
+        },
+        "log_hist_pc": {
+          "coef": 0.04,
+          "se_hc3": 0.0218,
+          "t": 1.833,
+          "p": 0.0668,
+          "ci_low": -0.0028,
+          "ci_high": 0.0828
+        },
+        "early_lcwip_2018_2021": {
+          "coef": -0.0093,
+          "se_hc3": 0.0301,
+          "t": -0.307,
+          "p": 0.7587,
+          "ci_low": -0.0683,
+          "ci_high": 0.0498
+        },
+        "log_base_cyc": {
+          "coef": 0.0004,
+          "se_hc3": 0.0288,
+          "t": 0.012,
+          "p": 0.9901,
+          "ci_low": -0.0562,
+          "ci_high": 0.0569
+        },
+        "log_density": {
+          "coef": -0.0189,
+          "se_hc3": 0.0162,
+          "t": -1.166,
+          "p": 0.2435,
+          "ci_low": -0.0507,
+          "ci_high": 0.0129
+        }
+      }
+    },
+    "ols_dft_log_chg_21_25": {
+      "label": "OLS: log(DfT Cycles 2025 / 2021)",
+      "n": 71,
+      "r2": 0.3159,
+      "adj_r2": 0.2399,
+      "f_p": 0.00039,
+      "terms": {
+        "Intercept": {
+          "coef": -0.3003,
+          "se_hc3": 0.0988,
+          "t": -3.04,
+          "p": 0.0024,
+          "ci_low": -0.494,
+          "ci_high": -0.1067
+        },
+        "C(lta_tier)[T.County / Rural Unitary]": {
+          "coef": -0.0591,
+          "se_hc3": 0.0343,
+          "t": -1.726,
+          "p": 0.0843,
+          "ci_low": -0.1263,
+          "ci_high": 0.008
+        },
+        "C(lta_tier)[T.Urban Unitary]": {
+          "coef": -0.0151,
+          "se_hc3": 0.0429,
+          "t": -0.353,
+          "p": 0.7243,
+          "ci_low": -0.0991,
+          "ci_high": 0.0689
+        },
+        "pct_depth": {
+          "coef": -0.0181,
+          "se_hc3": 0.0104,
+          "t": -1.736,
+          "p": 0.0826,
+          "ci_low": -0.0386,
+          "ci_high": 0.0023
+        },
+        "ate_rating_2025": {
+          "coef": -0.0081,
+          "se_hc3": 0.0224,
+          "t": -0.362,
+          "p": 0.7176,
+          "ci_low": -0.052,
+          "ci_high": 0.0358
+        },
+        "log_hist_pc": {
+          "coef": 0.0303,
+          "se_hc3": 0.0233,
+          "t": 1.299,
+          "p": 0.1938,
+          "ci_low": -0.0154,
+          "ci_high": 0.0759
+        },
+        "log_base_cyc": {
+          "coef": 0.051,
+          "se_hc3": 0.0285,
+          "t": 1.793,
+          "p": 0.073,
+          "ci_low": -0.0048,
+          "ci_high": 0.1068
+        },
+        "log_density": {
+          "coef": -0.0063,
+          "se_hc3": 0.0151,
+          "t": -0.416,
+          "p": 0.6776,
+          "ci_low": -0.0359,
+          "ci_high": 0.0233
+        }
+      }
+    },
+    "ols_als_travel_chg_17_23": {
+      "label": "OLS: Active Lives Travel Cycling Change 2017->2023 (pp)",
+      "n": 34,
+      "r2": 0.1608,
+      "adj_r2": -0.0652,
+      "f_p": 0.90622,
+      "terms": {
+        "Intercept": {
+          "coef": 4.8621,
+          "se_hc3": 7.0902,
+          "t": 0.686,
+          "p": 0.4929,
+          "ci_low": -9.0345,
+          "ci_high": 18.7587
+        },
+        "C(lta_tier)[T.County / Rural Unitary]": {
+          "coef": -1.4439,
+          "se_hc3": 1.7244,
+          "t": -0.837,
+          "p": 0.4024,
+          "ci_low": -4.8237,
+          "ci_high": 1.9358
+        },
+        "C(lta_tier)[T.Urban Unitary]": {
+          "coef": 0.8023,
+          "se_hc3": 1.8848,
+          "t": 0.426,
+          "p": 0.6703,
+          "ci_low": -2.8919,
+          "ci_high": 4.4965
+        },
+        "pct_depth": {
+          "coef": -0.3943,
+          "se_hc3": 0.4696,
+          "t": -0.84,
+          "p": 0.4011,
+          "ci_low": -1.3147,
+          "ci_high": 0.5261
+        },
+        "ate_rating_2025": {
+          "coef": 0.0959,
+          "se_hc3": 0.9076,
+          "t": 0.106,
+          "p": 0.9158,
+          "ci_low": -1.683,
+          "ci_high": 1.8749
+        },
+        "log_hist_pc": {
+          "coef": 0.4025,
+          "se_hc3": 0.7297,
+          "t": 0.552,
+          "p": 0.5812,
+          "ci_low": -1.0277,
+          "ci_high": 1.8326
+        },
+        "als_travel_1wk_2017": {
+          "coef": -0.0109,
+          "se_hc3": 0.1238,
+          "t": -0.088,
+          "p": 0.9301,
+          "ci_low": -0.2536,
+          "ci_high": 0.2318
+        },
+        "log_density": {
+          "coef": -0.8328,
+          "se_hc3": 0.8019,
+          "t": -1.039,
+          "p": 0.299,
+          "ci_low": -2.4044,
+          "ci_high": 0.7388
+        }
+      }
+    }
+  },
+  "analysis4_corridor_aadf_did": {
+    "summary": {
+      "n_schemes_with_aadf_within_750m": 34,
+      "n_treated_stations": 235,
+      "n_control_stations_same_ltas": 6513,
+      "treated_agg_pct_change": -4.94,
+      "control_agg_pct_change": -4.17,
+      "treated_mean_log_diff": -0.1213,
+      "control_mean_log_diff": -0.0537,
+      "within_lta_fe_log_coef": 0.0543,
+      "within_lta_fe_se_hc3": 0.0428,
+      "within_lta_fe_pct_lift": 5.58,
+      "within_lta_fe_p": 0.2048,
+      "within_lta_fe_r2": 0.0473
+    },
+    "schemes": [
+      {
+        "scheme_id": "WMCA-01",
+        "corridor_name": "Binley Cycleway (Corridor 4: Binley Road, Coventry University to University Hospital)",
+        "lta_name": "West Midlands Combined Authority",
+        "completion_date": "2022-2026 (progressive opening 2022-2025; final Clifford Bridge Rd section mid-2026)",
+        "n_aadf_points_750m": 16,
+        "sum_pre_1719": 1919.8,
+        "sum_post_2325": 1812.7,
+        "pct_change_1719_2325": -5.6,
+        "mean_log_diff": -0.3616
+      },
+      {
+        "scheme_id": "WMCA-02",
+        "corridor_name": "Coundon Cycleway & Coundon Park Extension (Corridor 3: Coventry City Centre to Holbrooks via B4098)",
+        "lta_name": "West Midlands Combined Authority",
+        "completion_date": "2022-2025 (2.75 km core route 2022-2024; 1.5 km Coundon Park-Keresley extension mid-2025)",
+        "n_aadf_points_750m": 6,
+        "sum_pre_1719": 135.2,
+        "sum_post_2325": 101.7,
+        "pct_change_1719_2325": -24.8,
+        "mean_log_diff": -0.639
+      },
+      {
+        "scheme_id": "WMCA-03",
+        "corridor_name": "A34 Perry Barr Cycleway Extension (Corridor 2: A34 Blue Route to Perry Barr)",
+        "lta_name": "West Midlands Combined Authority",
+        "completion_date": "2022-07 (completed ahead of Birmingham 2022 Commonwealth Games)",
+        "n_aadf_points_750m": 5,
+        "sum_pre_1719": 404.0,
+        "sum_post_2325": 657.7,
+        "pct_change_1719_2325": 62.8,
+        "mean_log_diff": 0.342
+      },
+      {
+        "scheme_id": "WMCA-04",
+        "corridor_name": "B4102 Blossomfield Road Cycleway (Corridor 10: Dickens Heath to Solihull Town Centre)",
+        "lta_name": "West Midlands Combined Authority",
+        "completion_date": "2022-03 (initial light segregation early 2022; permanent concrete kerb upgrade started July 2026)",
+        "n_aadf_points_750m": 2,
+        "sum_pre_1719": 204.0,
+        "sum_post_2325": 168.3,
+        "pct_change_1719_2325": -17.5,
+        "mean_log_diff": -0.1618
+      },
+      {
+        "scheme_id": "WYCA-01",
+        "corridor_name": "North-East Leeds Feeder: Clay Pit Lane & Roseville Road (Priority Route 1: Regent Street to Chapel Allerton / Chapeltown)",
+        "lta_name": "West Yorkshire Combined Authority",
+        "completion_date": "2021-06-14 (Clay Pit Lane opened 14 June 2021; Roseville Rd bollard feeder installed from Sept 2020)",
+        "n_aadf_points_750m": 12,
+        "sum_pre_1719": 2494.5,
+        "sum_post_2325": 2339.3,
+        "pct_change_1719_2325": -6.2,
+        "mean_log_diff": -0.0677
+      },
+      {
+        "scheme_id": "D2N2-01",
+        "corridor_name": "Waterside Bridge (Short-Term Priority Corridor: River Trent Crossing)",
+        "lta_name": "East Midlands Combined Authority",
+        "completion_date": "2026-06-02 (officially opened 2 June 2026)",
+        "n_aadf_points_750m": 4,
+        "sum_pre_1719": 1125.0,
+        "sum_post_2325": 822.0,
+        "pct_change_1719_2325": -26.9,
+        "mean_log_diff": -0.3176
+      },
+      {
+        "scheme_id": "D2N2-02",
+        "corridor_name": "Nottingham City Centre Cycle Corridors (Broadmarsh / Canal Street & Maid Marian Way)",
+        "lta_name": "East Midlands Combined Authority",
+        "completion_date": "2022-2025 (Broadmarsh/Canal St 2022-2024; Maid Marian Way July-Sept 2025)",
+        "n_aadf_points_750m": 31,
+        "sum_pre_1719": 6043.3,
+        "sum_post_2325": 5301.3,
+        "pct_change_1719_2325": -12.3,
+        "mean_log_diff": -0.0175
+      },
+      {
+        "scheme_id": "D2N2-03",
+        "corridor_name": "Bennerley Viaduct Active Travel Restoration (Great Northern Greenway)",
+        "lta_name": "East Midlands Combined Authority",
+        "completion_date": "2022-01-13 (viaduct opened 13 Jan 2022; Awsworth accessible ramp Feb 2026)",
+        "n_aadf_points_750m": 1,
+        "sum_pre_1719": 63.0,
+        "sum_post_2325": 115.0,
+        "pct_change_1719_2325": 82.5,
+        "mean_log_diff": 0.5947
+      },
+      {
+        "scheme_id": "D2N2-04",
+        "corridor_name": "A612 Colwick Loop Road Cycle & Walking Path",
+        "lta_name": "East Midlands Combined Authority",
+        "completion_date": "2024-08 (23-week construction started Feb 2024, completed summer 2024)",
+        "n_aadf_points_750m": 1,
+        "sum_pre_1719": 123.7,
+        "sum_post_2325": 74.7,
+        "pct_change_1719_2325": -39.6,
+        "mean_log_diff": -0.4993
+      },
+      {
+        "scheme_id": "PCC-01",
+        "corridor_name": "Eastern Road Active Travel Route Phase 1 (Corridor 602a: Gosport to Portsmouth College via City Centre)",
+        "lta_name": "Portsmouth",
+        "completion_date": "2022-02 (completed early February 2022)",
+        "n_aadf_points_750m": 2,
+        "sum_pre_1719": 705.0,
+        "sum_post_2325": 484.3,
+        "pct_change_1719_2325": -31.3,
+        "mean_log_diff": -0.391
+      },
+      {
+        "scheme_id": "PCC-02",
+        "corridor_name": "Goldsmith Avenue / East-West Active Travel Corridor (Corridor 801: Eastney to Naval Dockyard)",
+        "lta_name": "Portsmouth",
+        "completion_date": "2024-04 (Goldsmith Ave + Victoria Rd North & Bradford Rd stages completed April 2024)",
+        "n_aadf_points_750m": 4,
+        "sum_pre_1719": 1053.3,
+        "sum_post_2325": 880.0,
+        "pct_change_1719_2325": -16.5,
+        "mean_log_diff": -0.2315
+      },
+      {
+        "scheme_id": "WSX-01",
+        "corridor_name": "A24 Worthing to Findon Valley & Findon Village Cycleway (Primary Cycle Route 310)",
+        "lta_name": "West Sussex",
+        "completion_date": "2023 (completed 2023 under ATF Tranche 2)",
+        "n_aadf_points_750m": 3,
+        "sum_pre_1719": 223.7,
+        "sum_post_2325": 216.0,
+        "pct_change_1719_2325": -3.4,
+        "mean_log_diff": -0.5396
+      },
+      {
+        "scheme_id": "CHE-01",
+        "corridor_name": "Wilmslow Manchester Road Active Travel Scheme Phase 1 (Route W1: Wilmslow Town Centre to Handforth)",
+        "lta_name": "Cheshire East",
+        "completion_date": "2026-03 (Phase 1 Northern Section completed March 2026; Phase 2 construction started Oct 2026)",
+        "n_aadf_points_750m": 1,
+        "sum_pre_1719": 2.7,
+        "sum_post_2325": 0.0,
+        "pct_change_1719_2325": -100.0,
+        "mean_log_diff": -1.2993
+      },
+      {
+        "scheme_id": "LCR-01",
+        "corridor_name": "Fender Lane Cycleway (LCWIP Phase 1: Leasowe - Seacombe Ferry Terminal Corridor)",
+        "lta_name": "Liverpool City Region Combined Authority",
+        "completion_date": "2022-06 (opened June 2022)",
+        "n_aadf_points_750m": 2,
+        "sum_pre_1719": 64.0,
+        "sum_post_2325": 58.7,
+        "pct_change_1719_2325": -8.3,
+        "mean_log_diff": -0.0428
+      },
+      {
+        "scheme_id": "ESX-01",
+        "corridor_name": "Eastbourne Town Centre Phase 2a & 2b (Station - Terminus Road - Seafront)",
+        "lta_name": "East Sussex",
+        "completion_date": "2026-01 to 2026-10 (Phase 2b completed Jan 2026; Phase 2a completed Oct 2026)",
+        "n_aadf_points_750m": 5,
+        "sum_pre_1719": 632.0,
+        "sum_post_2325": 548.7,
+        "pct_change_1719_2325": -13.2,
+        "mean_log_diff": -0.141
+      },
+      {
+        "scheme_id": "RDG-01",
+        "corridor_name": "Shinfield Road Active Travel Cycleway (South Reading Strategic Corridor)",
+        "lta_name": "Reading",
+        "completion_date": "2023-2025 (construction started late 2022; main sections opened 2023; snagging/drainage completed 2025)",
+        "n_aadf_points_750m": 4,
+        "sum_pre_1719": 1199.7,
+        "sum_post_2325": 757.0,
+        "pct_change_1719_2325": -36.9,
+        "mean_log_diff": -1.0371
+      },
+      {
+        "scheme_id": "GLOS-01",
+        "corridor_name": "B4063 Gloucester to Cheltenham Cycle Improvements Scheme (Gloucestershire Cycle Spine \u2014 Section 3)",
+        "lta_name": "Gloucestershire",
+        "completion_date": "2025-11 (phased construction Autumn 2021 to November 2025)",
+        "n_aadf_points_750m": 8,
+        "sum_pre_1719": 1150.0,
+        "sum_post_2325": 1128.3,
+        "pct_change_1719_2325": -1.9,
+        "mean_log_diff": -0.2593
+      },
+      {
+        "scheme_id": "GLOS-02",
+        "corridor_name": "A435 Cheltenham to Bishop's Cleeve Cycleway (Gloucestershire Cycle Spine \u2014 Section 1)",
+        "lta_name": "Gloucestershire",
+        "completion_date": "2026-04 (phased construction 2024-early 2026; officially opened Spring 2026)",
+        "n_aadf_points_750m": 11,
+        "sum_pre_1719": 1136.8,
+        "sum_post_2325": 1078.3,
+        "pct_change_1719_2325": -5.1,
+        "mean_log_diff": -0.1596
+      },
+      {
+        "scheme_id": "NOTTS-01",
+        "corridor_name": "A611 Derby Road Cycleway (Vision West Nottinghamshire College, Cauldwell Rd to A60 Nottingham Rd)",
+        "lta_name": "East Midlands Combined Authority",
+        "completion_date": "2024-05 (officially opened May 2024)",
+        "n_aadf_points_750m": 3,
+        "sum_pre_1719": 222.7,
+        "sum_post_2325": 181.3,
+        "pct_change_1719_2325": -18.6,
+        "mean_log_diff": -0.1975
+      },
+      {
+        "scheme_id": "GMCA-01",
+        "corridor_name": "Chorlton Cycleway (Manchester City Centre to Chorlton-cum-Hardy)",
+        "lta_name": "Greater Manchester Combined Authority",
+        "completion_date": "2025-06 (phased openings 2021-2025; final Brooks Bar-Sandy Lane & Deansgate links completed June 2025)",
+        "n_aadf_points_750m": 25,
+        "sum_pre_1719": 9369.5,
+        "sum_post_2325": 11077.0,
+        "pct_change_1719_2325": 18.2,
+        "mean_log_diff": 0.0708
+      },
+      {
+        "scheme_id": "CPCA-01",
+        "corridor_name": "Linton Greenway \u2014 Sections 1 & 2 (Addenbrooke's to Babraham Research Campus & Little Abington)",
+        "lta_name": "Cambridgeshire and Peterborough Combined Authority",
+        "completion_date": "2024-12 (Section 1 Addenbrooke's-Babraham completed March 2023; Section 2 Little Abington-Granta Park completed December 2024)",
+        "n_aadf_points_750m": 4,
+        "sum_pre_1719": 3304.7,
+        "sum_post_2325": 4022.0,
+        "pct_change_1719_2325": 21.7,
+        "mean_log_diff": 0.2191
+      },
+      {
+        "scheme_id": "CPCA-02",
+        "corridor_name": "Comberton Greenway \u2014 Adams Road Cycle Street & Barton Road / Comberton Village Works",
+        "lta_name": "Cambridgeshire and Peterborough Combined Authority",
+        "completion_date": "2025-08 (Adams Road Cycle Street & Comberton early works opened mid-2025/2026; Sidgwick Ave ETRO late 2026)",
+        "n_aadf_points_750m": 5,
+        "sum_pre_1719": 3164.0,
+        "sum_post_2325": 2969.7,
+        "pct_change_1719_2325": -6.1,
+        "mean_log_diff": -0.0524
+      },
+      {
+        "scheme_id": "WECA-01",
+        "corridor_name": "Park Row, Perry Road, Upper Maudlin Street & Lower Park Row (LCWIP C06/C07 Bristol Route 1)",
+        "lta_name": "West of England Combined Authority",
+        "completion_date": "2025-05 (12+ month construction completed May 2025)",
+        "n_aadf_points_750m": 7,
+        "sum_pre_1719": 13425.3,
+        "sum_post_2325": 11186.0,
+        "pct_change_1719_2325": -16.7,
+        "mean_log_diff": -0.1361
+      },
+      {
+        "scheme_id": "WECA-02",
+        "corridor_name": "A4 Upper Bristol Road Segregated Cycle Lanes (LCWIP C01/C02 West Bath A4 Corridor)",
+        "lta_name": "West of England Combined Authority",
+        "completion_date": "2022-11-25 (officially opened 25 November 2022)",
+        "n_aadf_points_750m": 18,
+        "sum_pre_1719": 3303.0,
+        "sum_post_2325": 3455.0,
+        "pct_change_1719_2325": 4.6,
+        "mean_log_diff": 0.0958
+      },
+      {
+        "scheme_id": "BCP-01",
+        "corridor_name": "Wallisdown Road Corridor Phases 1 & 2 (LCWIP TCF S5 Poole-Ferndown-Wimborne & O1 Wallisdown Road West)",
+        "lta_name": "Bournemouth, Christchurch and Poole",
+        "completion_date": "2023 (Phase 1 Boundary-Mountbatten Arms completed 2020-2021; Phase 2 Wallisdown West to Scott Road completed 2023)",
+        "n_aadf_points_750m": 5,
+        "sum_pre_1719": 2541.0,
+        "sum_post_2325": 2408.7,
+        "pct_change_1719_2325": -5.2,
+        "mean_log_diff": -0.0287
+      },
+      {
+        "scheme_id": "BCP-02",
+        "corridor_name": "A347 Whitelegg Way & Wimborne Road Corridor (LCWIP TCF C2 Bournemouth-Ferndown & TCF C5 Poole-Merley)",
+        "lta_name": "Bournemouth, Christchurch and Poole",
+        "completion_date": "2022-2024 (Whitelegg Way completed 2022; Wimborne Rd Poole & Leigh Rd/Canford Bottom TCF phases completed 2022-2024)",
+        "n_aadf_points_750m": 6,
+        "sum_pre_1719": 1168.3,
+        "sum_post_2325": 1085.7,
+        "pct_change_1719_2325": -7.1,
+        "mean_log_diff": -0.1707
+      },
+      {
+        "scheme_id": "LEIC-01",
+        "corridor_name": "A50 Groby Road, Woodgate & Fiveways Junction Active Travel Corridor",
+        "lta_name": "Leicester",
+        "completion_date": "2024-05 (Fiveways Junction completed Autumn 2023; final Woodgate & Northgate Street phase completed May 2024)",
+        "n_aadf_points_750m": 7,
+        "sum_pre_1719": 1978.0,
+        "sum_post_2325": 1987.0,
+        "pct_change_1719_2325": 0.5,
+        "mean_log_diff": 0.1019
+      },
+      {
+        "scheme_id": "LEIC-02",
+        "corridor_name": "Beaumont Leys Neighbourhood Cycle Corridor & A6 Abbey Lane / Beaumont Leys Lane Link",
+        "lta_name": "Leicester",
+        "completion_date": "2024-08 (2.5 km Parker Drive/Beaumont Leys Lane TCF works 2022-2023; Abbey Lane/Beaumont Leys Lane & Corporation Rd cycle extensions completed August 2024)",
+        "n_aadf_points_750m": 2,
+        "sum_pre_1719": 346.0,
+        "sum_post_2325": 380.3,
+        "pct_change_1719_2325": 9.9,
+        "mean_log_diff": 0.2053
+      },
+      {
+        "scheme_id": "SYMCA-01",
+        "corridor_name": "A6178 Sheffield Road & Westgate Cycleway (Rotherham to Tinsley & Meadowhall)",
+        "lta_name": "South Yorkshire Combined Authority",
+        "completion_date": "2024-09 (completed mid-to-late 2024 by Esh Construction)",
+        "n_aadf_points_750m": 11,
+        "sum_pre_1719": 435.2,
+        "sum_post_2325": 327.0,
+        "pct_change_1719_2325": -24.9,
+        "mean_log_diff": -0.4873
+      },
+      {
+        "scheme_id": "SYMCA-02",
+        "corridor_name": "Wellgate & Broom Road Cycleway (Rotherham to Herringthorpe & Brecks)",
+        "lta_name": "South Yorkshire Combined Authority",
+        "completion_date": "2024-03 (constructed 2023-early 2024 by Esh Construction)",
+        "n_aadf_points_750m": 8,
+        "sum_pre_1719": 230.2,
+        "sum_post_2325": 206.7,
+        "pct_change_1719_2325": -10.2,
+        "mean_log_diff": -0.0181
+      },
+      {
+        "scheme_id": "DEV-01",
+        "corridor_name": "Exeter E9 Strategic Cycle Route \u2014 Magdalen Road & St Leonards / Wonford Corridor (LCWIP Rank #1)",
+        "lta_name": "Devon",
+        "completion_date": "2023-05 (permanent Magdalen Road enhancements completed May 2023 following June 2020 EATF pop-up; Fairpark Rd extension progressed 2024)",
+        "n_aadf_points_750m": 5,
+        "sum_pre_1719": 1559.8,
+        "sum_post_2325": 1038.2,
+        "pct_change_1719_2325": -33.4,
+        "mean_log_diff": -0.5247
+      },
+      {
+        "scheme_id": "BH-01",
+        "corridor_name": "Valley Gardens Phase 3 (LCWIP Priority Strategic Route 4b: A23 Marlborough Place / Old Steine to A259 Seafront)",
+        "lta_name": "Brighton and Hove",
+        "completion_date": "2026-10-16 (officially opened 16 October 2026)",
+        "n_aadf_points_750m": 5,
+        "sum_pre_1719": 3322.3,
+        "sum_post_2325": 3674.3,
+        "pct_change_1719_2325": 10.6,
+        "mean_log_diff": 0.1073
+      },
+      {
+        "scheme_id": "NE-01",
+        "corridor_name": "A183 Whitburn Road Two-Way Segregated Seafront Cycleway (LCWIP Route 7 \u2014 Short-Term Priority)",
+        "lta_name": "North East Combined Authority",
+        "completion_date": "2024-03 (construction started 9 January 2023; main Whitburn Road phases completed March 2024)",
+        "n_aadf_points_750m": 3,
+        "sum_pre_1719": 222.7,
+        "sum_post_2325": 331.3,
+        "pct_change_1719_2325": 48.8,
+        "mean_log_diff": 0.3876
+      },
+      {
+        "scheme_id": "YORK-01",
+        "corridor_name": "Foss Islands Cycle Path Accessibility & Resurfacing Improvements (NCN 658)",
+        "lta_name": "York",
+        "completion_date": "2025-04 (barrier removal, widening & resurfacing milestones celebrated Spring 2025)",
+        "n_aadf_points_750m": 8,
+        "sum_pre_1719": 4741.3,
+        "sum_post_2325": 3781.7,
+        "pct_change_1719_2325": -20.2,
+        "mean_log_diff": -0.2165
+      }
+    ]
+  },
+  "analysis5_twfe_panel_did": {
+    "note": "Two-way fixed effects (LTA FE + Year FE) on strictly balanced 2015-2025 DfT fixed count-point panel excluding 2020-2021 COVID years; SEs clustered by LTA.",
+    "model_funding": {
+      "label": "TWFE DiD: Post(2023-25) x log(1 + Hist ATF \u00a3/cap)",
+      "n_lta_years": 639,
+      "n_ltas": 71,
+      "r2": 0.9952,
+      "terms": {
+        "post_2023_25:log_hist_pc": {
+          "coef": 0.0473,
+          "se_cluster": 0.0187,
+          "t": 2.532,
+          "p": 0.0114,
+          "ci_low": 0.0107,
+          "ci_high": 0.0839
+        }
+      }
+    },
+    "model_ate": {
+      "label": "TWFE DiD: Post(2023-25) x ATE Level 2-3",
+      "n_lta_years": 639,
+      "n_ltas": 71,
+      "r2": 0.995,
+      "terms": {
+        "post_2023_25:ate_high": {
+          "coef": 0.0262,
+          "se_cluster": 0.0294,
+          "t": 0.889,
+          "p": 0.3741,
+          "ci_low": -0.0315,
+          "ci_high": 0.0838
+        }
+      }
+    },
+    "model_joint": {
+      "label": "TWFE DiD Joint: Post(2023-25) x (Funding + ATE + PCT Depth)",
+      "n_lta_years": 639,
+      "n_ltas": 71,
+      "r2": 0.9952,
+      "terms": {
+        "post_2023_25:log_hist_pc": {
+          "coef": 0.0512,
+          "se_cluster": 0.0256,
+          "t": 1.996,
+          "p": 0.0459,
+          "ci_low": 0.0009,
+          "ci_high": 0.1014
+        },
+        "post_2023_25:ate_high": {
+          "coef": -0.0114,
+          "se_cluster": 0.036,
+          "t": -0.316,
+          "p": 0.7518,
+          "ci_low": -0.082,
+          "ci_high": 0.0592
+        },
+        "post_2023_25:pct_depth": {
+          "coef": 0.0086,
+          "se_cluster": 0.0115,
+          "t": 0.746,
+          "p": 0.4555,
+          "ci_low": -0.0139,
+          "ci_high": 0.0311
+        }
+      }
+    }
+  },
+  "analysis5_institutional": {
+    "by_lta_tier": [
+      {
+        "lta_tier": "Combined Authority / GLA",
+        "n_ltas": 10,
+        "pct_adoption_rate": 90.0,
+        "mean_pct_depth": 3.3,
+        "mean_ate_2025": 2.6,
+        "mean_tools": 83.1,
+        "mean_hist_pc": 17.4,
+        "mean_fut_pc": 11.92,
+        "mean_dft_chg_1719_2325": -3.51
+      },
+      {
+        "lta_tier": "County / Rural Unitary",
+        "n_ltas": 26,
+        "pct_adoption_rate": 88.5,
+        "mean_pct_depth": 2.88,
+        "mean_ate_2025": 1.65,
+        "mean_tools": 63.12,
+        "mean_hist_pc": 9.68,
+        "mean_fut_pc": 12.45,
+        "mean_dft_chg_1719_2325": -7.43
+      },
+      {
+        "lta_tier": "Urban Unitary",
+        "n_ltas": 41,
+        "pct_adoption_rate": 97.6,
+        "mean_pct_depth": 3.07,
+        "mean_ate_2025": 1.41,
+        "mean_tools": 33.98,
+        "mean_hist_pc": 11.06,
+        "mean_fut_pc": 11.41,
+        "mean_dft_chg_1719_2325": -7.84
+      }
+    ]
+  }
+}

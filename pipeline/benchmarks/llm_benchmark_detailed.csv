@@ -1,0 +1,31 @@
+config,doc_id,elapsed_s,prompt_tokens,cached_tokens,completion_tokens,pred_mentions_pct,gold_mentions_pct,pred_depth,gold_depth,pred_doc_type,gold_doc_type,mentions_pct_correct,mentions_pct_tp,mentions_pct_fp,mentions_pct_fn,doc_type_correct,depth_abs_err,depth_within_1,prio_correct,scenarios_f1,key_tools_recall,quote_verified_rate
+deterministic_regex,leg_0001,0.0215,0,0,0,True,True,3,3,main_lcwip,main_lcwip,1,1,0,0,1,0,1,1,1.0,1.0,0.0
+deterministic_regex,leg_0004,0.1653,0,0,0,True,True,2,1,main_lcwip,national_guidance,1,1,0,0,0,1,1,0,1.0,1.0,0.0
+deterministic_regex,leg_0031,0.0812,0,0,0,True,True,3,3,main_lcwip,main_lcwip,1,1,0,0,1,0,1,0,0.857,1.0,0.0
+deterministic_regex,leg_0098,0.0234,0,0,0,False,False,0,0,main_lcwip,meeting_minutes_or_admin,1,0,0,0,0,0,1,1,1.0,1.0,0.0
+deterministic_regex,leg_0129,0.003,0,0,0,False,False,0,0,main_lcwip,lcwip_summary_or_consultation,1,0,0,0,0,0,1,1,1.0,1.0,0.0
+deterministic_regex,leg_0146,0.0354,0,0,0,True,True,3,4,main_lcwip,main_lcwip,1,1,0,0,1,1,1,1,1.0,1.0,0.0
+deterministic_regex,leg_0147,0.0578,0,0,0,True,True,3,3,main_lcwip,main_lcwip,1,1,0,0,1,0,1,1,0.667,1.0,0.0
+deterministic_regex,leg_0178,0.0242,0,0,0,True,True,3,2,main_lcwip,main_lcwip,1,1,0,0,1,1,1,0,0.667,1.0,0.0
+deterministic_regex,leg_0179,0.0416,0,0,0,True,True,3,3,main_lcwip,main_lcwip,1,1,0,0,1,0,1,0,0.0,1.0,0.0
+deterministic_regex,leg_0240,0.0025,0,0,0,True,True,2,1,main_lcwip,meeting_minutes_or_admin,1,1,0,0,0,1,1,0,0.0,1.0,0.0
+Qwen4-35B-A3B-NVFP4 (low),leg_0001,35.616,48920,0,7112,True,True,2,3,main_lcwip,main_lcwip,1,1,0,0,1,1,1,0,1.0,1.0,1.0
+Qwen4-35B-A3B-NVFP4 (low),leg_0004,24.821,57100,0,3887,True,True,2,1,national_guidance,national_guidance,1,1,0,0,1,1,1,1,1.0,1.0,1.0
+Qwen4-35B-A3B-NVFP4 (low),leg_0031,61.586,169960,0,9489,True,True,3,3,main_lcwip,main_lcwip,1,1,0,0,1,0,1,1,0.75,1.0,1.0
+Qwen4-35B-A3B-NVFP4 (low),leg_0098,32.515,53470,0,6152,False,False,0,0,meeting_minutes_or_admin,meeting_minutes_or_admin,1,0,0,0,1,0,1,1,1.0,1.0,1.0
+Qwen4-35B-A3B-NVFP4 (low),leg_0129,12.203,12843,0,2715,False,False,0,0,lcwip_summary_or_consultation,lcwip_summary_or_consultation,1,0,0,0,1,0,1,1,1.0,1.0,1.0
+Qwen4-35B-A3B-NVFP4 (low),leg_0146,64.256,82648,0,12252,True,True,4,4,main_lcwip,main_lcwip,1,1,0,0,1,0,1,1,0.8,0.8,1.0
+Qwen4-35B-A3B-NVFP4 (low),leg_0147,58.862,136955,0,9672,True,True,3,3,main_lcwip,main_lcwip,1,1,0,0,1,0,1,0,1.0,0.875,1.0
+Qwen4-35B-A3B-NVFP4 (low),leg_0178,35.287,61306,0,6098,True,True,3,2,main_lcwip,main_lcwip,1,1,0,0,1,1,1,1,0.667,1.0,1.0
+Qwen4-35B-A3B-NVFP4 (low),leg_0179,47.495,83603,0,8612,True,True,3,3,main_lcwip,main_lcwip,1,1,0,0,1,0,1,1,0.0,0.8,1.0
+Qwen4-35B-A3B-NVFP4 (low),leg_0240,14.705,11331,0,2788,True,True,1,1,meeting_minutes_or_admin,meeting_minutes_or_admin,1,1,0,0,1,0,1,1,1.0,1.0,1.0
+Qwen4-35B-A3B-Q8 (low),leg_0001,107.545,48706,0,7381,True,True,2,3,main_lcwip,main_lcwip,1,1,0,0,1,1,1,1,1.0,1.0,1.0
+Qwen4-35B-A3B-Q8 (low),leg_0004,50.744,56537,0,3102,True,True,2,1,national_guidance,national_guidance,1,1,0,0,1,1,1,1,1.0,1.0,1.0
+Qwen4-35B-A3B-Q8 (low),leg_0031,149.401,169965,0,9754,True,True,3,3,main_lcwip,main_lcwip,1,1,0,0,1,0,1,1,0.75,1.0,1.0
+Qwen4-35B-A3B-Q8 (low),leg_0098,64.701,53354,0,5443,False,False,0,0,meeting_minutes_or_admin,meeting_minutes_or_admin,1,0,0,0,1,0,1,1,1.0,1.0,1.0
+Qwen4-35B-A3B-Q8 (low),leg_0129,27.199,12753,0,2882,False,False,0,0,lcwip_summary_or_consultation,lcwip_summary_or_consultation,1,0,0,0,1,0,1,1,1.0,1.0,1.0
+Qwen4-35B-A3B-Q8 (low),leg_0146,113.894,82751,0,9983,True,True,4,4,main_lcwip,main_lcwip,1,1,0,0,1,0,1,1,0.8,1.0,1.0
+Qwen4-35B-A3B-Q8 (low),leg_0147,113.454,136645,0,6925,True,True,3,3,main_lcwip,main_lcwip,1,1,0,0,1,0,1,0,1.0,0.875,1.0
+Qwen4-35B-A3B-Q8 (low),leg_0178,61.004,61458,0,4413,True,True,3,2,main_lcwip,main_lcwip,1,1,0,0,1,1,1,1,0.667,1.0,1.0
+Qwen4-35B-A3B-Q8 (low),leg_0179,94.855,83427,0,7858,True,True,3,3,main_lcwip,main_lcwip,1,1,0,0,1,0,1,1,0.0,0.8,1.0
+Qwen4-35B-A3B-Q8 (low),leg_0240,27.446,11166,0,2736,True,True,1,1,meeting_minutes_or_admin,meeting_minutes_or_admin,1,1,0,0,1,0,1,1,1.0,1.0,1.0

@@ -1,0 +1,4 @@
+config,n_docs,pct_f1,pct_accuracy,doc_type_accuracy,depth_mae,depth_within_1_acc,prio_accuracy,scenarios_mean_f1,key_tools_mean_recall,quote_verified_mean,mean_s_per_doc,total_s,kv_cache_hit_pct,peak_vram_mib,mean_power_w,energy_wh,est_cost_gbp_per_250_docs
+deterministic_regex,10,1.0,1.0,0.6,0.4,1.0,0.5,0.719,1.0,0.0,0.05,0.5,0.0,15943.0,109.15,0.0143,0.0001
+Qwen4-35B-A3B-NVFP4 (low),10,1.0,1.0,1.0,0.3,1.0,0.8,0.822,0.948,1.0,38.73,387.3,0.0,15943.0,147.95,15.9193,0.0995
+Qwen4-35B-A3B-Q8 (low),10,1.0,1.0,1.0,0.3,1.0,0.9,0.822,0.968,1.0,81.02,810.2,0.0,15967.0,141.72,31.8978,0.1994
