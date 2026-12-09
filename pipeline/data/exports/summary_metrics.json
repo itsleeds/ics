@@ -1,0 +1,22 @@
+{
+  "model_id": "Qwen/Qwen4-35B-A3B",
+  "n_extracted_docs": 273,
+  "n_main_lcwips": 175,
+  "n_lcwip_family_docs": 220,
+  "n_docs_mentions_pct": 175,
+  "n_canonical_ltas": 78,
+  "n_ltas_with_any_doc": 76,
+  "n_ltas_with_lcwip": 71,
+  "n_ltas_mentions_pct": 63,
+  "lta_pct_adoption_rate_pct": 82.9,
+  "n_ltas_depth_3_or_4": 58,
+  "n_ltas_pct_in_prioritisation": 40,
+  "n_distinct_other_tools": 2063,
+  "n_priority_corridors": 2551,
+  "n_pct_linked_corridors": 953,
+  "n_pct_limitations_extracted": 618,
+  "quote_verification_rate_pct": 98.6,
+  "total_elapsed_s": 12522.3,
+  "mean_elapsed_s_per_doc": 45.87,
+  "kv_cache_hit_rate_pct": 0.0
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "doc_id": "leg_0001",
+    "title": "Liverpool City Region Combined Authority LCWIP",
+    "doc_type": "main_lcwip",
+    "mentions_pct": true,
+    "pct_usage_depth": 3,
+    "pct_in_prioritisation": true,
+    "pct_scenarios_used": ["Government Target", "Go Dutch"],
+    "key_other_tools": ["AMAT (Active Mode Assessment Tool)", "WRAT (Walking Route Audit Tool)", "DfT TAG / WebTAG", "STATS19 Collision Data", "Census 2011"]
+  },
+  {
+    "doc_id": "leg_0004",
+    "title": "Cycle Infrastructure Design LTN 1/20",
+    "doc_type": "national_guidance",
+    "mentions_pct": true,
+    "pct_usage_depth": 1,
+    "pct_in_prioritisation": false,
+    "pct_scenarios_used": [],
+    "key_other_tools": ["CLoS (Cycling Level of Service)", "Junction Assessment Tool (JAT)", "Healthy Streets", "WCHAR"]
+  },
+  {
+    "doc_id": "leg_0031",
+    "title": "Hart District LCWIP (2023)",
+    "doc_type": "main_lcwip",
+    "mentions_pct": true,
+    "pct_usage_depth": 3,
+    "pct_in_prioritisation": false,
+    "pct_scenarios_used": ["Government Target", "Go Dutch", "E-bike", "School Travel"],
+    "key_other_tools": ["ArcGIS", "Census 2011", "Census 2021", "LTN 1/20", "Healthy Streets", "WRAT (Walking Route Audit Tool)"]
+  },
+  {
+    "doc_id": "leg_0098",
+    "title": "West Yorkshire Transport Committee Project Approvals (7 July 2023)",
+    "doc_type": "meeting_minutes_or_admin",
+    "mentions_pct": false,
+    "pct_usage_depth": 0,
+    "pct_in_prioritisation": false,
+    "pct_scenarios_used": [],
+    "key_other_tools": []
+  },
+  {
+    "doc_id": "leg_0129",
+    "title": "Three Rivers LCWIP Executive Summary (September 2025)",
+    "doc_type": "lcwip_summary_or_consultation",
+    "mentions_pct": false,
+    "pct_usage_depth": 0,
+    "pct_in_prioritisation": false,
+    "pct_scenarios_used": [],
+    "key_other_tools": []
+  },
+  {
+    "doc_id": "leg_0146",
+    "title": "North West Leicestershire LCWIP",
+    "doc_type": "main_lcwip",
+    "mentions_pct": true,
+    "pct_usage_depth": 4,
+    "pct_in_prioritisation": true,
+    "pct_scenarios_used": ["Go Dutch", "E-bike"],
+    "key_other_tools": ["AMAT (Active Mode Assessment Tool)", "CycleStreets", "WRAT (Walking Route Audit Tool)", "LTN 1/20", "Census 2011"]
+  },
+  {
+    "doc_id": "leg_0147",
+    "title": "Abingdon LCWIP v1.0 (January 2023)",
+    "doc_type": "main_lcwip",
+    "mentions_pct": true,
+    "pct_usage_depth": 3,
+    "pct_in_prioritisation": true,
+    "pct_scenarios_used": ["Baseline", "Go Dutch", "E-bike", "School Travel"],
+    "key_other_tools": ["CyIPT", "CycleStreets", "Strava Metro", "CLoS (Cycling Level of Service)", "OpenStreetMap", "STATS19 Collision Data", "LTN 1/20", "Census 2011"]
+  },
+  {
+    "doc_id": "leg_0178",
+    "title": "Thurrock LCWIP (January 2025)",
+    "doc_type": "main_lcwip",
+    "mentions_pct": true,
+    "pct_usage_depth": 2,
+    "pct_in_prioritisation": false,
+    "pct_scenarios_used": ["Government Target", "E-bike"],
+    "key_other_tools": ["Census 2011", "Census 2021", "Active Lives Survey", "LTN 1/20"]
+  },
+  {
+    "doc_id": "leg_0179",
+    "title": "Bay Trails Torbay LCWIP",
+    "doc_type": "main_lcwip",
+    "mentions_pct": true,
+    "pct_usage_depth": 3,
+    "pct_in_prioritisation": false,
+    "pct_scenarios_used": ["Baseline"],
+    "key_other_tools": ["Strava Metro", "Commonplace", "Healthy Streets", "WRAT (Walking Route Audit Tool)", "Census 2011"]
+  },
+  {
+    "doc_id": "leg_0240",
+    "title": "Sheffield Cycle Forum Notes (7 June 2018)",
+    "doc_type": "meeting_minutes_or_admin",
+    "mentions_pct": true,
+    "pct_usage_depth": 1,
+    "pct_in_prioritisation": false,
+    "pct_scenarios_used": ["E-bike"],
+    "key_other_tools": []
+  }
+]

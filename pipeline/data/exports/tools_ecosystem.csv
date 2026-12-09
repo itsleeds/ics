@@ -1,0 +1,2064 @@
+tool_canonical,category,n_docs,n_ltas,n_docs_with_pct
+Census 2011,census_or_national_dataset,154,59,144
+LTN 1/20,dft_or_ate_official_tool,152,58,128
+DfT LCWIP Technical Guidance,dft_or_ate_official_tool,110,50,102
+WRAT (Walking Route Audit Tool),dft_or_ate_official_tool,110,44,106
+Route Selection Tool (RST),dft_or_ate_official_tool,105,44,98
+Ordnance Survey / MasterMap,gis_or_spatial_network,55,35,43
+Index of Multiple Deprivation (IMD),census_or_national_dataset,61,34,60
+Census 2021,census_or_national_dataset,59,32,57
+Strava Metro,crowdsourced_or_sensor_data,67,29,64
+National Travel Survey,census_or_national_dataset,46,27,43
+Healthy Streets,design_or_audit_tool,43,27,40
+STATS19 Collision Data,census_or_national_dataset,40,23,36
+AMAT (Active Mode Assessment Tool),dft_or_ate_official_tool,33,19,32
+ArcGIS,gis_or_spatial_network,21,18,18
+Active Lives Survey,census_or_national_dataset,32,17,31
+CLoS (Cycling Level of Service),design_or_audit_tool,27,17,26
+OpenStreetMap,gis_or_spatial_network,28,15,19
+Commonplace,crowdsourced_or_sensor_data,23,12,19
+CycleStreets,open_active_travel_tool,17,10,17
+DfT TAG / WebTAG,dft_or_ate_official_tool,13,10,12
+Modeshift STARS,other,16,8,14
+Junction Assessment Tool (JAT),dft_or_ate_official_tool,10,7,5
+"Gear Change (DfT, 2020)",dft_or_ate_official_tool,8,7,5
+CyIPT,open_active_travel_tool,11,5,11
+"Gear Change (DfT, 2020)",other,5,4,5
+Gear Change (2020),other,4,4,4
+Manual for Streets 1 & 2,design_or_audit_tool,4,4,4
+2011 School Census,census_or_national_dataset,9,3,9
+DfT Early Assessment and Sifting Tool (EAST),dft_or_ate_official_tool,6,3,6
+Transport for London Pedestrian Comfort Guidance,design_or_audit_tool,5,3,5
+Active Travel England,dft_or_ate_official_tool,4,3,3
+DfT Local Cycling and Walking Infrastructure Plans: Technical Guidance for Local Authorities (2017),dft_or_ate_official_tool,4,3,3
+Gear Change,dft_or_ate_official_tool,4,3,2
+Google Street View,other,4,3,4
+Google Streetview,other,4,3,4
+TRACC,commercial_transport_model,4,3,4
+Active People Survey,census_or_national_dataset,3,3,3
+Active Travel England (ATE),dft_or_ate_official_tool,3,3,3
+Air Quality Management Areas (AQMA),other,3,3,3
+Bikeability,other,3,3,3
+Cycling and Walking Investment Strategy (CWIS),dft_or_ate_official_tool,3,3,3
+GIS software,gis_or_spatial_network,3,3,3
+HM Treasury Green Book,other,3,3,3
+Inclusive Mobility,dft_or_ate_official_tool,3,3,3
+Local Transport Note (LTN) 1/20,design_or_audit_tool,3,3,1
+London Cycling Design Standards (LCDS),design_or_audit_tool,3,3,3
+Manual for Streets,design_or_audit_tool,3,3,3
+Multi-Criteria Appraisal Tool (MCAT),consultancy_bespoke_tool,3,3,3
+National Cycle Network (NCN),other,3,3,2
+Widen My Path,crowdsourced_or_sensor_data,3,3,3
+widenmypath.com,crowdsourced_or_sensor_data,3,3,3
+Multi-Criteria Assessment Framework (MCAF),consultancy_bespoke_tool,8,2,7
+Manual for the Streets,design_or_audit_tool,6,2,6
+DfT Transport Statistics for Great Britain 2021,census_or_national_dataset,5,2,5
+Experian Mosaic,other,5,2,5
+WSP OD mapping,consultancy_bespoke_tool,5,2,5
+GIS analysis / 2km walking isochrones,gis_or_spatial_network,4,2,4
+London Cycling Design Standards,design_or_audit_tool,4,2,3
+Sport England Local Sport Profiles,census_or_national_dataset,4,2,4
+widenmypath.com,other,4,2,4
+Air Quality Management Areas,other,3,2,3
+DfT Active Mode Appraisal Toolkit,dft_or_ate_official_tool,3,2,3
+Manual for Streets / Manual for Streets 2,design_or_audit_tool,3,2,3
+Mesh Density,design_or_audit_tool,3,2,1
+School Census 2010/11,census_or_national_dataset,3,2,3
+WCHAR,design_or_audit_tool,3,2,3
+2011 National School Census,census_or_national_dataset,2,2,2
+2011 School Census data,census_or_national_dataset,2,2,2
+2011 school census data,census_or_national_dataset,2,2,2
+ATE Route Check Tool,dft_or_ate_official_tool,2,2,2
+Air Quality Management Area (AQMA) mapping,other,2,2,1
+Air Quality Management Areas (AQMAs),other,2,2,2
+British Social Attitudes Survey,other,2,2,2
+Census 2001 (Method of Travel to Work),census_or_national_dataset,2,2,2
+Crashmap,other,2,2,1
+Cycling and Walking Investment Strategy (2017),dft_or_ate_official_tool,2,2,1
+Cycling and Walking Investment Strategy (CWIS / CWIS2),dft_or_ate_official_tool,2,2,1
+Cycling and Walking Investment Strategy (CWIS),other,2,2,2
+"Cycling and Walking Investment Strategy (CWIS, 2017)",dft_or_ate_official_tool,2,2,2
+"Cycling and Walking Investment Strategy (CWIS, 2017)",other,2,2,2
+"Cycling and Walking Investment Strategy (DfT, 2017)",other,2,2,2
+DfT Local Cycling and Walking Infrastructure Plan Technical Guidance for Local Authorities,dft_or_ate_official_tool,2,2,1
+DfT Local Cycling and Walking Infrastructure Plans Technical Guidance (2017),dft_or_ate_official_tool,2,2,2
+DfT Local Cycling and Walking Infrastructure Plans Technical Guidance for Local Authorities (2017),dft_or_ate_official_tool,2,2,2
+DfT road traffic statistics (roadtraffic.dft.gov.uk),census_or_national_dataset,2,2,2
+GIS analysis / 2km isochrone mapping,gis_or_spatial_network,2,2,2
+Gear Change,other,2,2,2
+Gear Change (2020),dft_or_ate_official_tool,2,2,0
+"Gear Change: A bold vision for cycling and walking (DfT, 2020)",dft_or_ate_official_tool,2,2,2
+"Gear Change: A bold vision for cycling and walking (DfT, 2020)",other,2,2,2
+Google Maps,open_active_travel_tool,2,2,2
+Google Maps,other,2,2,2
+Highway Code (2022 updates),dft_or_ate_official_tool,2,2,2
+Inclusive Mobility (DfT),design_or_audit_tool,2,2,2
+Indices of Multiple Deprivation,census_or_national_dataset,2,2,2
+National Cycle Network,other,2,2,1
+ONS 2016 population estimates,census_or_national_dataset,2,2,2
+Public Rights of Way (PROW) dataset,gis_or_spatial_network,2,2,2
+Public Rights of Way (PROW) network,other,2,2,1
+Public Rights of Way (PRoW) dataset,other,2,2,2
+Public Rights of Way network dataset,other,2,2,1
+Rapid Cycleway Prioritisation Tool (RCPT),dft_or_ate_official_tool,2,2,1
+Rights of Way Improvement Plan,other,2,2,2
+Rights of Way Improvement Plan (ROWIP),other,2,2,0
+Sustrans 'Bike Life' survey,other,2,2,2
+Sustrans Earthlight platform,consultancy_bespoke_tool,2,2,2
+Vivacity Sensors,crowdsourced_or_sensor_data,2,2,2
+WSP OD mapping (bespoke origin-destination dataset),consultancy_bespoke_tool,2,2,2
+Welsh Active Travel Design Guidance,design_or_audit_tool,2,2,2
+West of England LCWIP 2020-2036,other,2,2,2
+Indices of Multiple Deprivation 2019 (MHCLG),census_or_national_dataset,7,1,7
+DfT Local Cycling and Walking Infrastructure Plans – Technical Guidance,dft_or_ate_official_tool,6,1,6
+Active Travel England Self-Assessment (December 2023),dft_or_ate_official_tool,5,1,5
+"London Cycling Design Standards (TfL, 2018)",design_or_audit_tool,5,1,5
+Steer's Cycling Potential Index (CPI),consultancy_bespoke_tool,5,1,5
+Wiltshire Council Highways (2017) Costs of highway works,other,5,1,5
+Air Quality Consultants Ltd. (2017) Health Impacts of Air Pollution in Bristol,other,4,1,3
+Transport for Greater Manchester and Transport for London cost publications,other,4,1,4
+Census Data,census_or_national_dataset,3,1,0
+Central Bedfordshire Highways Construction Standards and Specifications Guidance / Planning Design Guide,other,3,1,0
+DfT Local Cycling & Walking Infrastructure Plans Technical Guidance,dft_or_ate_official_tool,3,1,0
+GIS / online mapping,gis_or_spatial_network,3,1,3
+Google Maps / Street View,other,3,1,3
+Green Wheel Masterplans,other,3,1,0
+Hertfordshire Travel Survey,other,3,1,3
+"Highway Code (2022 revision, Rule H2)",dft_or_ate_official_tool,3,1,0
+LTN 2/08 (Table 1.3),dft_or_ate_official_tool,3,1,3
+Local Transport Note (LTN) 1/20: Cycle Infrastructure Design,dft_or_ate_official_tool,3,1,0
+Manual for Streets (2007) and Manual for Streets 2 (2010),design_or_audit_tool,3,1,3
+Manual for Streets 1 (2007) and 2 (2010),dft_or_ate_official_tool,3,1,3
+My Central Bedfordshire online mapping system,gis_or_spatial_network,3,1,0
+Online cycle route planning tools (unnamed),open_active_travel_tool,3,1,3
+Oxfordshire Strategic Active Travel Network (SATN),other,3,1,3
+Public Rights of Way dataset (rowmaps.com / Open Government Licence),gis_or_spatial_network,3,1,3
+"Strategic Cycling Analysis (TfL, 2017)",other,3,1,3
+Taylor and Hiblin (2017) Typical costs of cycling interventions: interim analysis of Cycle City Ambition schemes,other,3,1,3
+Walk Once a Week (Living Streets),other,3,1,3
+Wiltshire Active Travel Infrastructure Design Standards,design_or_audit_tool,3,1,3
+Wiltshire Local Plan Transport Review (January 2021),other,3,1,3
+2011 National Schools Census,census_or_national_dataset,2,1,2
+2011 School cycling Census,census_or_national_dataset,2,1,2
+2020 Lower Super Output Area (LSOA) mid-year population estimates,census_or_national_dataset,2,1,2
+"A Guide to Inclusive Cycling, Wheels for Wellbeing, Edition 4, December 2020",other,2,1,2
+Active Travel England (ATE) Self-Assessment (December 2023),dft_or_ate_official_tool,2,1,2
+Ad hoc walking surveys using CCTV cameras,crowdsourced_or_sensor_data,2,1,2
+AddressBase Plus,other,2,1,2
+Automated cycle/pedestrian count equipment,crowdsourced_or_sensor_data,2,1,0
+Baseline and follow-on transport count data,other,2,1,0
+Beryl Bikes cycle hire scheme data,other,2,1,0
+CIHT Designing for Walking guidance,design_or_audit_tool,2,1,2
+Census,census_or_national_dataset,2,1,2
+Census Journey to Work data,census_or_national_dataset,2,1,2
+Central Bedfordshire Travel Choices route maps (2015),other,2,1,0
+Cheshire East local and regional cycle route network,gis_or_spatial_network,2,1,2
+Cheshire Rights of Way Improvement Plan (2011-2026),other,2,1,2
+County Durham LCWIP Programme Report,other,2,1,2
+CrashMap,census_or_national_dataset,2,1,2
+Cycle City Ambition Programme: Baseline and Interim Report (March 2017),other,2,1,0
+DCLG Indices of Multiple Deprivation (health inequality domain),census_or_national_dataset,2,1,2
+DataShine (commute.datashine.org.uk),open_active_travel_tool,2,1,2
+DfT Local Cycling and Walking Infrastructure Plans Technical Guidance for Local Authorities,dft_or_ate_official_tool,2,1,1
+DfT Local Cycling and Walking Infrastructure Plans: Technical Guidance (2017),dft_or_ate_official_tool,2,1,2
+DfT Traffic Counts / Road Traffic Statistics (manual count points),census_or_national_dataset,2,1,2
+"DfT Typical costs of cycling interventions (Cycle City Ambition schemes, Jan 2017)",other,2,1,2
+"DfT cycle route audit tool (five design criteria: directness, gradient, safety, connectivity, comfort)",design_or_audit_tool,2,1,2
+Google Maps / Google My Maps,gis_or_spatial_network,2,1,2
+Greater Manchester Cycle Design Guidance and Standards (TfGM),design_or_audit_tool,2,1,2
+"Guidance on the use of tactile paving surfaces, DfT, 2007",other,2,1,2
+Guildford Local Plan (Policy ID9),other,2,1,1
+HCA Additionality Guide (2014),other,2,1,2
+"HCC existing cycle facilities dataset (off-road tracks, shared footways, advisory lanes)",gis_or_spatial_network,2,1,2
+"Health Equity Assessment Tool (HEAT), Public Health England",other,2,1,2
+Hertfordshire Cycling Map for Travel and Leisure,other,2,1,2
+"Highway Construction Details (700 Series) Vols 1 & 2, Warwickshire County Council, Issue 1 Feb 2021",other,2,1,2
+IPSOS/MORI National Highways Satisfaction Survey (2010),other,2,1,2
+Inclusive Mobility,design_or_audit_tool,2,1,2
+Inclusive Mobility (DfT),dft_or_ate_official_tool,2,1,2
+Inclusive Mobility – A Guide to Best Practice on Access to Pedestrian and Transport Infrastructure (2021),dft_or_ate_official_tool,2,1,2
+"Inclusive Mobility – A Guide to Best Practice on Access to Pedestrian and Transport Infrastructure, DfT, 2005",other,2,1,2
+Isochrone mapping,gis_or_spatial_network,2,1,2
+Kent Design Guide,design_or_audit_tool,2,1,2
+LCWIPs Technical Guidance for Local Authorities (DfT),dft_or_ate_official_tool,2,1,2
+LTN 01/20 Cycle Infrastructure Design,dft_or_ate_official_tool,2,1,2
+Living Streets and Transport for London Liveable Neighbourhood guidance,other,2,1,2
+Local pedestrian and cycle counts,other,2,1,2
+London Cycle Design Standards (TfL),design_or_audit_tool,2,1,2
+Manual for Streets / Highway Code,design_or_audit_tool,2,1,2
+"Manual for Streets 1 (DfT, 2007) and 2 (CIHT, September 2010)",other,2,1,2
+Microsoft Excel (VLookup),other,2,1,2
+Miro online whiteboard,other,2,1,2
+Mobycon stakeholder network planning workshop,other,2,1,2
+National Cycle Network (Sustrans),gis_or_spatial_network,2,1,2
+Network Management Duty Guidance,dft_or_ate_official_tool,2,1,2
+Norfolk Cycling and Walking Strategy 2017,other,2,1,0
+Norfolk Local Transport Plan 4 indicators and targets,other,2,1,0
+Norwich City Centre Public Spaces Plan / Public Realm Action Plan,other,2,1,0
+Nottinghamshire local route assessment tool,consultancy_bespoke_tool,2,1,2
+OCC permanent cycle counters,crowdsourced_or_sensor_data,2,1,2
+"OCC permanent cycle counters (A4095, Long Hanborough)",crowdsourced_or_sensor_data,2,1,2
+OS Zoomstack,gis_or_spatial_network,2,1,2
+Office for National Statistics population data,census_or_national_dataset,2,1,0
+Online cycle route planning tools,open_active_travel_tool,2,1,2
+"Oxfordshire Cycling Design Standards (OCC, 2017)",design_or_audit_tool,2,1,2
+"Oxfordshire Walking Design Standards (OCC, 2017)",design_or_audit_tool,2,1,2
+Oxfordshire Walking and Cycling Design Standards (2017),design_or_audit_tool,2,1,2
+Pedal Peak Phase 2 Final Project Report,other,2,1,2
+Phil Jones Associates (PJA) cycling demand and scheme prioritisation work,consultancy_bespoke_tool,2,1,2
+"Planning for Walking Toolkit (TfL, 2020)",design_or_audit_tool,2,1,2
+Portsmouth City Council Active Travel Map,other,2,1,2
+Public Health England (2018) Cycling and walking for individual and population health benefits,other,2,1,1
+"ROMEF cycle (Hills and Junge, 2010)",other,2,1,2
+Rapid Cycleway Prioritisation Tool (RCPT),open_active_travel_tool,2,1,2
+Road Safety Audit,design_or_audit_tool,2,1,0
+"Road Safety Audit, DMRB GG119, Revision 2, January 2020",design_or_audit_tool,2,1,2
+Safety data counts and safety survey responses,other,2,1,0
+School Travel Demand Surveys 2021,census_or_national_dataset,2,1,2
+StreetView imagery review,other,2,1,2
+Sustrans 2009 network mapping,other,2,1,0
+Sustrans Cycle and Pedestrian Access Strategy (2013),other,2,1,2
+Sustrans National Cycle Network,other,2,1,2
+TEMPro,commercial_transport_model,2,1,2
+TRICS,other,2,1,0
+Taylor and Hiblin (2017) Typical costs of cycling interventions,other,2,1,2
+Traffic count data,other,2,1,0
+Traffic flow data,other,2,1,2
+TrafficMaster delay data (DfT),census_or_national_dataset,2,1,2
+WHO HEAT,dft_or_ate_official_tool,2,1,2
+WSP OD mapping (origin-destination mapping),consultancy_bespoke_tool,2,1,2
+WSP route audit materials and guidance notes,consultancy_bespoke_tool,2,1,2
+WSP/HCC LCWIP GIS Model,consultancy_bespoke_tool,2,1,2
+"Warwickshire Design Guide, Warwickshire County Council, January 2022",other,2,1,2
+Warwickshire Joint Strategic Needs Assessment (JSNA),other,2,1,2
+"Warwickshire Towpaths Transport Strategy mini audits (TTC, 2023)",consultancy_bespoke_tool,2,1,2
+West Cumbria Transport Model,commercial_transport_model,2,1,2
+aqicn.org Real-time Air Quality Index,other,2,1,2
+betterbybike.info regional cycle maps,open_active_travel_tool,2,1,2
+'Beat the Street' Torbay resident survey (2018),other,1,1,1
+'Competent 12-year-old' and 'double buggy' tests,design_or_audit_tool,1,1,0
+'Core walking zones' identification,design_or_audit_tool,1,1,1
+'Everyday Trips' desire line analysis,consultancy_bespoke_tool,1,1,1
+'Everyday Trips' desire line clustering (hexagon grid + K-means),consultancy_bespoke_tool,1,1,1
+'Everyday' trips origin-destination desire line analysis (0.25km² hexagon grid),consultancy_bespoke_tool,1,1,1
+'Improving Wiltshire's Rail Offer: Cycle and Pedestrian access study' (2013) / LSTF Cycle and Pedestrian Demand,other,1,1,1
+'Last Mile' Town Centre study (to be commissioned 2019),consultancy_bespoke_tool,1,1,1
+'Let's Talk Oxfordshire' online consultation platform,other,1,1,1
+'Let's Talk Oxfordshire' online engagement platform,other,1,1,1
+'Let's Talk' online consultation platform,other,1,1,1
+'Roads in Herts' design guide (HCC),design_or_audit_tool,1,1,1
+'Streets Reimagined' facility table,other,1,1,1
+'Streets Reimagined' walking facility table,other,1,1,1
+'The Walking Interventions Toolkit' (Sustrans Walkability Review),consultancy_bespoke_tool,1,1,1
+'Walk to School' programmes,other,1,1,1
+'Walk. Ride. Thrive' online mapping tool,other,1,1,1
+'Walking and Cycling Action Group Suggested Network' dataset,other,1,1,1
+'Walking the Riding' website,other,1,1,1
+'Well Managed Highway Infrastructure: A Code of Practice' (October 2016),other,1,1,1
+'West Sussex Network' resident-plotted route dataset (2016 consultation),other,1,1,1
+1.5m footway width standard,design_or_audit_tool,1,1,0
+10m contour / topography analysis,gis_or_spatial_network,1,1,1
+"13 typical improvements audit package (Attractiveness, Comfort, Directness, Safety, Coherence)",design_or_audit_tool,1,1,1
+1:40 crossfall design standard,design_or_audit_tool,1,1,0
+20 Minute Isochrone / 2-minute (100m) resident catchment,gis_or_spatial_network,1,1,0
+20-minute walking and cycling isochrone (catchment) mapping,consultancy_bespoke_tool,1,1,1
+20-minute walking and cycling isochrone catchment mapping,gis_or_spatial_network,1,1,1
+20-minute walking and cycling isochrone mapping,gis_or_spatial_network,1,1,1
+20-minute walking distance zone (isochrone),gis_or_spatial_network,1,1,1
+2001 Census (Method of Travel to Work),census_or_national_dataset,1,1,1
+2011 Community Survey,other,1,1,1
+2011 Exeter City Centre Report / 2010 pedestrian intercept surveys,other,1,1,1
+"2011 School Census (DfE, 2011)",census_or_national_dataset,1,1,1
+2011 School Census (via PCT),census_or_national_dataset,1,1,1
+2011 Schools Census,census_or_national_dataset,1,1,1
+2011 Schools Census (Department for Education),census_or_national_dataset,1,1,1
+2016 Cycle Working Group report,other,1,1,1
+2020 LSOA mid-year population estimates (ONS),census_or_national_dataset,1,1,1
+"2020 Town Audits (Dover, Sandwich, Deal, Aylesham) and Three Towns Report",design_or_audit_tool,1,1,1
+2021 Air Quality Annual Status Report (Cornwall Council),other,1,1,1
+2021 national Census,census_or_national_dataset,1,1,0
+2022 updates to the Highway Code,dft_or_ate_official_tool,1,1,1
+2026 Cheshire East Active Travel Strategy,other,1,1,0
+2026 Cheshire East Local Transport Plan,other,1,1,0
+250m isochrone / 400m diameter Core Walking Zone method,consultancy_bespoke_tool,1,1,1
+26-metric bespoke scheme prioritisation framework (Part A effectiveness / Part B deliverability),consultancy_bespoke_tool,1,1,1
+2km isochrone mapping from Core Walking Zone centroids,gis_or_spatial_network,1,1,1
+30-minute cycle and walking isochrone (access) mapping,gis_or_spatial_network,1,1,1
+30-minute walking and cycling isochrone analysis,gis_or_spatial_network,1,1,1
+50m x 50m grid quantified heatmap ('X-Ray Map'),consultancy_bespoke_tool,1,1,1
+50m x 50m grid quantitative heat map,consultancy_bespoke_tool,1,1,1
+5km/10km cycling catchments and 400m/2km walking catchments (isochrone analysis),gis_or_spatial_network,1,1,1
+800m rail station walking catchment analysis,consultancy_bespoke_tool,1,1,1
+800m walking catchment analysis (Town Hall),gis_or_spatial_network,1,1,1
+85th percentile speed / traffic flow data,other,1,1,0
+85th percentile speed data,other,1,1,0
+85th percentile speed data / Speed Management Strategy,design_or_audit_tool,1,1,0
+A Step Change in Cycling in Liverpool Final Report 2009,other,1,1,1
+A13 Safer Roads Fund (DfT),other,1,1,1
+A381 East Street Stage 1 Road Safety Audit (Nov 2020),design_or_audit_tool,1,1,1
+A44/A361 New Street Junction Safety Scheme (2024 report),other,1,1,1
+A534 Nantwich Road Cycling Collision Assessment (2017),other,1,1,1
+AADT 2020 traffic count data,other,1,1,1
+AADT traffic count data (2018 counts),other,1,1,1
+AADT traffic flow data (2022),other,1,1,1
+ATOC / Rail Delivery Group Bike-Rail programme monitoring,other,1,1,0
+"Abingdon Liveable Streets proposals (Abingdon Cycling and Walking Network Plan, 2020)",other,1,1,1
+"Access fund workplace, community and school engagement surveying and personal travel planning results 2016-2019",other,1,1,1
+Active Access for Growth (ESCC travel behaviour change programme),other,1,1,0
+Active Cumbria (2021),other,1,1,1
+Active Cumbria (2021) data,other,1,1,1
+Active Cumbria (2021) survey data,other,1,1,1
+Active Cumbria (2022),other,1,1,1
+Active Cumbria (2022) / Sport England Active People profiling,census_or_national_dataset,1,1,1
+Active Cumbria (2022) activity data,other,1,1,1
+Active Humber (data),other,1,1,1
+Active Streets,other,1,1,0
+Active Sunderland / Viewranger route platform,other,1,1,1
+Active Travel (Wales) Act 2013 Design Guidance,design_or_audit_tool,1,1,1
+Active Travel (Wales) Act 2013 design guidance,design_or_audit_tool,1,1,1
+Active Travel (Wales) Design Guidance,design_or_audit_tool,1,1,1
+Active Travel Collisions data,census_or_national_dataset,1,1,1
+Active Travel England (ATE),other,1,1,1
+Active Travel England (ATE) Scheme Review tools,dft_or_ate_official_tool,1,1,1
+Active Travel England (ATE) capability and ambition audit,dft_or_ate_official_tool,1,1,0
+Active Travel England (ATE) funding and performance assessment,dft_or_ate_official_tool,1,1,1
+Active Travel England (ATE) funding requirements,dft_or_ate_official_tool,1,1,0
+Active Travel England (ATE) tools,dft_or_ate_official_tool,1,1,1
+Active Travel England (Government inspectorate),dft_or_ate_official_tool,1,1,0
+Active Travel England (funding and design support),dft_or_ate_official_tool,1,1,0
+"Active Travel England / DfT Active Travel Fund, Levelling Up Fund",dft_or_ate_official_tool,1,1,1
+Active Travel England Active Travel Fund 4 Uplift Tool (unit cost rates),dft_or_ate_official_tool,1,1,1
+Active Travel England Review tools,dft_or_ate_official_tool,1,1,1
+Active Travel England Uplifts Tool,dft_or_ate_official_tool,1,1,1
+Active Travel England Uplifts Tool (and Cost Benchmarks spreadsheet),dft_or_ate_official_tool,1,1,1
+Active Travel England design standards and upskilling programme,dft_or_ate_official_tool,1,1,1
+Active Travel England performance assessment,dft_or_ate_official_tool,1,1,1
+Active Travel England planning application assessment toolkit,dft_or_ate_official_tool,1,1,1
+Active Travel England planning assessment framework (emerging guidance),dft_or_ate_official_tool,1,1,1
+Active Travel England project quality assurance,dft_or_ate_official_tool,1,1,0
+Active Travel England recommended tools (cycle network planning),dft_or_ate_official_tool,1,1,1
+Active Travel England rural guidance (anticipated),dft_or_ate_official_tool,1,1,0
+Active Travel England scheme review and design assistance tools,dft_or_ate_official_tool,1,1,1
+Active Travel England suite of design and assessment tools,dft_or_ate_official_tool,1,1,0
+Active Travel Fund (ATF) scheme consultation,other,1,1,1
+Active Travel Fund bids,dft_or_ate_official_tool,1,1,0
+"Active Travel Fund consultation (BHCC, 2021)",other,1,1,1
+Active Travel Fund programme,other,1,1,0
+Active Travel Logic Map (Nottingham/Derby TCF bid),consultancy_bespoke_tool,1,1,1
+"Active Travel: local authority toolkit (DfT, 2022)",dft_or_ate_official_tool,1,1,1
+Ad hoc CCTV-based walking surveys,crowdsourced_or_sensor_data,1,1,1
+Adjacent Existing Leisure Corridor (prioritisation criterion),other,1,1,0
+Adjacent Forecast High Commuting Corridor (prioritisation criterion),other,1,1,0
+Adopted 2015 Local Plan,other,1,1,0
+Adopted King's Lynn Transport Strategy,other,1,1,0
+Adopted Neighbourhood Plans review,other,1,1,0
+Aerial imagery / aerial views,gis_or_spatial_network,1,1,0
+Air Quality (Annual Mean NO2 Levels),census_or_national_dataset,1,1,1
+Air Quality Management Area (NO2) mapping / monitoring,other,1,1,1
+Air Quality Management Area mapping / Wiltshire Air Quality Action Plan,other,1,1,0
+Air Quality Management Areas (AQMA),census_or_national_dataset,1,1,1
+Air Quality Management Areas (AQMA) dataset,other,1,1,1
+Air Quality Management Areas (AQMA) designation,other,1,1,1
+Air Quality Management Areas / Air Quality Local Plan modelling,other,1,1,1
+Air Quality Management Areas / National Air Quality Strategy,other,1,1,1
+Air Quality NO2 Estimated Annual Mean for 2022,other,1,1,1
+Air quality (NO2 concentration) mapping,other,1,1,1
+Air quality / Annual NO2 concentration dataset,other,1,1,1
+Air quality / NO2 concentration data,other,1,1,1
+Air quality / PM2.5 concentration data (2019),other,1,1,1
+Air quality NO2 concentration dataset,other,1,1,1
+Air quality data / AQMA monitoring (VoWHDC Air Quality Annual Status Reports),other,1,1,1
+Aldred et al (2017) systematic review,other,1,1,1
+All Ages and Abilities (AAA) design framework,design_or_audit_tool,1,1,1
+"Allerdale Transport Improvements Study, 2018",other,1,1,1
+"Amey Cycling Feasibility Report, Moss Pit, Cannock Road and Weeping Cross (COSTCDC5298/001, Revision Final May 2016)",other,1,1,0
+Annual Average Daily Traffic (AADT) and speed data,other,1,1,1
+Annual Bicycle Account,other,1,1,1
+Annual School Census 2023,census_or_national_dataset,1,1,1
+"Annual School Travel Survey (October 2020, 75 schools)",other,1,1,1
+Annual Walking and Cycling Account,other,1,1,0
+Annual average daily flow cycle counts (DfT and City Council),other,1,1,1
+Annual average daily traffic flow counts (DfT road traffic statistics),other,1,1,1
+Annual colleague travel survey (proposed),other,1,1,1
+Annual cordon count / Reading's Annual Monitoring Surveys,other,1,1,1
+Annual cycle flow monitoring surveys (40 'Greenway' and 'Radial' count locations),other,1,1,1
+Annual school travel survey,other,1,1,1
+ArcMap Network Analyst extension,gis_or_spatial_network,1,1,1
+Area Porosity Analysis (GIS),consultancy_bespoke_tool,1,1,1
+Area Sustainable Transport Package (STP) feasibility studies and Road Space Audits,design_or_audit_tool,1,1,1
+Areas of deprivation dataset,other,1,1,1
+Arrive Happy website,other,1,1,1
+Arup Active Train Station report,other,1,1,1
+Assessment map figures 9 and 10,gis_or_spatial_network,1,1,0
+Atkins 'A44 & A4260 Corridor Study' (2017),other,1,1,1
+"Atkins feasibility study (Packway to Nett Road, Shrewton)",other,1,1,1
+Atkins workplace/employer cluster analysis (April 2019),consultancy_bespoke_tool,1,1,1
+AutoCAD,other,1,1,1
+Automated Traffic Counters (ATC),crowdsourced_or_sensor_data,1,1,1
+Automated cycle route monitoring/counting equipment,crowdsourced_or_sensor_data,1,1,0
+Automatic Traffic Count (ATC) infrastructure,other,1,1,1
+Automatic counters,crowdsourced_or_sensor_data,1,1,1
+Automatic pedestrian and cycle counts / local traffic counts,crowdsourced_or_sensor_data,1,1,1
+Automatic traffic count (8-24 May 2018),other,1,1,1
+"Automatic traffic, pedestrian and cycle counters",crowdsourced_or_sensor_data,1,1,1
+Available Walking Routes Policy,other,1,1,0
+Avebury World Heritage Site Transport Strategy,other,1,1,1
+BAE Systems staff travel survey (2019),other,1,1,1
+BCP Climate and Ecological Emergency Action Plan,other,1,1,0
+BCP Congestion Study (2018),other,1,1,1
+BCP Council 'Have Your Say' online platform,other,1,1,1
+BCP Council LCWIP (2022),other,1,1,1
+BCP Council Travel Survey (2019),other,1,1,1
+BEIS 2019 climate emissions data,census_or_national_dataset,1,1,1
+BMJ Open (e070704) study,other,1,1,1
+BSI PAS 121 / BSH300 2018 Part 12 (Design of an accessible and inclusive built environment),design_or_audit_tool,1,1,1
+BTN BikeShare journey data,other,1,1,1
+Banbury Active Travel Supporters (BATS-CAG) route testing,other,1,1,1
+Barrow Borough Local Plan 2016-2031 (Policy I4: Sustainable Travel Choices),other,1,1,1
+Basildon Borough Local Plan strategic development locations dataset,other,1,1,1
+Basingstoke Town Centre Masterplan / new movement and access strategy,other,1,1,0
+Bedwell Report (2016) cycle network audit,other,1,1,1
+Beelines (Manchester / TfGM),design_or_audit_tool,1,1,1
+Benchmark cost model (2025 prices),consultancy_bespoke_tool,1,1,1
+Benchmark cost model (Section 6.3),consultancy_bespoke_tool,1,1,1
+Benefit Cost Ratio (BCR),other,1,1,0
+Beryl Bikes cycle hire scheme data (Norwich),other,1,1,0
+Beryl Bikes cycle hire scheme operational data,other,1,1,0
+Beryl Bikes operational data (Norwich),other,1,1,0
+Beryl bike share scheme data,other,1,1,1
+Bespoke 2024 cycle route assessment and ranking framework (Table 7-4),consultancy_bespoke_tool,1,1,1
+Bespoke Appraisal Scoring Matrix (Appendix A),consultancy_bespoke_tool,1,1,1
+Bespoke Exeter cycling model,consultancy_bespoke_tool,1,1,1
+Bespoke GIS origin-destination model (Devon Countywide LCWIP),consultancy_bespoke_tool,1,1,1
+Bespoke LCWIP prioritisation criteria,consultancy_bespoke_tool,1,1,0
+Bespoke LCWIP prioritisation framework (multicriteria),consultancy_bespoke_tool,1,1,1
+Bespoke Stage 3/4 Walking and Cycling Network Assessment Tables (1-9 scoring matrix),consultancy_bespoke_tool,1,1,0
+Bespoke Towcester prioritisation matrix,consultancy_bespoke_tool,1,1,1
+Bespoke WSP walking flow model,consultancy_bespoke_tool,1,1,0
+Bespoke WSP/NNC Prioritisation Framework,consultancy_bespoke_tool,1,1,1
+Bespoke active travel modelling tool (unnamed),consultancy_bespoke_tool,1,1,0
+Bespoke appraisal scoring matrix and benchmark cost model,consultancy_bespoke_tool,1,1,1
+Bespoke cycle infrastructure audit (1-5 quality scoring),design_or_audit_tool,1,1,1
+Bespoke desire line mapping tool (two-way trips between destination pairings),consultancy_bespoke_tool,1,1,0
+Bespoke indicative cost estimation model (unit rates + 40% risk budget),consultancy_bespoke_tool,1,1,1
+"Bespoke junction scoring framework (Best 7-9 / Middling 4-6 / Poor 1-3, with subtractions and 'fail' criteria)",design_or_audit_tool,1,1,0
+Bespoke prioritisation scoring matrix (Policy/Effectiveness/Deliverability),consultancy_bespoke_tool,1,1,1
+Bespoke prioritisation scoring matrix (Tables 5-7),consultancy_bespoke_tool,1,1,1
+"Bespoke prioritisation scoring mechanism (effectiveness, policy, economic, deliverability)",consultancy_bespoke_tool,1,1,0
+Bespoke route appraisal scoring matrix (Appendix A),consultancy_bespoke_tool,1,1,1
+Bespoke route audit process (cycle and walking route audits),consultancy_bespoke_tool,1,1,1
+Bespoke scheme prioritisation & appraisal framework (City Science),consultancy_bespoke_tool,1,1,1
+Bespoke scheme prioritisation scoring matrix,consultancy_bespoke_tool,1,1,1
+Bespoke scheme prioritisation scoring matrix (Effectiveness / Policy / Deliverability / Economic),consultancy_bespoke_tool,1,1,0
+Bespoke scheme prioritisation scoring matrix (consultants and officers),consultancy_bespoke_tool,1,1,1
+Bespoke scheme prioritisation scoring mechanism,consultancy_bespoke_tool,1,1,1
+"Bespoke subjective network audit scoring framework (links, junctions, off-road)",design_or_audit_tool,1,1,0
+Bespoke technical analysis tool (Nottinghamshire County Council / D2N2 LCWIP technical analysis),consultancy_bespoke_tool,1,1,0
+Bespoke two-step appraisal framework (Effectiveness & Needs + Deliverability) with proximity scoring table,consultancy_bespoke_tool,1,1,1
+Bespoke unit-rate cost estimation model (Appendix C),consultancy_bespoke_tool,1,1,1
+"Bespoke walking link condition scoring framework (Best 7-9 / Middling 4-6 / Poor 1-3, with subtractions and 'fail' criteria)",design_or_audit_tool,1,1,0
+Bespoke weighted route prioritisation tool,consultancy_bespoke_tool,1,1,0
+Bespoke weighted scheme appraisal framework (Table 5-1),consultancy_bespoke_tool,1,1,1
+Better Places Plymouth programme,other,1,1,0
+BetterPoints,crowdsourced_or_sensor_data,1,1,1
+BetterPoints,other,1,1,1
+BetterPoints app,crowdsourced_or_sensor_data,1,1,0
+Big Conversation online surveys and interactive pin-drop maps,other,1,1,1
+"Bike Life survey (Sustrans, 2017)",other,1,1,1
+Bikeability cycle training,other,1,1,1
+Bikeability level 2 standard,other,1,1,0
+Bikeability levels (Level 2 / Level 3),other,1,1,0
+Bikeability-level-based cycling provision audit,design_or_audit_tool,1,1,1
+Birmingham Development Plan and Urban Centres Framework,other,1,1,1
+Birmingham Walking and Cycling Strategy 2021 Progress Report,other,1,1,1
+Blaby District LCWIP online resident survey (305 respondents),other,1,1,1
+Blackburn and Darwen town centre cordon counts (2018 & 2021),other,1,1,1
+Blackburn with Darwen Local Plan Regulation 19 policy map (housing and employment allocations),other,1,1,1
+Blackburn with Darwen Local Plan Regulation 19 site allocations,other,1,1,1
+Booking.com accommodation listings,other,1,1,1
+Borough Local Plan site allocations / development sites dataset,other,1,1,1
+Bottom-up bill of quantities cost estimation,consultancy_bespoke_tool,1,1,1
+Brentwood Local Plan (2016-2033) development allocations,other,1,1,1
+Brighton & Hove City Council cycling map (www.brightonandhovecyclemap.com),other,1,1,1
+British Social Attitudes Survey (2016),other,1,1,1
+Buckden Parish LCWIP,other,1,1,1
+Bucks Data Exchange population density dataset,gis_or_spatial_network,1,1,1
+Burnham and Highbridge Area Neighbourhood Plan 2014-2032 (incl. Statement of Intent 4) and Local Plan Policies BH7/BH9,other,1,1,1
+Bus Service Improvement Plan (BSIP),other,1,1,0
+Business Register and Employment Survey,census_or_national_dataset,1,1,1
+BuzzCycles (Leighton Linslade Cycling Forum) cycle strategy maps,other,1,1,0
+CD 195 - Designing for Cycle Traffic (Highways England),dft_or_ate_official_tool,1,1,1
+CD 195 Designing for Cycle Traffic (Highways England),design_or_audit_tool,1,1,1
+CD 195 – Designing for Cycle Traffic (Highways England),design_or_audit_tool,1,1,1
+CD 195 – Highways England guidance on designing for cycle traffic,other,1,1,1
+CFUT (Cycle and Foot Uplift Tool),dft_or_ate_official_tool,1,1,1
+CIHT 'Creating better streets: inclusive and accessible places',other,1,1,1
+CIHT 'Planning for Walking',design_or_audit_tool,1,1,1
+CIHT / IHT 'Providing for Journeys on Foot' (2000),design_or_audit_tool,1,1,1
+CIHT Creating Better Streets: Inclusive and Accessible Places (2018),other,1,1,0
+CIHT Guidelines for Providing for Journeys on Foot (2000),design_or_audit_tool,1,1,1
+COM-B behaviour change framework,other,1,1,1
+CPCA Local Transport Plan 2020 / draft Local Transport and Connectivity Plan,other,1,1,1
+CREDS Place-Based Carbon Calculator,other,1,1,1
+CREDs Carbon and Place tool,design_or_audit_tool,1,1,0
+CSAT (Customer Satisfaction) score,consultancy_bespoke_tool,1,1,0
+CWIS2 (Second Cycling and Walking Investment Strategy),dft_or_ate_official_tool,1,1,0
+CWS criteria and methodology,other,1,1,0
+CYCLOPS-style junction design / Dutch-style roundabouts,design_or_audit_tool,1,1,1
+Calderdale Council planned future cycle network / Greenway Network (draft Local Plan),other,1,1,1
+Call Off Sheet,other,1,1,0
+Calne Area Transport Strategy (2021),other,1,1,1
+Cambridge Area Cycleways Programme – Prioritisation Process (April 2006),other,1,1,1
+Cambridge City Council 'Making Space for People' planning guidance,other,1,1,1
+Cambridgeshire Active Travel Survey 2018,other,1,1,1
+Cambridgeshire County Council Transport Investment Plan (TIP),other,1,1,1
+Cambridgeshire County Highways Footway Maintenance Hierarchy,other,1,1,1
+Cambridgeshire Non-motorised user Design Guide (in development),design_or_audit_tool,1,1,1
+Cambridgeshire and Peterborough Combined Authority Local Transport and Connectivity Plan (LTCP),other,1,1,1
+Car ownership data,census_or_national_dataset,1,1,0
+"Carlisle LCWIP Technical Report and Appendices (Appendix A Network Plans, Appendix B Prioritised Network Plan, Appendix C Consultation Reports)",consultancy_bespoke_tool,1,1,1
+"Carlisle LCWIP route prioritisation framework (Effectiveness, Policy alignment, Economic factors, Deliverability)",consultancy_bespoke_tool,1,1,1
+Carriageway condition data,other,1,1,1
+Census (journey to work / commuting data),census_or_national_dataset,1,1,1
+Census (publicly available Census data),census_or_national_dataset,1,1,1
+Census / Lower Layer Super Output Area (LSOA) data,census_or_national_dataset,1,1,1
+Census Mid-Level Super Output Areas (ONS Open Geography Portal),census_or_national_dataset,1,1,1
+Census Mid-Level Super Output Areas (South Somerset 022 and 023) / ONS Open Geography Portal,gis_or_spatial_network,1,1,1
+Census data,census_or_national_dataset,1,1,0
+Census data (population statistics and travel data),census_or_national_dataset,1,1,0
+Census output areas (MSOA / LSOA),census_or_national_dataset,1,1,1
+Central Bedfordshire Network Management & Maintenance Plan,other,1,1,0
+Central Bedfordshire Speed Management Strategy,other,1,1,0
+Central Bedfordshire Travel Choices maps (2015),other,1,1,0
+Centre for Diet and Activity Research hilliness analysis,other,1,1,1
+Chard Wheelers community cycling club route audits,other,1,1,1
+Cheltenham & Tewkesbury Cycle Campaign cycle network map (2012),other,1,1,1
+Cherwell eBike programme GPS data,crowdsourced_or_sensor_data,1,1,1
+Cheshire East Local Plan Strategy 2010-2030 (development allocations),other,1,1,1
+Cheshire East Local Plan Strategy 2010-2030 (development sites/land use),other,1,1,1
+Cheshire East Local Plan Strategy 2010-2030 (land use allocations),other,1,1,1
+Cheshire East Local Plan Strategy 2010-2030 (site allocations),other,1,1,1
+Cheshire East Rights of Way Improvement Plan (RoWIP) 2011-2026,other,1,1,1
+Cheshire East Rights of Way Improvement Plan 2011-2026 (RoWIP),other,1,1,1
+Cheshire East Speed Management Strategy,other,1,1,1
+Cheshire East existing cycle network (local and regional cycle routes),gis_or_spatial_network,1,1,1
+Cheshire East existing cycle route network (Local Cycle Routes),gis_or_spatial_network,1,1,1
+Cheshire Rights of Way Improvement Plan (2011–2026),other,1,1,1
+Chippenham Transport Strategy (2016) and Sign Placement Study (2014),other,1,1,1
+Chipping Norton Joint Strategic Needs Assessment (2021) / Oxfordshire Health and Wellbeing JSNA,other,1,1,1
+Citizen Space,other,1,1,1
+Citizen Space (online consultation platform),other,1,1,0
+City Region interactive map (2019-2020),other,1,1,0
+City Science Desire Line Classification (Network Development Report),consultancy_bespoke_tool,1,1,1
+City Science embodied carbon analysis,consultancy_bespoke_tool,1,1,1
+City centre footfall data (Make It York),other,1,1,1
+City of York Local Plan Publication Draft site allocations (ST1-ST37),other,1,1,1
+Climate Change Impact Assessment (CCIA) tool,other,1,1,0
+Climate Emergency Action Plan / Plymouth Net Zero Partnership,other,1,1,0
+Clustering LCWIPs document (desire line clustering method),other,1,1,1
+CoKITS (Corby and Kettering Intelligent Transport System Strategy),consultancy_bespoke_tool,1,1,1
+CoYC Citywide Big Conversation survey (2021),other,1,1,1
+Collision and casualty data,other,1,1,1
+Collision data (collisions per km within 400m),census_or_national_dataset,1,1,1
+Collision data (pedestrian and cyclist collisions 2017-2021),census_or_national_dataset,1,1,1
+Collision data (unspecified source),census_or_national_dataset,1,1,1
+Collision data for cyclists and pedestrians,census_or_national_dataset,1,1,1
+Collision data for cyclists and pedestrians,other,1,1,1
+Collision records,census_or_national_dataset,1,1,0
+Collision statistics,census_or_national_dataset,1,1,1
+Combined demand analysis (hexagon overlay),consultancy_bespoke_tool,1,1,1
+Commute Data Shine (commute.datashine.org.uk),census_or_national_dataset,1,1,1
+Commuting flow / travel to work pattern analysis,other,1,1,0
+Complex location / critical junction classification (LCWIP audit),design_or_audit_tool,1,1,0
+Compulsory School Age Education Travel Policy,other,1,1,0
+Congestion Report Phase 1 (prepared for Dorset LEP),other,1,1,1
+Congestion mapping (weekday PM peak),other,1,1,1
+Congleton Cycling Masterplan (2016),other,1,1,1
+Connect2 (Crewe-Nantwich) monitoring,other,1,1,1
+Connect2 Crewe–Nantwich monitoring data,other,1,1,1
+Connected Southampton Transport Strategy 2040 / Implementation Plan 2022-2025,other,1,1,0
+Connecting Wiltshire (Wiltshire Council sustainable travel planner),gis_or_spatial_network,1,1,1
+Connecting Wiltshire (Wiltshire Council sustainable travel planner),open_active_travel_tool,1,1,1
+Connecting Wiltshire sustainable travel planner,other,1,1,1
+Consolidated Active Travel Fund (CATF) / Local Transport Grant (LTG),other,1,1,1
+Consultant online consultation platform (May 2024 consultation),other,1,1,0
+"Consultation webpage, online survey and paper survey (bespoke consultation platform)",consultancy_bespoke_tool,1,1,0
+Copeland Air Quality Annual Status Report (2019) / AQMA data,other,1,1,1
+"Corby Cycle Map / Corby Cycle Network (NCC, 2016)",gis_or_spatial_network,1,1,1
+Core Walking Zone / 5-minute walking catchment analysis,consultancy_bespoke_tool,1,1,1
+Core Walking Zone / primary and secondary route audit approach,design_or_audit_tool,1,1,1
+Core Walking Zone walking audit (five core design outcomes),design_or_audit_tool,1,1,1
+Core Walking Zones (CWZs) and Key Walking Routes (KWRs),design_or_audit_tool,1,1,1
+Core Walking Zones / primary and secondary route audit (LCWIP walking network methodology),design_or_audit_tool,1,1,1
+"Core walking zone audit framework (Attractiveness, Comfort, Directness, Safety, Coherence)",design_or_audit_tool,1,1,0
+Cornwall Council Public Rights of Way network (Gold/Silver/Bronze/Dual maintenance priority),gis_or_spatial_network,1,1,1
+"Cornwall Council leisure route cycling monitoring (Mineral Tramways, Coast to Coast Trail)",other,1,1,1
+Cornwall Council pedal cycle AADT count data (2010-2019),other,1,1,1
+Cornwall Council speed limit sign data,other,1,1,1
+Cornwall Local Transport Plan to 2030,other,1,1,1
+Cornwall Site Allocations Development Plan / Cornwall Local Plan,other,1,1,1
+Cost Benefit Analysis (CBA),other,1,1,1
+Cost-per-kilometre benchmarking assumptions for similar schemes,other,1,1,0
+Costing per linear metre,other,1,1,1
+Council Public Health Annual Report (2017),other,1,1,1
+Council Speed Management Strategy,other,1,1,0
+Council Transport Asset Management Plan,other,1,1,1
+Council cycle parking standards (Appendix B),design_or_audit_tool,1,1,1
+"Council online engagement platform with interactive mapping (Initial Engagement, spring 2021)",crowdsourced_or_sensor_data,1,1,0
+Council route/project scoring framework (bespoke),consultancy_bespoke_tool,1,1,1
+County Durham LCWIP Programme Report / Strategic Cycling and Walking Delivery Plan (SCWDP 2019-2029),other,1,1,1
+County Durham Strategic Cycling and Walking Delivery Plan (SCWDP 2019-2029),other,1,1,1
+"County Travel Survey, 2015",other,1,1,1
+CrashMap,crowdsourced_or_sensor_data,1,1,0
+CrashMap / Google Maps collision data,crowdsourced_or_sensor_data,1,1,0
+CrashMap / Google Maps collision data,other,1,1,0
+Crashmap (crashmap.co.uk),census_or_national_dataset,1,1,1
+Crashmap / Collideoscope / MAST,other,1,1,1
+"Crawley Borough Council GIS datasets (business sites, future housing/employment allocations, Cycle Crawley network map)",gis_or_spatial_network,1,1,1
+Creating Places for People (placemaking principles),dft_or_ate_official_tool,1,1,1
+Creating Places for People (placemaking principles),other,1,1,1
+Crossing point / barrier (porosity) mapping,gis_or_spatial_network,1,1,1
+Cumbria Observatory (2020 population estimates),census_or_national_dataset,1,1,1
+Cumbria Observatory population estimates,census_or_national_dataset,1,1,1
+Cumbria Observatory population estimates,other,1,1,1
+Cumbria Observatory population/business estimates,other,1,1,1
+Cumbria Transport Infrastructure Plan (CTIP),other,1,1,1
+Cumbria Transport Infrastructure Plan (CTIP) 2022-2037,other,1,1,1
+Cumbria Transport Infrastructure Plan (CTIP) monitoring & evaluation methodology,other,1,1,1
+Cumbria Transport Infrastructure Plan (CTIP) monitoring methodology,other,1,1,1
+CyCLOPS (Cycle Optimised Protected Signals) junction design,design_or_audit_tool,1,1,1
+CycHull LCWIP response,other,1,1,0
+Cycle Audit Report (Appendix B) and Walking Audit Report (Appendix C),design_or_audit_tool,1,1,1
+"Cycle Audit, Warwickshire",design_or_audit_tool,1,1,1
+"Cycle Audit, Warwickshire County Council",design_or_audit_tool,1,1,1
+Cycle Derby | Cycle Routes & Maps,other,1,1,0
+Cycle Infrastructure Map Viewer,open_active_travel_tool,1,1,1
+Cycle Infrastructure Prioritisation Toolkit,other,1,1,1
+Cycle Level of Service assessments,other,1,1,1
+Cycle Skills Needs Analysis (CSNA) / Bikeability levels 1-3,design_or_audit_tool,1,1,1
+"Cycle and Walking Investment Strategy (CWIS, 2017)",dft_or_ate_official_tool,1,1,0
+Cycle and walking route audits (Bridgwater Area Cycle Campaign / BACC),design_or_audit_tool,1,1,1
+Cycle audit,design_or_audit_tool,1,1,0
+Cycle count data,other,1,1,1
+Cycle count data (average 24-hour daily counts),other,1,1,1
+Cycle counter / trail monitoring stations (e.g. Monsal Trail),crowdsourced_or_sensor_data,1,1,1
+Cycle counter data – NCN Route 2 at Brooklands Park,crowdsourced_or_sensor_data,1,1,1
+Cycle counters / data counters,crowdsourced_or_sensor_data,1,1,1
+Cycle counters / trail monitoring stations (e.g. Monsal Trail),crowdsourced_or_sensor_data,1,1,1
+Cycle counters and automated traffic counters,crowdsourced_or_sensor_data,1,1,1
+Cycle network density analysis,consultancy_bespoke_tool,1,1,1
+Cycle parking audit (proposed),design_or_audit_tool,1,1,1
+Cycle parking audit with Red Amber Green (RAG) rating (March 2022),design_or_audit_tool,1,1,1
+Cycle time isochrone mapping (10/20 minute),gis_or_spatial_network,1,1,1
+Cycle time isochrone mapping (5/10/15-minute),gis_or_spatial_network,1,1,1
+Cycle trip counters (five sets),crowdsourced_or_sensor_data,1,1,1
+Cycling & Walking Investment Strategy,other,1,1,1
+Cycling & Walking Investment Strategy (CWIS / CWIS2),dft_or_ate_official_tool,1,1,0
+Cycling & Walking Investment Strategy 2 (CWIS2),dft_or_ate_official_tool,1,1,1
+Cycling Action Plan 2018,other,1,1,1
+Cycling Cities programme,other,1,1,1
+"Cycling Infrastructure Task and Finish Group Report, 2018",other,1,1,1
+Cycling Interventions Toolkit (source: Manchester City Council),design_or_audit_tool,1,1,1
+Cycling Southampton 2017-2027,other,1,1,0
+Cycling UK 'Big Bike Revival',other,1,1,1
+Cycling UK 'Case for cycling' briefing,other,1,1,1
+Cycling UK Cycling Statistics (May 2023),other,1,1,1
+Cycling UK's Cycling Statistics (2017-201?),other,1,1,0
+Cycling and Multi-Use Trail Network Strategy (2015),other,1,1,0
+Cycling and Walking Early Assessment Sifting Tool (CAZS),dft_or_ate_official_tool,1,1,0
+Cycling and Walking Early Assessment Sifting Tool (CEAST),dft_or_ate_official_tool,1,1,1
+Cycling and Walking Early Assessment Sifting Tool (CWEAST),dft_or_ate_official_tool,1,1,1
+"Cycling and Walking Infrastructure Strategy (CWIS, DfT 2017)",dft_or_ate_official_tool,1,1,1
+Cycling and Walking Investment Strategies (2017 and 2023),dft_or_ate_official_tool,1,1,1
+Cycling and Walking Investment Strategy (CWIS / CWIS2 / CWIS3),dft_or_ate_official_tool,1,1,0
+"Cycling and Walking Investment Strategy (CWIS 2017 / CWIS 2, July 2022)",dft_or_ate_official_tool,1,1,0
+Cycling and Walking Investment Strategy (CWIS 2017),other,1,1,1
+Cycling and Walking Investment Strategy (CWIS) 2017,other,1,1,1
+"Cycling and Walking Investment Strategy (DfT, 2017)",dft_or_ate_official_tool,1,1,1
+Cycling and Walking Investment Strategy 2 (CWIS2),dft_or_ate_official_tool,1,1,1
+Cycling and Walking Investment Strategy 2021 (DfT),dft_or_ate_official_tool,1,1,0
+Cycling and walking for individual and population health benefits (DfT/PHE),other,1,1,1
+Cycling and walking route audit,design_or_audit_tool,1,1,0
+Cycling and walking route audit (unnamed framework),design_or_audit_tool,1,1,0
+Cycling and walking route audits,design_or_audit_tool,1,1,0
+Cycling cycle isochrone mapping (5/10/15-minute cycle times),gis_or_spatial_network,1,1,1
+Cyclotools,open_active_travel_tool,1,1,1
+D2N2 LCWIP Logic Map / Theory of Change evaluation framework,consultancy_bespoke_tool,1,1,1
+D2N2 Local Cycling & Walking Infrastructure Plan (LCWIP) technical analysis,other,1,1,0
+D2N2 Regional LCWIP,other,1,1,0
+DEFRA Air Information Resource (Air Quality Management Areas),census_or_national_dataset,1,1,1
+DEFRA Air Quality Data,census_or_national_dataset,1,1,1
+DEFRA Air Quality Management Area data,census_or_national_dataset,1,1,1
+DEFRA Air Quality Management Area data,other,1,1,1
+"DEFRA air quality model (PM2.5, 2017)",census_or_national_dataset,1,1,1
+"DEFRA modelled air quality data (PM2.5, 2017)",census_or_national_dataset,1,1,1
+DEFRA statutory air quality monitoring,other,1,1,1
+DESNZ UK local authority and regional greenhouse gas emissions statistics for 2022 (published 2024),census_or_national_dataset,1,1,1
+DMRB,dft_or_ate_official_tool,1,1,0
+DOTS Disability review of the LCWIP,other,1,1,0
+DWP Stat-Xplore,census_or_national_dataset,1,1,1
+Dartford Sustainable Transport Strategy (2021) / Draft DSTS,other,1,1,1
+DataShine,gis_or_spatial_network,1,1,1
+DataShine,open_active_travel_tool,1,1,1
+DataShine Commute Tool,open_active_travel_tool,1,1,1
+DataShine Tool,census_or_national_dataset,1,1,1
+Datashine,census_or_national_dataset,1,1,1
+Datashine,commercial_transport_model,1,1,1
+Datashine,other,1,1,1
+Datashine (2-dimension household deprivation levels),other,1,1,1
+Datashine (2-dimension household deprivation),other,1,1,1
+Datashine (method of travel to work),census_or_national_dataset,1,1,1
+Datashine / Census QS201EW car or van availability map,gis_or_spatial_network,1,1,1
+Datashine 2-dimension household deprivation,census_or_national_dataset,1,1,1
+Datashine 2-dimension household deprivation data,other,1,1,1
+Datashine Commute,open_active_travel_tool,1,1,1
+Datashine portal,other,1,1,1
+"Decarbonising Transport: A Better, Greener Britain (2021)",other,1,1,1
+Decision Impact Assessment (DIA 379),other,1,1,0
+Dedicated stakeholder consultation website (interactive map),other,1,1,1
+Definitive Map and Statement,census_or_national_dataset,1,1,0
+Definitive Map and Statement (public rights of way),gis_or_spatial_network,1,1,0
+Definitive Map and Statement / Rights of Way Improvement Plan (RoWIP),other,1,1,0
+Demand data,other,1,1,1
+Department for Education statutory schools census (2011),census_or_national_dataset,1,1,1
+Department for Transport Cycling and Walking Investment Strategy (2017),dft_or_ate_official_tool,1,1,0
+Department for Transport cycle counts,census_or_national_dataset,1,1,1
+Department for Transport cycling and walking design guidance (unnamed in document; described as 'the latest best practice guidance for cycling and walking infrastructure design' with standards 'much higher than in the past'),dft_or_ate_official_tool,1,1,0
+Department for Transport review of pavement parking rules,other,1,1,0
+"Department for Transport school travel statistics (3 year averages, England 2003-2018)",census_or_national_dataset,1,1,1
+Department for Transport statistics and cycle counts / footfall surveys,census_or_national_dataset,1,1,1
+"Department for Transport travel-to-school statistics (3 year averages, England 2003-2018)",census_or_national_dataset,1,1,1
+"Department for Transport vehicle mileage statistics (South West, 1994-2020)",census_or_national_dataset,1,1,1
+Department for Transport walking audit tool (unnamed),design_or_audit_tool,1,1,0
+Deprivation Index / Limiting Long Term Illness / Physical activity levels,census_or_national_dataset,1,1,1
+Deprivation Levels dataset,other,1,1,1
+Deprivation and car ownership data,census_or_national_dataset,1,1,0
+Deprivation data (10% most deprived areas),census_or_national_dataset,1,1,0
+Deprivation data (source not named),census_or_national_dataset,1,1,1
+Derbyshire KCN prioritisation spreadsheet (Version 2.1 20/11/2019),consultancy_bespoke_tool,1,1,1
+Derbyshire Key Cycle Network prioritisation scoring matrix,consultancy_bespoke_tool,1,1,1
+Design Manual for Roads and Bridges (CD195 and CD143),design_or_audit_tool,1,1,1
+Design Manual for Roads and Bridges (CD195 and CD143),dft_or_ate_official_tool,1,1,1
+Design Manual for Roads and Bridges (DMRB),design_or_audit_tool,1,1,1
+Design feasibility study (engineering assessment),design_or_audit_tool,1,1,0
+"Designing for Cycle Traffic, DMRB CD 195 Revision 1.0.1, March 2021",design_or_audit_tool,1,1,1
+"Designing for Cycle Traffic, DMRB CD 195 Revision 1.0.1, March 2021",other,1,1,1
+Designing for Walking (Chartered Institute of Highways and Transportation),design_or_audit_tool,1,1,1
+Desire line / journey pairing analysis,consultancy_bespoke_tool,1,1,1
+Desire lines analysis (LCWIP evidence base),consultancy_bespoke_tool,1,1,0
+Development site population forecasts,other,1,1,1
+Devon Carbon Plan,other,1,1,0
+Devon County Council interactive bus map (devon.cc/interactive-bus-map),other,1,1,1
+Devon Strategic Plan 2021-2025,other,1,1,0
+DfT 'Cost of Cycle Interventions' / Cycle City Ambition Phase 1 expenditure benchmarks,dft_or_ate_official_tool,1,1,1
+"DfT 'Cycle Infrastructure Design' (LTN 2/08, 2008)",design_or_audit_tool,1,1,1
+DfT 'Gear Change' (2017),dft_or_ate_official_tool,1,1,0
+DfT 'Gear Change' policy paper (2017),dft_or_ate_official_tool,1,1,0
+DfT 'Gear Change' policy paper (2020),other,1,1,0
+DfT 'Gear Change: A bold vision for cycling and walking',dft_or_ate_official_tool,1,1,0
+DfT 'Inclusive Mobility' (2005),design_or_audit_tool,1,1,1
+DfT 'LCWIPs Technical Guide for Local Authorities' (2017) / CWIS2,dft_or_ate_official_tool,1,1,1
+DfT 'Local Cycling and Walking Infrastructure Plans: Technical Guidance' (April 2017),dft_or_ate_official_tool,1,1,1
+DfT 'Typical Costs of Cycling Interventions – Interim analysis of Cycle City Ambition schemes' (2017),other,1,1,1
+DfT 'Typical costs of cycling interventions' cost rates,other,1,1,1
+DfT AADT cycle count data (2021),census_or_national_dataset,1,1,1
+DfT Active Mode Appraisal Toolkit (AMT),dft_or_ate_official_tool,1,1,1
+DfT Active Travel Statistics 2017/18,census_or_national_dataset,1,1,1
+DfT Circular 01/2013 Setting Local Speed Limits,other,1,1,1
+DfT Core Accessibility Indicators (2015),dft_or_ate_official_tool,1,1,1
+DfT Count Point Data (road traffic statistics),dft_or_ate_official_tool,1,1,1
+DfT Cycling & Walking Investment Strategy (CWIS) 2017 national targets,dft_or_ate_official_tool,1,1,0
+DfT Cycling and Walking Infrastructure Plan technical guidance,dft_or_ate_official_tool,1,1,1
+DfT Cycling and Walking Investment Strategy (2017),dft_or_ate_official_tool,1,1,0
+"DfT Cycling and Walking Investment Strategy (CWIS-2, 2022) benefit-cost ratios",dft_or_ate_official_tool,1,1,0
+DfT Cycling and Walking Strategy (2017),other,1,1,1
+DfT Inclusive Mobility,dft_or_ate_official_tool,1,1,1
+DfT Inclusive Mobility (2005) and Welsh Active Travel Design Guidance (2014),design_or_audit_tool,1,1,1
+DfT Inclusive Mobility (2021),design_or_audit_tool,1,1,1
+DfT Inclusive Mobility guidance,dft_or_ate_official_tool,1,1,0
+DfT Inclusive Mobility: A Guide to Best Practice (2021),dft_or_ate_official_tool,1,1,1
+"DfT LCWIP Process Guidance (2017, CWIS)",dft_or_ate_official_tool,1,1,1
+DfT LCWIP methodology (Department for Transport guidance),dft_or_ate_official_tool,1,1,1
+"DfT LCWIP process guidance (2017, CWIS)",dft_or_ate_official_tool,1,1,1
+"DfT LCWIP process guidance (Cycling & Walking Investment Strategy, 2017)",dft_or_ate_official_tool,1,1,1
+"DfT LCWIP process/technical guidance (2017, CWIS)",dft_or_ate_official_tool,1,1,1
+DfT LCWIP six-stage guidance / LCWIP toolkit,dft_or_ate_official_tool,1,1,1
+DfT LCWIP six-stage methodology / Cycling & Walking Investment Strategy (CWIS),dft_or_ate_official_tool,1,1,1
+DfT LCWIP technical process guidance (six-stage method),dft_or_ate_official_tool,1,1,1
+DfT LCWIPs Technical Guidance (2017),dft_or_ate_official_tool,1,1,1
+DfT LCWIPs Technical Guidance for Local Authorities,dft_or_ate_official_tool,1,1,1
+DfT Local Cycling and Walking Infrastructure Plan technical guidance (2017),dft_or_ate_official_tool,1,1,0
+DfT Local Cycling and Walking Infrastructure Plans (LCWIP) Technical Guidance (2017),dft_or_ate_official_tool,1,1,1
+DfT Local Cycling and Walking Infrastructure Plans Guidance (2017),dft_or_ate_official_tool,1,1,1
+DfT Local Cycling and Walking Infrastructure Plans technical guidance for local authorities (April 2017),dft_or_ate_official_tool,1,1,1
+DfT Local Cycling and Walking Infrastructure Plans – Technical Guidance (2017),dft_or_ate_official_tool,1,1,1
+DfT Local Cycling and Walking Infrastructure Plans – Technical Guidance (April 2017),dft_or_ate_official_tool,1,1,0
+"DfT Local Transport Note (updated LTN, forthcoming at publication)",design_or_audit_tool,1,1,1
+DfT Road Traffic Accidents data,dft_or_ate_official_tool,1,1,1
+DfT Road Traffic Collisions data (2017–2021),census_or_national_dataset,1,1,1
+DfT Road Traffic Statistics (count point data),dft_or_ate_official_tool,1,1,1
+DfT Road Traffic Statistics (cycle count points),census_or_national_dataset,1,1,1
+DfT Road Traffic Statistics (manual count points / AADF),census_or_national_dataset,1,1,0
+DfT Road Traffic Statistics (traffic count points),census_or_national_dataset,1,1,1
+DfT Road Traffic Statistics cycle count data,census_or_national_dataset,1,1,1
+DfT Road safety statistics data table RAS0403,census_or_national_dataset,1,1,0
+DfT Route Assessment Tool,dft_or_ate_official_tool,1,1,1
+DfT Statistics CW302,census_or_national_dataset,1,1,1
+DfT Statistics CW302 and CW303,dft_or_ate_official_tool,1,1,1
+DfT Table CW0104/CW0105 (Department for Transport 2016 adult cycling/walking frequency),census_or_national_dataset,1,1,1
+DfT Traffic Counts (2016 AADF),dft_or_ate_official_tool,1,1,1
+DfT Vehicle Licensing Statistics,census_or_national_dataset,1,1,1
+DfT Walking and Cycling Statistics / Cycling Factsheet England 2020 (2019-2020 data),census_or_national_dataset,1,1,1
+DfT Walking and Cycling Statistics 2017,census_or_national_dataset,1,1,1
+DfT Walking and Cycling Statistics: England 2018,census_or_national_dataset,1,1,1
+DfT Walking and Cycling Statistics: England 2019 and 2020,census_or_national_dataset,1,1,0
+DfT Walking and Cycling statistics (Tables CW0302 and CW0303),census_or_national_dataset,1,1,1
+DfT Walking and cycling statistics (national statistical data set),census_or_national_dataset,1,1,1
+DfT access to key services data,census_or_national_dataset,1,1,1
+DfT and Active Travel England (ATE) grants,other,1,1,1
+DfT and DVLA vehicle registration data,census_or_national_dataset,1,1,1
+DfT assessment tools,dft_or_ate_official_tool,1,1,0
+DfT bus statistics,census_or_national_dataset,1,1,1
+DfT collision data (collision density maps),census_or_national_dataset,1,1,1
+"DfT core design principles (Coherent, Direct, Safe, Comfortable, Attractive, Accessibility for all)",dft_or_ate_official_tool,1,1,0
+DfT count point (CP) database,census_or_national_dataset,1,1,1
+DfT counted road traffic flow data (AADT),census_or_national_dataset,1,1,1
+DfT cycle collision data (2018-2022),census_or_national_dataset,1,1,1
+DfT cycle counters and traffic count points,census_or_national_dataset,1,1,1
+DfT cycle route audit tool (Route Audit),design_or_audit_tool,1,1,1
+"DfT cycle route audit tool (directness, gradient, safety, connectivity, comfort)",design_or_audit_tool,1,1,1
+DfT cycling and walking frequency statistics,census_or_national_dataset,1,1,1
+DfT cycling and walking statistics (mode share surveys),census_or_national_dataset,1,1,1
+DfT cycling and walking statistics 2017/18 (Worthing) and 2016/17 (Adur),census_or_national_dataset,1,1,1
+DfT footway hierarchy (Table 5-1),design_or_audit_tool,1,1,1
+DfT road collision data (2017-21),census_or_national_dataset,1,1,1
+DfT road safety data / Personal Injury Collision (PIC) data (RAS0403),census_or_national_dataset,1,1,1
+DfT road traffic count points,census_or_national_dataset,1,1,1
+DfT road traffic count points (Map Road traffic statistics),dft_or_ate_official_tool,1,1,1
+DfT road traffic statistics (AADT),dft_or_ate_official_tool,1,1,1
+"DfT route audit tool (5 assessment criteria: Directness, Gradient, Safety, Comfort, Connectivity)",design_or_audit_tool,1,1,1
+DfT route audit tool / Walking Audit,design_or_audit_tool,1,1,1
+DfT six-stage LCWIP planning process,dft_or_ate_official_tool,1,1,0
+DfT six-stage LCWIP process guidance,dft_or_ate_official_tool,1,1,1
+"DfT traffic count data (AADT, 2021)",census_or_national_dataset,1,1,1
+DfT traffic counts,census_or_national_dataset,1,1,1
+DfT traffic counts (AADT/cycle flows),census_or_national_dataset,1,1,1
+DfT traffic flow data,census_or_national_dataset,1,1,1
+DfT transport use during the coronavirus (COVID-19) pandemic statistics,census_or_national_dataset,1,1,1
+DfT travel survey (2018/19),census_or_national_dataset,1,1,1
+DfT travel to school data,census_or_national_dataset,1,1,1
+"DfT travel to school statistics (3 year averages, England 2003-2018)",census_or_national_dataset,1,1,1
+"DfT travel to school statistics, 3 year averages England 2003-2018",census_or_national_dataset,1,1,1
+DfT travel-for-all-purposes data,census_or_national_dataset,1,1,1
+DfT walking and cycling frequency statistics (Table 3),census_or_national_dataset,1,1,1
+DfT walking route audit (20 criteria in five themes),design_or_audit_tool,1,1,1
+DfT walking route guidance (minimum provision threshold),dft_or_ate_official_tool,1,1,1
+"Didcot Cycle Review (Harwell Bicycle Users Group, 2019)",other,1,1,1
+Digital maps and asset records,gis_or_spatial_network,1,1,1
+District/Borough Local Plans and Neighbourhood Plans,other,1,1,1
+District/borough Local Plans and Neighbourhood Plans,other,1,1,1
+Dorset Explorer (online mapping service),gis_or_spatial_network,1,1,1
+Dover District Local Plan to 2040 and Infrastructure Delivery Schedule 2023,other,1,1,1
+Draft Joint Local Transport Plan 4 (JLTP4) evidence base,other,1,1,0
+Draft Local Plan Site Allocations,other,1,1,0
+Draft/Warrington Local Plan and Infrastructure Development Plan (IDP),other,1,1,1
+"Driven to Excess study (Hart & Parkhurst, Bristol, 2011)",other,1,1,1
+Durham City Sustainable Transport Delivery Plan (2019-2035),other,1,1,1
+Durham County Council Strategic Cycling and Walking Delivery Plan (SCWDP 2019-2029),other,1,1,1
+Durham LCWIP Prioritisation Framework / Matrix (Table 4-1),consultancy_bespoke_tool,1,1,1
+Durham LCWIP Technical Report,other,1,1,1
+Dutch Cycling Embassy 'Categorisation of cyclists' (via Faulks et al. 2008),other,1,1,1
+Dutch Design Manual for Bicycle Traffic (CROW),design_or_audit_tool,1,1,1
+Dutch Travel Survey,other,1,1,1
+Dutch safe systems approach,design_or_audit_tool,1,1,0
+EAS consultancy route audit,consultancy_bespoke_tool,1,1,1
+EAST (Assessment and Sifting Tool),dft_or_ate_official_tool,1,1,1
+ECC Active Travel route prioritisation tool,consultancy_bespoke_tool,1,1,1
+ECC prioritisation table (bespoke),consultancy_bespoke_tool,1,1,1
+ESCC Access Fund Programme (travel behaviour change programme data),other,1,1,0
+ESCC Capital Programme of Local Transport Improvements,other,1,1,0
+ESCC Highway Asset Management Strategy 2018–2024 (highway asset data),other,1,1,0
+ESCC School census data (annual school travel survey),other,1,1,0
+ESCC multi-criteria prioritisation framework (MCAF),consultancy_bespoke_tool,1,1,1
+Early Assessment and Sifting Tool (EAST),dft_or_ate_official_tool,1,1,1
+Early sifting exercise (bespoke criteria set),consultancy_bespoke_tool,1,1,1
+East Riding Local Plan (2012-2029) and Local Plan Allocations Document,other,1,1,1
+East Sussex Joint Strategic Needs & Assets Assessment (JSNA),census_or_national_dataset,1,1,1
+Economic appraisal of the network (Annex E),consultancy_bespoke_tool,1,1,0
+Elevation contour data (provided by Cormac),other,1,1,1
+Emerging Local Plan (development site overlay),other,1,1,0
+"Employer travel plan surveys (CYC 2013, York Teaching Hospital NHS Foundation Trust 2019, University of York 2022)",other,1,1,1
+Engage Survey,other,1,1,1
+Engineering Assessment and Sifting Tool (EAST),dft_or_ate_official_tool,1,1,1
+England's Economic Heartland Active Travel Strategy,other,1,1,1
+English Indices of Multiple Deprivation (2019),census_or_national_dataset,1,1,0
+English Indices of Multiple Deprivation 2019 (LSOA mapping),census_or_national_dataset,1,1,1
+Environment Agency flood maps (fluvial and pluvial),other,1,1,1
+Equalities Impact Assessment (EIA) conversation/screening document,other,1,1,0
+Equalities Impact Assessments (EqIAs),other,1,1,1
+Equality Impact Assessment (EqIA),other,1,1,1
+Equality Impact Assessment (published on devon.gov.uk/impact/published),other,1,1,0
+"Equality Impact Assessment, Warwickshire",other,1,1,1
+"Equality Impact Assessment, Warwickshire County Council",other,1,1,1
+Esri / ONS basemap and LSOA boundary data,gis_or_spatial_network,1,1,1
+Esri mapping platform (Esri UK / Esri Community Maps basemaps),gis_or_spatial_network,1,1,1
+Essex County Council Advanced Scheme Design (ASD) multi-criteria analysis,consultancy_bespoke_tool,1,1,1
+Essex County Council multi-criteria analysis prioritisation tool,other,1,1,1
+Essex Cycle Network dataset,gis_or_spatial_network,1,1,1
+Essex Design Guide (2018),other,1,1,1
+Essex Highways collision data (2018-23),other,1,1,1
+Evaluation and Sifting Tool (EAST),dft_or_ate_official_tool,1,1,1
+Everyday Trip Analysis (bespoke PJA methodology),consultancy_bespoke_tool,1,1,1
+Everyday Trips analysis (bespoke PJA origin-destination desire line model),consultancy_bespoke_tool,1,1,1
+Evidence Base Report (Appendix A) and Scheme Appraisal Technical Note (Appendix D),consultancy_bespoke_tool,1,1,1
+Exeter Travel to Work Area (TTWA),census_or_national_dataset,1,1,1
+Existing Malton & Norton Footway Maintenance log,design_or_audit_tool,1,1,1
+Existing Slough Cycle Map,other,1,1,1
+"Existing and future trip origin-destination mapping (allocated development sites, 2011-2020 completed and planned developments)",consultancy_bespoke_tool,1,1,1
+Existing and future trip origin-destination mapping (with stakeholder input),consultancy_bespoke_tool,1,1,1
+Existing cycle network survey (2019) with desk-based update (2022),design_or_audit_tool,1,1,1
+"Existing flow, speed and traffic management data (cycle, pedestrian and motor traffic counts)",other,1,1,1
+Existing infrastructure audit (network gap audit),design_or_audit_tool,1,1,1
+"Existing off-road walking and cycling routes (Grand Union Canal, Colne Valley Trail, Chilterns Cycleway)",other,1,1,0
+Existing traffic count data,census_or_national_dataset,1,1,0
+Existing trip data analysis and mapping,gis_or_spatial_network,1,1,1
+Experian Mosaic,census_or_national_dataset,1,1,1
+Experian Mosaic,consultancy_bespoke_tool,1,1,1
+Experian Mosaic (2022),other,1,1,1
+Experian Mosaic postcode data (2019/20 population),other,1,1,1
+Experian Mosaic postcode population (mid-2019),other,1,1,1
+Experian Mosaic postcodes with 2019/20 population estimates,other,1,1,1
+Experience Mosaic consumer classification tool (WSP),consultancy_bespoke_tool,1,1,0
+Extrium traffic noise mapping,other,1,1,1
+Fen Rivers Way accessibility audit,design_or_audit_tool,1,1,0
+FixMyStreet,other,1,1,1
+Flood Zone mapping (Environment Agency zone definitions),other,1,1,1
+Flood risk data,other,1,1,1
+Flood zone data,other,1,1,0
+Floow (telematics traffic data),crowdsourced_or_sensor_data,1,1,1
+Footway condition data,other,1,1,1
+Friends of the Earth Green Space Gap report (2020),other,1,1,1
+Full public consultation survey on the draft LCWIP (November–December 2021),other,1,1,0
+Future jobs and dwellings growth data,census_or_national_dataset,1,1,1
+GIS (Geographic Information Systems),gis_or_spatial_network,1,1,1
+GIS (unspecified package) / road network shortest-path projection,gis_or_spatial_network,1,1,1
+GIS (unspecified platform) spatial layers,gis_or_spatial_network,1,1,1
+"GIS / online mapping (POI identification, clustering, alignment measurement)",gis_or_spatial_network,1,1,1
+"GIS / online mapping analysis (destinations, clustering, POI density, alignment measurement)",gis_or_spatial_network,1,1,1
+GIS analysis (GIS-analysed routes),gis_or_spatial_network,1,1,0
+GIS analysis (Heathrow LCWIP),gis_or_spatial_network,1,1,1
+"GIS analysis (LSOA centroids, 400m CWZ extents, 2km walking isochrones)",gis_or_spatial_network,1,1,1
+GIS analysis and 2km walking isochrones,gis_or_spatial_network,1,1,1
+GIS analysis of colleague home and work location data,gis_or_spatial_network,1,1,1
+GIS analysis of key destinations,gis_or_spatial_network,1,1,1
+GIS appraisal / GIS analysis of cycle network,gis_or_spatial_network,1,1,0
+GIS mapping (Appendix A),gis_or_spatial_network,1,1,1
+GIS network mapping / shortest-path assignment,gis_or_spatial_network,1,1,1
+GIS origin-destination corridor model,gis_or_spatial_network,1,1,1
+GIS origin-destination model (bespoke spatial analysis),gis_or_spatial_network,1,1,1
+GIS platform (trip generator mapping),gis_or_spatial_network,1,1,1
+GIS platform / GIS mapping system,gis_or_spatial_network,1,1,1
+GIS plotting of population-weighted Census Output Area centroids (with OS basemap),gis_or_spatial_network,1,1,1
+GIS software (Geographical Information Systems),gis_or_spatial_network,1,1,1
+GIS software (unspecified),gis_or_spatial_network,1,1,1
+GIS tools / 400m isochrone analysis,gis_or_spatial_network,1,1,1
+GIS-based isochrone tool,gis_or_spatial_network,1,1,1
+GOV.UK 'Predicting the demand for cycling' guidance,dft_or_ate_official_tool,1,1,0
+GOV.UK Cycle City Ambition Schemes typical costings,other,1,1,1
+Gatwick Airport Limited Staff Travel Survey (2016),other,1,1,1
+Gear Change (2020 national walking and cycling vision),dft_or_ate_official_tool,1,1,1
+Gear Change (2020) and Gear Change: One Year On (2021),dft_or_ate_official_tool,1,1,1
+Gear Change (2020/2021),dft_or_ate_official_tool,1,1,1
+"Gear Change (Cycling and Walking Plan for England, July 2020)",other,1,1,1
+Gear Change / CWIS / CWIS2,dft_or_ate_official_tool,1,1,0
+Gear Change one-year-on review (DfT),dft_or_ate_official_tool,1,1,1
+Gear Change: A Bold Vision for Cycling and Walking,other,1,1,1
+Gear Change: A bold vision for cycling and walking,dft_or_ate_official_tool,1,1,0
+Gear Change: A bold vision for cycling and walking (2020),dft_or_ate_official_tool,1,1,1
+Gear Change: A bold vision for cycling and walking (DfT 2020),other,1,1,1
+"Gear Change: A bold vision for cycling and walking (DfT, 2020) and Cycling and Walking Investment Strategy (DfT, 2017)",other,1,1,1
+Gear Change: a bold vision for cycling and walking,dft_or_ate_official_tool,1,1,1
+Gear Change: a bold vision for cycling and walking (2020),dft_or_ate_official_tool,1,1,1
+"Gear Change: a bold vision for cycling and walking (DfT, 2020)",other,1,1,1
+Geographic Information System (GIS),gis_or_spatial_network,1,1,1
+Geographic Information System (GIS) analysis,gis_or_spatial_network,1,1,1
+Geographic Information System (GIS) software,gis_or_spatial_network,1,1,1
+Geographic Information Systems (GIS) software,gis_or_spatial_network,1,1,1
+Geographical Information System (GIS),gis_or_spatial_network,1,1,1
+Geographical Information Systems (GIS),gis_or_spatial_network,1,1,1
+Geolytix Supermarket Retail Points,other,1,1,1
+Get Home Safe: Safe by Design for Women by Women (Atkins/SNC-Lavalin),design_or_audit_tool,1,1,1
+Global Street Design Guide,design_or_audit_tool,1,1,1
+"Gloucester, Cheltenham and Tewkesbury Joint Core Strategy (JCS)",other,1,1,1
+Gloucestershire County Council WebMaps / Rights of Way online map,gis_or_spatial_network,1,1,1
+Gloucestershire Local Transport Plan (incl. PD2 cycling and PD6 walking policies),other,1,1,1
+"Go Smarter regional resources (online journey planners, Walking Zone analysis tools, cycle maps)",other,1,1,1
+Google Earth (desktop research),gis_or_spatial_network,1,1,1
+Google Earth (desktop research),other,1,1,1
+Google Maps,gis_or_spatial_network,1,1,0
+Google Maps 'areas of interest' data layer,other,1,1,1
+Google Maps / Street View and site visit photography,other,1,1,1
+Google Maps / Street-level imagery and site visits,other,1,1,1
+Google Maps / journey planning apps integration,other,1,1,1
+Google Maps data,other,1,1,1
+Google Maps street-level imagery and site visits,other,1,1,1
+Google My Maps online LCWIP network map,gis_or_spatial_network,1,1,1
+Google Satellite imagery,gis_or_spatial_network,1,1,0
+Google Street View,crowdsourced_or_sensor_data,1,1,1
+Google Street View data (2020),other,1,1,0
+Google Street View data (©2020),crowdsourced_or_sensor_data,1,1,1
+"Google StreetView, Google Earth and OpenStreetMap",gis_or_spatial_network,1,1,1
+Google satellite/aerial imagery,gis_or_spatial_network,1,1,1
+Gov.uk 2017/18 tables CW0302 and CW0303,census_or_national_dataset,1,1,1
+"Government Cycling and Walking Investment Strategy (CWIS, 2017)",other,1,1,1
+Government LCWIPs Technical Guidance,dft_or_ate_official_tool,1,1,1
+Government technical guidance for LCWIPs (Local Cycling and Walking Infrastructure Plan Guidance),dft_or_ate_official_tool,1,1,0
+Great Yarmouth e-scooter trial data (Ginger),other,1,1,0
+Greater Cambridge Greenways prioritisation model (GCP),consultancy_bespoke_tool,1,1,1
+Greater Manchester Interim Active Travel Design Guidance,design_or_audit_tool,1,1,1
+Greater Manchester Interim Active Travel Design Guide,design_or_audit_tool,1,1,1
+Greater Norwich Strategic Growth Area / Greater Norwich Growth Board Key Diagram (Nov 2019),gis_or_spatial_network,1,1,0
+Green Grid Framework consultation (2020),other,1,1,1
+Green Grid consultation / survey (2020),other,1,1,1
+Greenbelt extents mapping,gis_or_spatial_network,1,1,1
+Greenway Strategy,other,1,1,0
+Greenways and Cycleroutes 2017 cycling connections study,other,1,1,1
+"HCC Place and Movement Design Guide (draft, March 2021)",other,1,1,1
+"HCC Rights of Way GIS database (Bridleways, Restricted Byways, BOAT)",gis_or_spatial_network,1,1,1
+"HCC Rights of Way GIS database (bridleways, restricted byways, BOATs)",gis_or_spatial_network,1,1,1
+HCC cycle monitoring sites (cycle counts since 2004),other,1,1,1
+"HCC existing cycle facilities dataset (advisory cycle lanes, shared footways, NCN 12, Letchworth Greenway)",gis_or_spatial_network,1,1,1
+HGGT Transport Strategy / Sustainable Transport Corridor Strategy,other,1,1,1
+HM Treasury project business case guidance (optimism bias),other,1,1,1
+HS2 Cycle Route Study (Solihull MBC),other,1,1,1
+Hampshire County Council Carbon Mitigation tool,other,1,1,0
+Hampshire County Council Climate Change Adaptation tool,other,1,1,0
+Hampshire County Council LCWIP prioritisation methodology,consultancy_bespoke_tool,1,1,1
+Hampshire County Council LCWIP prioritisation methodology,other,1,1,1
+Hands Up survey,other,1,1,1
+Hansen accessibility scores,other,1,1,0
+"Harlow Cycling Action Plan (2018, ECC)",other,1,1,1
+Harlow Town Centre Masterplan (emerging),other,1,1,1
+Health Foundation evidence hub (preventable early deaths),other,1,1,1
+"Health Profile data (2011, Lower Super Output Area)",census_or_national_dataset,1,1,1
+Heat Map / 'X-Ray Map' data overlay approach,consultancy_bespoke_tool,1,1,1
+Hertfordshire 2015 Household Survey,other,1,1,1
+Hertfordshire County Council Place and Movement dataset / matrix,other,1,1,1
+Hertfordshire County Travel Survey (2022),census_or_national_dataset,1,1,0
+Hertfordshire County Travel Survey (2022),other,1,1,0
+"Hertfordshire County Travel Survey (HCTS, 2022)",other,1,1,1
+Hertfordshire Cycle Count Survey (HCTS) monitoring sites,crowdsourced_or_sensor_data,1,1,1
+Hertfordshire Local Transport Plan 4 (LTP4),other,1,1,1
+Hertfordshire Place and Movement dataset (adapted TfL Street Types matrix),consultancy_bespoke_tool,1,1,1
+"Hertfordshire Rights of Way GIS database (bridleways, restricted byways, BOATs)",gis_or_spatial_network,1,1,1
+Hertfordshire Traffic and Transport Data Report (2018/2019),other,1,1,1
+Hertfordshire Traffic and Transport Data Report (2024 / 2019),other,1,1,1
+Hexagon grid origin-destination analysis (0.25km² hexagons),gis_or_spatial_network,1,1,1
+Hexagonal grid (hexbin) generalisation of Census output areas,gis_or_spatial_network,1,1,1
+Hexcell 'pocket analysis' (400m hexagonal cells),consultancy_bespoke_tool,1,1,0
+Highbridge Regeneration Framework (former Sedgemoor District Council),other,1,1,1
+Highway / footway condition survey data,other,1,1,1
+Highway Code,dft_or_ate_official_tool,1,1,0
+Highway Maintenance Inspection Regime (footway inspections),other,1,1,1
+Highway Works Price Book 2022,other,1,1,1
+Highways England Interim Advice Note 195/16,dft_or_ate_official_tool,1,1,1
+Highways Improvements Programme assessment framework,other,1,1,1
+Highways and Footpath Condition Survey (HAMP 2022),other,1,1,1
+HomeRun app data (2018),crowdsourced_or_sensor_data,1,1,0
+Housing & Economic Land Availability Assessment (October 2018),other,1,1,1
+Housing Infrastructure Fund (Homes England),other,1,1,1
+Housing and Economic Land Availability Assessment (HELAA),other,1,1,1
+Hull City Council resident survey (insight@hullcc.gov.uk) via 'Your Say' engagement website,other,1,1,0
+Hull Cycle Map,other,1,1,0
+Hull Residential Design Guide SPD,other,1,1,1
+Humberside Police (road safety/casualty data),other,1,1,1
+INA (Inter-Nodal Area study),other,1,1,0
+INRIX Global Traffic Scorecard (2020),other,1,1,1
+Inclusive Mobility (2021),design_or_audit_tool,1,1,1
+Inclusive Mobility (DfT 2021),dft_or_ate_official_tool,1,1,0
+"Inclusive Mobility (DfT, 2022)",design_or_audit_tool,1,1,1
+Inclusive Mobility Guidance,other,1,1,1
+Inclusive Mobility Guidance (2021),other,1,1,1
+Inclusive Mobility: A Guide to Best Practice on Access to Pedestrian and Transport Infrastructure,dft_or_ate_official_tool,1,1,1
+Inclusive Mobility: A Guide to Best Practice on Access to Pedestrian and Transport Infrastructure (2021),dft_or_ate_official_tool,1,1,1
+Inclusive Mobility: A Guide to Best Practice on Access to Pedestrian and Transport Infrastructure (DfT),dft_or_ate_official_tool,1,1,0
+Indicative cost banding (£ / ££ / £££),other,1,1,1
+Indicative cost categorisation framework (High / Medium / Low),consultancy_bespoke_tool,1,1,0
+Indicative cost estimation model (direct + indirect/uplift percentages),consultancy_bespoke_tool,1,1,1
+"Indicative unit-rate cost estimation model (2020 prices, 40% risk allowance)",consultancy_bespoke_tool,1,1,1
+Indices of Deprivation 2019,census_or_national_dataset,1,1,1
+Indices of Multiple Deprivation (2019),census_or_national_dataset,1,1,1
+Indices of Multiple Deprivation 2015 (incl. Health Deprivation and Disability domain),census_or_national_dataset,1,1,1
+Infrastructure Act 2015 / CWIS-2 LCWIP framework,dft_or_ate_official_tool,1,1,0
+Inrix 2022 congestion data,other,1,1,1
+Integrated Transport Block (ITB) / Highways Integrated Schemes Programme,other,1,1,0
+Interactive interventions map (Cornwall Council website),other,1,1,1
+Interim Advice Note 195/16 (Cycle Traffic and the Strategic Road Network),dft_or_ate_official_tool,1,1,1
+Investing in cycling & walking (2016) rapid evidence assessment,dft_or_ate_official_tool,1,1,1
+Ipswich Geospatial Portal,gis_or_spatial_network,1,1,1
+Ipswich LCWIP Multi Criteria Assessment Framework (MCAF),consultancy_bespoke_tool,1,1,1
+Ise Valley Strategic Plan (Nene Rivers Trust / River Ise Partnership),other,1,1,1
+Island-wide residents' questionnaire / desire line survey,consultancy_bespoke_tool,1,1,0
+Isle of Wight Rights of Way Improvement Plan (2018-2028),other,1,1,1
+Isles of Scilly Corporate Plan (registered vehicle baseline),other,1,1,0
+Isles of Scilly Corporate Plan (vehicle registration data),census_or_national_dataset,1,1,0
+Isochrone catchment mapping (20-minute walk / 20-minute cycle),gis_or_spatial_network,1,1,1
+Isochrone mapping (250m CWZ radius; 10-minute walking isochrones from rail stations and CWZs),gis_or_spatial_network,1,1,1
+Isochrone mapping (400m and 2km),gis_or_spatial_network,1,1,1
+Jacobs cycling & walking assessments,consultancy_bespoke_tool,1,1,1
+Joint Local Access Forum (JLAF) statutory advisory review,other,1,1,0
+"Joint Strategic Needs Assessment (JSNA, 2022)",other,1,1,1
+Journey planning app trial (with Liverpool John Moores University),other,1,1,1
+K-means clustering analysis,consultancy_bespoke_tool,1,1,1
+K-means clustering analysis,gis_or_spatial_network,1,1,1
+K-means clustering with 'elbow' method,other,1,1,1
+KCC Highways Improvement Plan (HIP),other,1,1,1
+"KCC Personal Injury Collision and Casualty Data (Ashford District, 2012-2017)",census_or_national_dataset,1,1,1
+KMBC Air Quality Annual Status Report 2023,other,1,1,1
+KMBC Cycling Map / Definitive Highways Map,gis_or_spatial_network,1,1,1
+KMBC Footway Maintenance classification levels,other,1,1,1
+KSI collision statistics 2017-2021 (pedestrian/cyclist killed or seriously injured),census_or_national_dataset,1,1,1
+"KSI road collision statistics 2017-2021 (Appendix A, section 9)",other,1,1,1
+Kendal LCWIP public consultation (May 2021 and November 2021),other,1,1,1
+Kendal LCWIP route prioritisation framework,consultancy_bespoke_tool,1,1,1
+Kent Connected (personalised travel planning webpage),other,1,1,1
+Kent County Council Asset Management Plan,other,1,1,0
+Kent County Council Local Transport Plan 4 and KCC Active Travel Strategy,other,1,1,1
+Kent Cycling and Walking Infrastructure Plan (KCWIP),other,1,1,1
+Kent Local Transport Plan 4 (2016-2031) and emerging LTP5 'Striking the Balance',other,1,1,1
+Kent Local Transport Plan 4 (Delivering Growth Without Gridlock 2016-2031),other,1,1,1
+Kernel Density Method (GIS),gis_or_spatial_network,1,1,1
+Kettering Town Cycle Map / Kettering Cycle Network Map (2018),gis_or_spatial_network,1,1,1
+Key Route Network (KRN),other,1,1,1
+Key Route Network mapping,gis_or_spatial_network,1,1,1
+Key attractor / trip generator review,design_or_audit_tool,1,1,0
+"Key destination dataset (schools, colleges, high streets, supermarkets, leisure centres, doctors' surgeries)",census_or_national_dataset,1,1,1
+Key destinations / trip generator mapping (unnamed spatial dataset),gis_or_spatial_network,1,1,0
+Key stakeholder workshop (June 2023),other,1,1,1
+"Kidlington Roundabout Optioneering Report (Skanska, March 2020)",other,1,1,1
+King's Lynn & West Norfolk Borough Council Core Strategy,other,1,1,0
+King's Lynn Public Realm Action Plan (PRAP),other,1,1,0
+King's Lynn Town Investment Plan,other,1,1,0
+King's Lynn Vision Active Travel survey,other,1,1,0
+Kingston upon Hull Data Observatory,other,1,1,1
+Kingswood Area Action Plan masterplan,other,1,1,1
+Knooppunten (junction numbering) wayfinding system,other,1,1,0
+Knowsley Local Plan: Core Strategy (Development Sites / SUEs),other,1,1,1
+Knowsley Merseyside road safety website datasets,other,1,1,1
+Komoot Routes,open_active_travel_tool,1,1,0
+LCC Stage 1 and Stage 2 online engagement survey maps,crowdsourced_or_sensor_data,1,1,1
+LCC online engagement survey / interactive mapping (Stage 1 & 2),other,1,1,1
+LCP / ONS Health Index score,other,1,1,1
+LCR Household Travel Survey 2018 (and 2013),other,1,1,1
+LCR KSI pedestrians/cyclists 2015 layer,other,1,1,1
+"LCR online cycling and walking survey (1,722 respondents)",other,1,1,1
+LCRCA Active Travel Wayfinding Manual (2022),other,1,1,1
+"LCWIP Background Report (WSP, Appendix C)",consultancy_bespoke_tool,1,1,1
+LCWIP Composite Map (Network Plan for Walking and Cycling),other,1,1,0
+LCWIP Core Walking Zone guidance (400m / five-minute walking distance),dft_or_ate_official_tool,1,1,1
+LCWIP Multi-Criteria Appraisal Framework (MCAF),consultancy_bespoke_tool,1,1,1
+LCWIP area-based network tiers (KCN / LCN / Town Routes),other,1,1,0
+LCWIP prioritisation framework (Table 5.1 scoring matrix),consultancy_bespoke_tool,1,1,1
+"LCWIP prioritisation scoring matrix (Effectiveness, Policy alignment, Economic, Deliverability)",consultancy_bespoke_tool,1,1,1
+LCWIP process (Local Cycling and Walking Infrastructure Plan),dft_or_ate_official_tool,1,1,0
+LCWIP public consultation survey (Citizen Space portal),other,1,1,1
+LCWIP public consultation survey and draft-network online questionnaire,other,1,1,1
+LCWIP route audit framework (2022 LCWIP Audited Cycle Routes),design_or_audit_tool,1,1,0
+"LCWIP route prioritisation framework (Effectiveness, Policy alignment, Economic factors, Deliverability)",consultancy_bespoke_tool,1,1,1
+LCWIP scheme appraisal framework (City Science),consultancy_bespoke_tool,1,1,0
+LCWIP scheme prioritisation scoring system,consultancy_bespoke_tool,1,1,0
+"LCWIPs Technical Guidance / 'Planning local cycling and walking networks' (DfT, 2017)",dft_or_ate_official_tool,1,1,1
+LIDAR Topographic Survey Map / Digital Terrain Model,gis_or_spatial_network,1,1,1
+LSOA (Lower Layer Super Output Area) geography,gis_or_spatial_network,1,1,1
+LSOA (Lower Layer Super Output Areas),census_or_national_dataset,1,1,1
+LSOA Population Weighted Centroids,gis_or_spatial_network,1,1,1
+LSOA population-weighted centroids (ONS geography),census_or_national_dataset,1,1,1
+LTN 01/20 Cycle Infrastructure Design,design_or_audit_tool,1,1,1
+LTN 01/20 Cycle Infrastructure Design (DfT),dft_or_ate_official_tool,1,1,1
+LTN 2/08 (Cycle Infrastructure Design),dft_or_ate_official_tool,1,1,1
+"LTN 2/08 (Cycle Infrastructure Design, Table 1.3)",dft_or_ate_official_tool,1,1,1
+LTP comprehensive scheme appraisal framework,consultancy_bespoke_tool,1,1,1
+Land use mapping / Local Plan designated sites,gis_or_spatial_network,1,1,1
+Latton Priory Access Study (PJA),consultancy_bespoke_tool,1,1,1
+Leeds Council planned future cycle network / City Connect,other,1,1,1
+Leicester Health and Wellbeing Survey 2018,other,1,1,1
+Leicester Schools Census journey to school data (ONE system) 2018,census_or_national_dataset,1,1,1
+Leisure heat maps,other,1,1,1
+"Leisure heat maps (cycle, run, walk)",crowdsourced_or_sensor_data,1,1,1
+Let's Talk Oxfordshire (consultation platform),other,1,1,1
+Let's Talk consultation findings,other,1,1,1
+Let's Talk online consultation questionnaire,other,1,1,1
+Level 2 Bikeability,dft_or_ate_official_tool,1,1,0
+Level of Service Tool (Appendix D),design_or_audit_tool,1,1,1
+Level of Traffic Stress,census_or_national_dataset,1,1,1
+Lime e-scooter hire data (March 2020 – March 2021),other,1,1,1
+Link & Place analysis (4x4 matrix),consultancy_bespoke_tool,1,1,0
+Live cycle count sites on the Redway network,crowdsourced_or_sensor_data,1,1,1
+Liverpool City Region LCWIP,other,1,1,1
+"Liverpool City Region LCWIP (LCRCA, 2019)",other,1,1,1
+Living Streets / Steer stakeholder street audit,design_or_audit_tool,1,1,1
+Living Streets / Steer street audit (roving public consultation),design_or_audit_tool,1,1,1
+Living Streets / Steer street audit tool (roving public consultation street audit),design_or_audit_tool,1,1,1
+Living Streets School Streets toolkit,other,1,1,1
+Living Streets street audit / roving consultation workshop,other,1,1,1
+Local Area Transport Plans (LATPs),other,1,1,0
+Local Authority Health Profiles (OHID),census_or_national_dataset,1,1,1
+"Local Cycling and Walking Infrastructure Plan, Technical Guidance for Local Authorities (DfT 2017)",dft_or_ate_official_tool,1,1,0
+Local Cycling and Walking Infrastructure Plans – Technical Guidance (DfT),dft_or_ate_official_tool,1,1,1
+"Local Cycling and Walking Infrastructure Plans: Technical Guidance for Local Authorities (DfT, April 2017)",dft_or_ate_official_tool,1,1,1
+Local Land & Property Gazetteer (LLPG),gis_or_spatial_network,1,1,1
+Local Plan Transport Study (WSP),consultancy_bespoke_tool,1,1,1
+Local Plan development allocations and Neighbourhood Plans,other,1,1,1
+Local Plan housing and employment sites dataset,other,1,1,1
+Local Plan housing development sites (with forecast housing numbers),other,1,1,0
+Local Transport Note (LTN) 1/20,dft_or_ate_official_tool,1,1,1
+Local Transport Note (LTN) 1/20 Cycle Infrastructure Design,dft_or_ate_official_tool,1,1,1
+Local Transport Note (LTN) 1/20 – Cycle Infrastructure Design (2020),design_or_audit_tool,1,1,1
+Local Transport Note (LTN) 1/20 – Cycle infrastructure design,dft_or_ate_official_tool,1,1,0
+Local Transport Note 02/08 (forthcoming DfT update),dft_or_ate_official_tool,1,1,1
+Local Transport Plan and Council Outcomes Framework,other,1,1,1
+Local and national traffic counts / BHCC Key Performance Indicators for traffic on key inner routes,other,1,1,1
+Local pedestrian and cycle counts,crowdsourced_or_sensor_data,1,1,1
+Local planning guidance on dark skies / low-level lighting (National Landscape AONB),other,1,1,0
+Logic maps (monitoring and evaluation),other,1,1,1
+London Cycle Design Standards,design_or_audit_tool,1,1,1
+London Cycle Design Standards (TfL),other,1,1,1
+London Cycling Campaign and Living Streets guide to low traffic neighbourhoods,other,1,1,1
+London Cycling Design Standards manual,design_or_audit_tool,1,1,1
+Love to Ride,other,1,1,1
+Lower Super Output Area (LSOA) population-weighted centroids,census_or_national_dataset,1,1,0
+Lower Super Output Areas (LSOA),census_or_national_dataset,1,1,1
+Lower Super Output Areas (LSOAs),census_or_national_dataset,1,1,1
+"Lower Thames Crossing Project Design Report Part E: Design for Walkers, Cyclists and Horse Riders",other,1,1,1
+Luton Council's Emerging Net Zero Roadmap (2022),other,1,1,1
+Luton Cycling and Walking Survey (2022): Consultation Analysis,consultancy_bespoke_tool,1,1,1
+Luton LCWIP Travel Perception Survey (2022),consultancy_bespoke_tool,1,1,1
+Luton Local Plan 2011-2031 (policy LLP21),other,1,1,1
+Luton Rising: Getting to and from the airport (emerging transport strategy),other,1,1,1
+Luton Transport Strategy and Local Transport Policies (2020),other,1,1,1
+MCAT (Multi-Criteria Analysis Tool) scoring framework,consultancy_bespoke_tool,1,1,1
+MHCLG health inequality deprivation dataset,census_or_national_dataset,1,1,1
+MOVA signal optimisation,other,1,1,1
+Major Employers Map,other,1,1,1
+"Major trip generator travel plans (University Hospitals 2013, De Montfort 2017, University of Leicester 2015, LCFC 2014, Highcross 2017)",other,1,1,1
+"Malton & Norton Infrastructure and Connectivity Improvements Study (WSP, 2018)",other,1,1,1
+"Malton and Norton Transportation Strategy (Mouchel Parkman, 2005)",other,1,1,1
+"Manor Royal Transport Strategy (SDG, 2017) employee survey",other,1,1,1
+Manual Classified Count (MCC) road traffic AADT data,other,1,1,1
+Manual classified counts / citywide traffic model (November 2023),commercial_transport_model,1,1,1
+Manual for Streets,dft_or_ate_official_tool,1,1,1
+Manual for Streets (2007) / Manual for Streets 2 (2010),other,1,1,1
+Manual for Streets (2007/2010) and Manual for Streets 2 (CIHT),design_or_audit_tool,1,1,1
+Manual for Streets (DfT),dft_or_ate_official_tool,1,1,0
+Manual for Streets (MfS),dft_or_ate_official_tool,1,1,1
+Manual for Streets (update),design_or_audit_tool,1,1,0
+Manual for Streets (updated version in development),design_or_audit_tool,1,1,1
+Manual for Streets / Manual for Streets 2,dft_or_ate_official_tool,1,1,1
+Manual for Streets / Manual for Streets 2,other,1,1,1
+Manual for Streets / Manual for Streets 2 (CIHT),design_or_audit_tool,1,1,1
+Manual for Streets / National Model Design Code,design_or_audit_tool,1,1,1
+Manual for Streets 1 & 2,dft_or_ate_official_tool,1,1,1
+Manual for Streets 1 & 2,other,1,1,1
+Manual for Streets 1 (2007) and 2 (2010),design_or_audit_tool,1,1,1
+Manual for Streets 1 (2007) and Manual for Streets 2 (2010),dft_or_ate_official_tool,1,1,1
+Manual for Streets 1 and 2,design_or_audit_tool,1,1,1
+Manual for Streets 1 and 2,other,1,1,1
+Manual for Streets 1-3 (MfS),design_or_audit_tool,1,1,1
+Manual for Streets and Inclusive Mobility,dft_or_ate_official_tool,1,1,1
+Manual for the Streets,other,1,1,1
+Manual pedestrian count observations (personal communication),crowdsourced_or_sensor_data,1,1,0
+Manual traffic count,other,1,1,1
+"Manual traffic counts (MANVER, 10 May 2018)",other,1,1,1
+Map Essex,other,1,1,1
+Map-based online consultation tool (2022),other,1,1,1
+MapInfo,gis_or_spatial_network,1,1,1
+Maphub,consultancy_bespoke_tool,1,1,1
+Medway Public Rights of Way Improvement Plan (ROWIP),other,1,1,1
+Mendip District Local Plan Part II (allocated development sites),other,1,1,1
+Mentimeter,consultancy_bespoke_tool,1,1,1
+Merseyside Cycle Monitoring Report 2017/18,crowdsourced_or_sensor_data,1,1,1
+Merseyside Cycle and Short Trips Evidence Study 2010,other,1,1,1
+Method of Travel to Work data (cited as 2001 Census),census_or_national_dataset,1,1,1
+Metrolink data,gis_or_spatial_network,1,1,1
+Microsoft Excel (standardised multi-criteria scoring),consultancy_bespoke_tool,1,1,0
+Microsoft Teams,other,1,1,1
+Mid Kent Air Quality Annual Survey Results (ASR) / Ospringe St AQMA,other,1,1,1
+"Mid-Cheshire LCWIP (draft, 2023) and Crewe LCWIP 2021",other,1,1,1
+Middle Layer Super Output Area (MSOA) population weighted centroids,census_or_national_dataset,1,1,1
+Middle Super Output Areas (MSOA),census_or_national_dataset,1,1,1
+"Milton Keynes Cycling and Walking Position Paper, Technical Report (2020)",other,1,1,1
+"Milton Keynes Redway Design Manual (1991, being updated)",design_or_audit_tool,1,1,1
+Mini-Holland (London),design_or_audit_tool,1,1,1
+"Mini-Holland Feasibility Study (Bransholme/Kingswood, submitted to DfT March 2023)",other,1,1,1
+Miro,other,1,1,1
+Miro (online collaborative whiteboard),other,1,1,1
+Miro (online collaborative workshop platform),other,1,1,1
+Miro online board,other,1,1,1
+Miro online whiteboard (with Microsoft Teams),other,1,1,1
+Miroboard (Miro),consultancy_bespoke_tool,1,1,1
+Mobile phone data,crowdsourced_or_sensor_data,1,1,1
+Mobycon stakeholder workshop and interpretation,other,1,1,1
+Mobycon stakeholder workshop interpretation (Dutch cycle network planning method),other,1,1,1
+Modal Choice into LCR Centres 2018 (district centre cordon counts),other,1,1,1
+Modeshift STARS / Walk Once a Week (Living Streets),other,1,1,1
+Modeshift STARS accredited Transport Plan,other,1,1,1
+Mosaic (geodemographic segmentation),other,1,1,1
+Motorised traffic flow (AADT) data,other,1,1,1
+Move for Change reward scheme,other,1,1,1
+Multi Criteria Assessment Framework Tool (MCAT),consultancy_bespoke_tool,1,1,1
+Multi-Criteria Assessment Framework (MCAF) / NYC LCWIP prioritisation template,consultancy_bespoke_tool,1,1,1
+Multi-Criteria Assessment Framework (WSCC),other,1,1,1
+Multi-User Path (MUP) network,other,1,1,1
+Multi-criteria assessment (Stage 5 prioritisation),design_or_audit_tool,1,1,1
+Multi-criteria assessment / prioritisation tool,consultancy_bespoke_tool,1,1,1
+Multi-criteria assessment framework (DfT appraisal guidance),dft_or_ate_official_tool,1,1,0
+Multi-criteria assessment framework (MCAF),other,1,1,1
+NACTO Global Street Design Guide,design_or_audit_tool,1,1,1
+NCC Sustrans Network Development Plan 2021,other,1,1,0
+NCN 24,other,1,1,1
+NCN design principles (Sustrans),design_or_audit_tool,1,1,1
+NELC Local Plan,other,1,1,1
+NHS Fingertips physical activity profile,census_or_national_dataset,1,1,1
+NHT Public Satisfaction Survey Report (2021),other,1,1,0
+NNC Citizenspace online consultation platform,other,1,1,0
+NNC pedestrian/cyclist collision data (2017-2022),other,1,1,1
+NWLDC Cycling and Walking Strategy (2021),other,1,1,1
+"NYCC Local Transport Plan 4 (LTP4, 2016–2045)",other,1,1,1
+Nantwich Local Transport Development Plan 2022,other,1,1,1
+Nantwich Town Centre Vitality Plan 2023,other,1,1,1
+Nar Valley Way route audits (Norfolk Trails and Active Trails),design_or_audit_tool,1,1,0
+National Child Measurement Programme (2015/16-2017/18),other,1,1,1
+National Child Measurement Programme (NCMP),other,1,1,1
+National Cycle Network (NCN / NCN66),other,1,1,0
+National Cycle Network (NCN 6 / Ebury Way),other,1,1,1
+National Cycle Network (NCN 6 and NCN 61),other,1,1,0
+"National Cycle Network (NCN 65, NCN 66)",other,1,1,1
+National Cycle Network (NCN) Route 12 / Route 51,other,1,1,0
+National Cycle Network (NCN) route data / NCN reviews,other,1,1,1
+National Cycle Network (Sustrans),other,1,1,1
+National Cycle Network (Sustrans) / NCN Route 55 and 62,other,1,1,1
+National Cycle Network (Sustrans) / existing Cheshire East cycle network,other,1,1,1
+National Cycle Network (Sustrans) Route 5 / Route 71,gis_or_spatial_network,1,1,1
+National Cycle Network (Sustrans) and Cheshire East local/regional cycle network,other,1,1,1
+National Cycle Network (Sustrans) routes 5 and 451,gis_or_spatial_network,1,1,1
+"National Cycle Network (routes 1, 7, 11 and 70)",other,1,1,1
+"National Cycle Network / National Cycle Route 12, 57 and 61",other,1,1,1
+National Cycle Network Route 33 / King Charles III England Coast Path,other,1,1,1
+National Cycle Network Route 45,other,1,1,1
+National Cycle Network Route 5 (NCN 5),other,1,1,0
+National Cycle Network Route 54,other,1,1,0
+National Cycle Network Route 6 / Sustrans map,other,1,1,1
+National Cycle Network audit recommendations,design_or_audit_tool,1,1,1
+National Cycle Network mapping,other,1,1,1
+"National Cycle Network routes (NCN 17, 20, 21)",other,1,1,1
+"National Design Guide / National Model Design Code, MHCLG, January 2021",other,1,1,1
+"National Design Guide and National Model Design Code, MHCLG, January 2021",other,1,1,1
+National Highway and Transport Public Satisfaction Survey (NHT Survey),census_or_national_dataset,1,1,1
+National Highways & Transport Survey,census_or_national_dataset,1,1,1
+National Highways A5 Towcester Improvement preferred scheme (June 2023),other,1,1,1
+National Highways and Transport (NHT) public satisfaction survey,other,1,1,1
+National Highways and Transport Public Satisfaction Survey (NHT Survey),other,1,1,1
+National Model Design Code (2021),dft_or_ate_official_tool,1,1,1
+National Model Design Code (2021) / National Design Guide,other,1,1,1
+National Model Design Code (2021) and NPPF,dft_or_ate_official_tool,1,1,1
+National Planning Policy Framework (NPPF),other,1,1,1
+National Planning Policy Framework (NPPF) paragraphs 108-110,other,1,1,1
+National Statistics (March 2019) transport emissions data,census_or_national_dataset,1,1,0
+National Travel Attitudes Study (DfT),census_or_national_dataset,1,1,0
+National Travel Attitudes Survey (NTAS),census_or_national_dataset,1,1,1
+National Travel Attitudes Survey (wave 5),census_or_national_dataset,1,1,1
+National Travel Surveys,census_or_national_dataset,1,1,1
+Natural England England Coast Path proposals (Map HSBE3),other,1,1,0
+Neighbourhood openness / severance mapping (Before and After district maps),consultancy_bespoke_tool,1,1,0
+"Neighbouring LCWIPs (Elmbridge, Runnymede, Heathrow, Woking) and Staines Development Framework",other,1,1,1
+"Neighbouring authority LCWIPs (LCRCA LCWIP, St Helens, Liverpool)",other,1,1,1
+"Neighbouring authority LCWIPs (Mid-Sussex, Crawley, Kent, Sevenoaks Urban Area)",other,1,1,1
+Neighbouring local authorities' LCWIP proposals,other,1,1,1
+Network Management & Maintenance Plan,other,1,1,0
+Network Rail level crossing assessment data,other,1,1,1
+"Network audits and review of local plans, policies and Neighbourhood Plans",design_or_audit_tool,1,1,0
+New Eastern Villages (NEV) Master Plan,other,1,1,0
+New Highway Code,dft_or_ate_official_tool,1,1,0
+New development best practice guidance (Transport for New Homes 2018; CIHT 2019; GMCC 2014),other,1,1,1
+Nomis (nomisweb.co.uk),census_or_national_dataset,1,1,1
+"Nomis 2011 WF01BEW (Location of usual residence and place of work, OA level)",census_or_national_dataset,1,1,1
+Nomis Method of Travel to Work QS701EW,census_or_national_dataset,1,1,1
+Norfolk Access Improvement Plan (2019–2029),other,1,1,0
+Norfolk County Council 'Pushing Ahead' programme,other,1,1,0
+Norfolk County Council / Sustrans Network Development Plan 2021,other,1,1,0
+Norfolk County Council online public survey (April-May 2022),other,1,1,0
+Norfolk Insights (2021) Economy Report for Norfolk,census_or_national_dataset,1,1,0
+Norfolk Insights (2021) Population Report for Norfolk,census_or_national_dataset,1,1,0
+Norfolk Insights (2021) Population and Economy Reports,other,1,1,0
+Norfolk Local Transport Plan 4 Strategy 2021–2036 (emerging),other,1,1,0
+Norfolk Trails / public rights of way network dataset,other,1,1,0
+Norfolk Trails Officer inspections,design_or_audit_tool,1,1,0
+"North East Transport Plan (NEJTC, March 2021)",other,1,1,1
+North Herts COMET R6 Housing Completions and Perm Sites L3,other,1,1,1
+North Northamptonshire Air Quality Annual Status Report 2022,other,1,1,1
+North Northamptonshire Authorities Monitoring Report 2021/22,other,1,1,1
+North Northamptonshire Greenway Strategic Masterplan,other,1,1,1
+Northamptonshire Strategic Transport Model (NSTM),commercial_transport_model,1,1,1
+Norwich Pedalways network (six arterial routes + two inner orbital routes),other,1,1,0
+"Norwich Pedalways network map (LCWIP overview map, draft 21/04/2021)",gis_or_spatial_network,1,1,0
+Nottingham City Cycling Design Guide,design_or_audit_tool,1,1,1
+ONS 2017 mid-year population estimates,census_or_national_dataset,1,1,1
+ONS 2018 population and health estimates,census_or_national_dataset,1,1,1
+ONS 2020 population estimates,census_or_national_dataset,1,1,1
+ONS 2021 population estimates,census_or_national_dataset,1,1,0
+ONS Annual Population Survey 2021-09 (Employment Rate),census_or_national_dataset,1,1,1
+ONS Business Register and Employment Survey (2018),census_or_national_dataset,1,1,1
+ONS Census Table KS601EW and LI01 regional labour market indicators,census_or_national_dataset,1,1,1
+ONS GVA & Sub-regional Productivity Tables,census_or_national_dataset,1,1,1
+ONS GVA and DWP employment/unemployment data,census_or_national_dataset,1,1,1
+ONS Lower Layer Super Output Area (LSOA) centroids,gis_or_spatial_network,1,1,1
+ONS MSOA geography and population-weighted centroids,census_or_national_dataset,1,1,1
+ONS Open Geography Portal,gis_or_spatial_network,1,1,1
+ONS Open Geography Portal (LSOA/MSOA 2011 boundaries),gis_or_spatial_network,1,1,1
+"ONS Population estimates for the UK, England and Wales, Scotland and Northern Ireland: mid-2020",census_or_national_dataset,1,1,1
+ONS Ward-level population estimates (2020),census_or_national_dataset,1,1,1
+ONS Workplace Zones,census_or_national_dataset,1,1,1
+ONS average population per household (2020),census_or_national_dataset,1,1,1
+ONS data (housing type and tenure),census_or_national_dataset,1,1,1
+ONS mid-2020 population estimates,census_or_national_dataset,1,1,1
+ONS mid-year population estimates,census_or_national_dataset,1,1,1
+"ONS population estimates (Table MYE2, mid-2017) and 2016-based sub-national population projections",census_or_national_dataset,1,1,1
+ONS population projections for local authorities (Table 2),census_or_national_dataset,1,1,1
+ONS ward-level mid-year population estimates (2022),census_or_national_dataset,1,1,1
+ORR rail station entries/exits data (April 2023 – March 2024),census_or_national_dataset,1,1,1
+OS / Esri basemap and TfL data,gis_or_spatial_network,1,1,1
+OS / OpenStreetMap / CartoDB base mapping,gis_or_spatial_network,1,1,1
+OS Zoomstack / OS base mapping,gis_or_spatial_network,1,1,1
+OS Zoomstack / OS data,gis_or_spatial_network,1,1,1
+OS data / OS Zoomstack (and OpenStreetMap/Esri basemaps),gis_or_spatial_network,1,1,1
+OS data / OS Zoomstack (with Esri basemaps),gis_or_spatial_network,1,1,1
+Obesity prevalence data (source not stated),other,1,1,1
+Objectives Appraisal framework (Appendix B),consultancy_bespoke_tool,1,1,1
+Office for Health Improvement and Disparities (OHID) data,census_or_national_dataset,1,1,1
+Office for Health Improvement and Disparities data (2023),census_or_national_dataset,1,1,0
+Office for National Statistics (ONS) population data,census_or_national_dataset,1,1,0
+Office for National Statistics / Open Government Licence data,census_or_national_dataset,1,1,1
+Office for National Statistics healthy life expectancy data,census_or_national_dataset,1,1,0
+Office for National Statistics journey to work data by mode,census_or_national_dataset,1,1,1
+Office for Rail and Road station usage estimates (Table 1410),census_or_national_dataset,1,1,1
+Office of Rail and Road (ORR) station usage estimates,census_or_national_dataset,1,1,1
+On-site crossing behaviour testing,other,1,1,0
+Online consultation mapping tool (Hart District Council),other,1,1,1
+Online consultation questionnaire ('Have Your Say' platform),other,1,1,0
+Online consultation tool (May 2024),other,1,1,1
+Online consultation website and online workshop,other,1,1,1
+Online cycle route planning tools,gis_or_spatial_network,1,1,1
+Online cycle route planning tools,other,1,1,1
+Online cycle route planning tools (gradient profiling),open_active_travel_tool,1,1,1
+"Online cycle route planning tools (unnamed, e.g. journey planner)",open_active_travel_tool,1,1,1
+Online pin-drop public engagement mapping exercise (Dec 2024 - Feb 2025),other,1,1,1
+Online public consultation interactive map,other,1,1,1
+Online public engagement survey (Dorset Council consultation platform),other,1,1,1
+Online stakeholder engagement map (Felt / OpenStreetMap base),other,1,1,1
+Online survey (early 2022),other,1,1,0
+Online survey and online mapping consultation tool (Hart District Council),other,1,1,1
+OpenStreetMap,open_active_travel_tool,1,1,1
+OpenStreetMap (ODbL),gis_or_spatial_network,1,1,1
+"OpenStreetMap / Esri, HERE, Garmin basemap data",gis_or_spatial_network,1,1,1
+OpenStreetMap / OS Zoomstack / Esri basemap data,gis_or_spatial_network,1,1,1
+OpenStreetMap / OS base mapping,other,1,1,1
+OpenStreetMap / OS data / Open Route Service (2023),gis_or_spatial_network,1,1,1
+OpenStreetMap Query,gis_or_spatial_network,1,1,1
+OpenStreetMap base mapping,gis_or_spatial_network,1,1,0
+OpenStreetMap basemap,gis_or_spatial_network,1,1,1
+OpenStreetMap data,gis_or_spatial_network,1,1,1
+OpenStreetMap road and path network,gis_or_spatial_network,1,1,1
+"Optima resident travel surveys (Sowerby Gateway, 2023 and 2024)",other,1,1,1
+Origin and destination mapping,other,1,1,0
+Origin-Destination analysis,other,1,1,1
+Origin-destination (OD) mapping / trip generation analysis,consultancy_bespoke_tool,1,1,1
+Output Area (OA) geography,census_or_national_dataset,1,1,0
+Output Area (OA) population weighted centroids,census_or_national_dataset,1,1,1
+OvrScore# (overall route score classification),other,1,1,0
+Oxfordshire Countryside Access Map (Public Rights of Way),gis_or_spatial_network,1,1,1
+Oxfordshire County Council Walking and Cycling Design Standards (2017),design_or_audit_tool,1,1,1
+Oxfordshire County Council permanent cycle counters,crowdsourced_or_sensor_data,1,1,1
+"Oxfordshire County Council road collision data (KSI, 2016-2024)",other,1,1,1
+Oxfordshire Cycle Design Standards (OCDS),design_or_audit_tool,1,1,1
+Oxfordshire Cycling Design Standards (2017) and Oxfordshire Walking Design Standards (2017),design_or_audit_tool,1,1,1
+"Oxfordshire Cycling Design Standards / Oxfordshire Walking Design Standards (OCC, 2017)",design_or_audit_tool,1,1,1
+Oxfordshire Greenways project,other,1,1,1
+Oxfordshire JSNA 2020 (Carterton Health and Wellbeing Profile),other,1,1,1
+Oxfordshire Local Area Inequalities Dashboard (Tableau Public),other,1,1,1
+Oxfordshire Walking Design Standards (2017) / Oxfordshire Walking Design Guide (OWDG),design_or_audit_tool,1,1,1
+Oxfordshire Walking Design Standards 2017 / Oxfordshire Cycling Design Standards 2017,design_or_audit_tool,1,1,1
+Oxon Air (Black Bourton Road NO2 monitor),other,1,1,1
+PCC Bus Service Improvement Plan,other,1,1,0
+PERS,design_or_audit_tool,1,1,1
+PJA 'Everyday Trips' analysis,consultancy_bespoke_tool,1,1,1
+PJA (DfT-appointed consultants) mapping and assessment,consultancy_bespoke_tool,1,1,1
+PJA Consultants cycle demand mapping,consultancy_bespoke_tool,1,1,0
+PJA Everyday Trips analysis,consultancy_bespoke_tool,1,1,1
+PJA GIS Analysis Technical Note (Appendix B),consultancy_bespoke_tool,1,1,0
+PJA GIS analysis (Phil Jones Associates origin-destination modelling),gis_or_spatial_network,1,1,0
+PJA costings tool,consultancy_bespoke_tool,1,1,1
+PJA high-level LCWIP costing model,consultancy_bespoke_tool,1,1,1
+PTAL (Public Transport Access Level),other,1,1,1
+PV2 (Pedestrian vs Vehicle Conflict) survey,dft_or_ate_official_tool,1,1,1
+Parishes to Town study (Swale Borough Council Eastern Area Committee),other,1,1,1
+Park & Ride / Park & Change best practice criteria (HTF 2000; TACTRAN 2008),other,1,1,1
+Paths for Everyone Cost Calculator (2023),other,1,1,1
+Pedestrian and cycle KSI collision data (2017-2021),census_or_national_dataset,1,1,1
+Pedestrian and cycle collision data (January 2017 to July 2021),census_or_national_dataset,1,1,1
+Pedestrian and cycle user collision data (2013–2017),other,1,1,1
+"Pedestrian and cyclist accident heat maps (2014-2019, Appendix C)",other,1,1,1
+Pedestrian and cyclist activity data,crowdsourced_or_sensor_data,1,1,0
+Pedestrian and cyclist collision data (2015–2019),census_or_national_dataset,1,1,1
+Pedestrian and cyclist collision data (Dec 2017 – Oct 2022),census_or_national_dataset,1,1,1
+Pedestrian and pedal cycle collision data (2016-2020),dft_or_ate_official_tool,1,1,1
+Pedestrian and pedal cycle collision data (latest five years),other,1,1,1
+Pedestrian desire line assessment,design_or_audit_tool,1,1,0
+Penrith Transport Model,commercial_transport_model,1,1,1
+Permanent automatic traffic counters and post-implementation monitoring data,crowdsourced_or_sensor_data,1,1,1
+Permanent cycle count sites (DfT/local cycle counters),crowdsourced_or_sensor_data,1,1,1
+"Permanent cycle counter (Stoneferry Road corridor, linked to active road studs)",crowdsourced_or_sensor_data,1,1,1
+Permanent cycle counters (OCC),crowdsourced_or_sensor_data,1,1,1
+Personal Injury Accident (PIA) data including cyclists,other,1,1,0
+Personal injury accident data (vulnerable road users),census_or_national_dataset,1,1,0
+Personal injury collision data (2018-2023),census_or_national_dataset,1,1,1
+Personal injury collision data (provided by Cormac),other,1,1,1
+"Peterborough CycleFriendly report (2012, Local Sustainable Transport Fund)",other,1,1,1
+"Peterborough WalkFriendly report (2012, Local Sustainable Transport Fund)",other,1,1,1
+Physical activity levels / physical inactivity data,census_or_national_dataset,1,1,1
+Physical route audits / site surveys (cycling),design_or_audit_tool,1,1,1
+Place Based Carbon Calculator (PBCC),other,1,1,1
+Place-based carbon calculator (carbon.place),other,1,1,1
+Plan:MK (Milton Keynes Local Plan 2016-2031) development allocations,other,1,1,1
+Planning for Calne / Local Plan Review site feasibility assessment,other,1,1,1
+"Planning for Walking Toolkit (2020, Transport for London)",design_or_audit_tool,1,1,1
+"Planning for Walking Toolkit (TfL, 2020)",other,1,1,1
+Plymotion programme,other,1,1,0
+Plymouth Joint Local Plan – Plymouth Policy Area (PPA),census_or_national_dataset,1,1,0
+"Plymouth Plan and Plymouth and South West Devon Joint Local Plan policies (HEA6, SPT9.1, SPT9.4, SPT9.8)",other,1,1,0
+Plymouth Strategic Cycle Network (SCN),other,1,1,1
+Police recorded crime data (cycle theft),census_or_national_dataset,1,1,1
+Police recorded road casualty data (2014-18),census_or_national_dataset,1,1,1
+Police road safety feedback,other,1,1,0
+Police-recorded road casualty data 2014-18 (pedestrians and cyclists),other,1,1,1
+Police-recorded road safety statistics,census_or_national_dataset,1,1,1
+Police-reported collision and casualty data 2016-2019 (KSI/slight),census_or_national_dataset,1,1,1
+"Police-reported road casualty data (pedestrian/cyclist collisions, last 5 years)",other,1,1,1
+Police-reported road casualty data 2015-19,census_or_national_dataset,1,1,1
+"Population Density, Health Deprivation and Disability, and cycle theft data",other,1,1,1
+Population density (LSOA) dataset,census_or_national_dataset,1,1,1
+"Population density, employment density and car ownership datasets",census_or_national_dataset,1,1,1
+"Population density, employment density, car ownership and POI datasets",census_or_national_dataset,1,1,1
+"Population density, employment density, car ownership and growth area data",other,1,1,1
+Porosity (barrier) and mesh (infrastructure density) analysis,gis_or_spatial_network,1,1,1
+Portsmouth Local Transport Plan 4 Development Report,other,1,1,1
+Predictive tools and local weighting factors (unnamed),consultancy_bespoke_tool,1,1,1
+Programme Management Framework (PMF),other,1,1,0
+Proposed future traffic count surveys and traffic modelling,other,1,1,0
+Public Health Dorset health impact evidence,other,1,1,0
+Public Health England (2016) adult excess weight data,census_or_national_dataset,1,1,1
+Public Health England Physical Activity Survey,census_or_national_dataset,1,1,1
+Public Health England data,census_or_national_dataset,1,1,1
+Public Health England key messages on Active Travel,other,1,1,1
+Public Health England local profiles / Oxfordshire Insight,other,1,1,1
+Public Health England obesity data (2021),other,1,1,1
+"Public Health England obesity evidence (Health Matters: obesity and the food environment, 2017)",census_or_national_dataset,1,1,1
+Public Health England obesity/activity indicators,census_or_national_dataset,1,1,0
+Public Health England physical activity data,census_or_national_dataset,1,1,1
+"Public Health England, Applying All Our Health (2019)",other,1,1,1
+Public Health Outcomes Framework (PHOF),census_or_national_dataset,1,1,1
+Public Rights of Way (Definitive Map) data,gis_or_spatial_network,1,1,1
+Public Rights of Way (PROW) network data,gis_or_spatial_network,1,1,1
+Public Rights of Way (PRoW) data,other,1,1,1
+Public Rights of Way (PRoW) network dataset,other,1,1,1
+Public Rights of Way / Definitive Map via rowmaps.com,gis_or_spatial_network,1,1,1
+Public Rights of Way / existing walking and cycling infrastructure data,gis_or_spatial_network,1,1,1
+Public Rights of Way GIS database (East Herts Council),gis_or_spatial_network,1,1,1
+Public Rights of Way Improvement Plan,other,1,1,1
+Public Rights of Way dataset (rowmaps.com / OpenStreetMap),gis_or_spatial_network,1,1,1
+Public Rights of Way definitive map and statement / ROWIP,other,1,1,1
+Public Rights of Way mapping,gis_or_spatial_network,1,1,1
+Public Rights of Way network,other,1,1,1
+Public Rights of Way network (Definitive Map data),other,1,1,1
+Public Rights of Way plan for Tyne and Wear,other,1,1,1
+"Public Space, Public Life study (Gehl Architects, 2007)",design_or_audit_tool,1,1,1
+Public questionnaire and 'market stall' engagement event,other,1,1,0
+Public rights of way dataset,other,1,1,1
+Public rights of way plans,other,1,1,1
+"Public transport mapping (bus, rail, ferry)",gis_or_spatial_network,1,1,1
+Pupil postcode data (school locations),census_or_national_dataset,1,1,1
+Pupil postcode data analysis (GIS heatmap),consultancy_bespoke_tool,1,1,1
+Pushing Ahead (Norfolk walking and cycling incentives programme),other,1,1,0
+Qualitative 'Heat Map' / 'X-Ray Map' overlay analysis,consultancy_bespoke_tool,1,1,1
+Qualitative 'heat map' / 'X-Ray map' data overlay,consultancy_bespoke_tool,1,1,1
+Quietway treatment,design_or_audit_tool,1,1,0
+RAG (red/amber/green) rating,other,1,1,1
+RATE tool (Route Assessment and Transport Evaluation),consultancy_bespoke_tool,1,1,1
+RBWM 2021 travel survey,other,1,1,1
+RLG Footway Maintenance Classification ('Well-Maintained Highways' Code of Practice),design_or_audit_tool,1,1,1
+Rail and River 'screenline' pedestrian and cycle count surveys (June 2023),other,1,1,1
+Rapid Cycleway Prioritisation Tool,open_active_travel_tool,1,1,1
+Rapid Cycleway Prioritisation Tool (Sustrans/DfT),open_active_travel_tool,1,1,1
+Reading Borough Council Local Transport Plan themes (prioritisation criteria),consultancy_bespoke_tool,1,1,1
+Reading LCWIP / Reading Local Transport Plan 4,other,1,1,1
+Recorded road collision data,census_or_national_dataset,1,1,1
+Recorded road collision data (Killed or Seriously Injured),census_or_national_dataset,1,1,1
+Reported pedestrian and cyclist collision data 2015-2019,other,1,1,1
+Reported road accident data (January 2017 to June 2022),census_or_national_dataset,1,1,1
+Research Institute for Consumer Affairs mobility scooter market study (2014),other,1,1,1
+Residents' questionnaire responses,other,1,1,0
+Respondent postcode/location dataset (partial postcode analysis),census_or_national_dataset,1,1,0
+Retail footfall data (Portsmouth Retail & Town Centres local plan background paper 2019),other,1,1,1
+Revised Highway Code rules,other,1,1,1
+Ricardo Net-Zero Carbon Emissions Options and Feasibility Report,other,1,1,1
+Rights of Way Improvement Plan (2016),other,1,1,1
+Rights of Way Improvement Plan (ROWIP) 2007-2017,other,1,1,0
+Rights of Way Improvement Plan (ROWIP) routes,gis_or_spatial_network,1,1,1
+Rights of Way Improvement Plan (RoWIP),other,1,1,0
+Rights of Way Improvement Plan (RoWIP) / Outdoor Access Improvement Plan,other,1,1,0
+Rights of Way Improvement Plan (RoWIP) data,other,1,1,1
+Rights of Way Improvement Plan / Green Access Strategy,other,1,1,1
+Rights of Way information and existing cycle route maps,gis_or_spatial_network,1,1,1
+Rights of Way information and existing cycle route maps,other,1,1,1
+Rights of Way information and maps of existing cycle routes,other,1,1,1
+Risk of flooding mapping,other,1,1,1
+River Thames Scheme (RTS) proposals,other,1,1,1
+RoHSS consultation (via Economic Development team),other,1,1,1
+Road Safety Audit (formal independent process),design_or_audit_tool,1,1,1
+Road Safety Audits,design_or_audit_tool,1,1,0
+Road Traffic Collision data / Sussex Safer Roads Partnership data portal,other,1,1,1
+Road Traffic Collisions data (2017-2021),census_or_national_dataset,1,1,1
+"Road Traffic Estimates (DfT, 2021)",census_or_national_dataset,1,1,1
+Road accident data review (01/01/2015 to 31/12/2019),other,1,1,1
+Road collision and casualty data 2017-2021 (pedestrian and cyclist),other,1,1,1
+"Road collision data (pedestrian and cyclist casualties, June 2020 – May 2025)",census_or_national_dataset,1,1,1
+"Road collision data (pedestrian and cyclist collisions, 60 months Oct 2015 – Sep 2020)",other,1,1,1
+"Road collision data (pedestrian and cyclist, Sep 2018 – Aug 2023)",other,1,1,1
+"Road collision data (police records, last 36 months to December 2020)",other,1,1,1
+"Road collision statistics 2024, Stoke-on-Trent and Staffordshire (source unnamed)",census_or_national_dataset,1,1,0
+Road deaths in Great Britain 2019 (DfT) / Parliamentary Advisory Committee for Road Safety analysis,census_or_national_dataset,1,1,1
+Road safety audit,design_or_audit_tool,1,1,0
+Road safety data,other,1,1,1
+Road traffic accident data,census_or_national_dataset,1,1,0
+Road traffic collision data,census_or_national_dataset,1,1,1
+Road traffic collision data (2016-2024),other,1,1,1
+"Road traffic collision data (Oxfordshire County Council, 2019-2023)",other,1,1,1
+Route Audit (Section 9),design_or_audit_tool,1,1,0
+Route Prioritisation Table (nine-criteria scoring matrix),dft_or_ate_official_tool,1,1,1
+Route Reports (attractor data),other,1,1,1
+Route audit (existing conditions audit),design_or_audit_tool,1,1,0
+Route audit (short route audit of barriers and opportunities),design_or_audit_tool,1,1,1
+"Route audit criteria (walking: attractiveness, comfort, directness, safety, coherence; cycling: directness, gradient, safety, connectivity, comfort)",design_or_audit_tool,1,1,1
+"Route audit factor framework (on-street and path audit, Table 5.2)",design_or_audit_tool,1,1,0
+Route audit framework (five core design outcomes),design_or_audit_tool,1,1,1
+Route audit of primary walking and cycling routes,design_or_audit_tool,1,1,0
+Route audits,design_or_audit_tool,1,1,1
+Route audits (cycling and walking route quality assessment),design_or_audit_tool,1,1,1
+Route audits by trained auditors (site visits and desk study),design_or_audit_tool,1,1,1
+Route classification / cycle route hierarchy (Table 5.3),design_or_audit_tool,1,1,0
+"Route prioritisation scoring criteria (benefit, deliverability, policy linkage)",consultancy_bespoke_tool,1,1,0
+"Route prioritisation scoring framework (strategic fit, deliverability, benefits and value for money)",other,1,1,0
+"Route scoring / prioritisation assessment (unnamed, bespoke to the LCWIP process)",consultancy_bespoke_tool,1,1,0
+S106 / Community Infrastructure Levy (CIL) developer contributions,other,1,1,1
+SAE J3194 Taxonomy & Classification of Powered Micromobility Vehicles / ITF Safe Micromobility (2020),other,1,1,1
+SCC Air Quality Monitoring Data,other,1,1,0
+SCC Cycle Facilities map and Public Rights of Way (PRoW) data,gis_or_spatial_network,1,1,1
+SCC Cycle Facilities map data and Public Rights of Way (PRoW),gis_or_spatial_network,1,1,1
+SCC Cycle Facilities map data and Public Rights of Way (PRoW) records,gis_or_spatial_network,1,1,1
+SCC Public Health team least-active population analysis,other,1,1,0
+SPON'S Price Book 2023,other,1,1,1
+SQW (2015) Devon cycling and walking trails economic impact analysis,other,1,1,1
+SWAR (unnamed acronym),other,1,1,0
+SWOT analysis (DfT-appointed consultants / Transport Officers),consultancy_bespoke_tool,1,1,1
+SYMCA Design Review Panel,other,1,1,0
+SYSTRA pandemic travel behaviour research,consultancy_bespoke_tool,1,1,1
+Safer Roads Humber Road Safety Strategy,other,1,1,1
+Salisbury Central Area Framework (CAF),other,1,1,0
+Salisbury Rail Station surveys (2005-2013),other,1,1,0
+Salisbury Transport Strategy (PC01-PC14 route requirements),other,1,1,0
+Salisbury Urban Realm Strategy (2010),other,1,1,0
+"Salisbury Wayfinding Route Hierarchy (Atkins, 2013)",other,1,1,0
+"Scheme prioritisation matrix (0-3 scoring across LCWIP priorities, Policy, Economic Case, Deliverability, Change)",consultancy_bespoke_tool,1,1,1
+"Scheme prioritisation scoring matrix (standardised 0-1, five factors)",consultancy_bespoke_tool,1,1,0
+School Census 'How do you travel to school?' question (removed 2012),census_or_national_dataset,1,1,1
+School Streets programme,other,1,1,1
+School Travel Demand Surveys 2021,other,1,1,1
+School Travel Demand Surveys 2021 (Community Data Cooperative),other,1,1,1
+School Travel Demand Surveys 2021 (Cumbria County Council),other,1,1,1
+School Travel Demand Surveys 2021 (South Lakeland District),census_or_national_dataset,1,1,1
+School and business active travel plans (DfT Access Fund mode share data),other,1,1,1
+School census data,census_or_national_dataset,1,1,1
+School census data collected by the council (October 2017),other,1,1,0
+Schools Census,census_or_national_dataset,1,1,1
+"Schools consultation pack (assembly pack, online survey, secondary lesson plan)",consultancy_bespoke_tool,1,1,0
+Science Vale Active Travel Network (SVATN) and Strategic Active Travel Network (SATN),other,1,1,1
+Second Cycling and Walking Investment Strategy targets,dft_or_ate_official_tool,1,1,1
+Sedgemoor Local Plan 2011-2032 settlement boundary,other,1,1,1
+Severance + connectivity and crossing density analysis,consultancy_bespoke_tool,1,1,1
+Severance and permeability analysis,other,1,1,1
+Severance mapping,other,1,1,1
+"Severance mapping (rail, motorway, dual carriageway)",gis_or_spatial_network,1,1,1
+Sheaf Valley Cycle Route monitoring data,crowdsourced_or_sensor_data,1,1,0
+Sheffield Health and Care Partnership 5-year community development programme,other,1,1,0
+Shropshire Council cycle parking data,other,1,1,1
+"Simplified logic model (inputs, activities, outputs, outcomes, impacts)",other,1,1,0
+Simply Walk,other,1,1,1
+Site visits and network audits by NCC Project Officers,design_or_audit_tool,1,1,0
+Site visits by Norfolk County Council Project Officers,design_or_audit_tool,1,1,0
+Six cars per minute traffic flow threshold,design_or_audit_tool,1,1,0
+Six-stage LCWIP process (government guidance recommended approach),design_or_audit_tool,1,1,1
+Slough trajectory list of sites 2018-2036,other,1,1,1
+Slow Ways,open_active_travel_tool,1,1,1
+Small Area Mental Health Index,census_or_national_dataset,1,1,1
+Somerset Climate Emergency Framework (2020) / Joint Climate Emergency Strategy,other,1,1,1
+Somerset West & Taunton Public Realm Design Guide,other,1,1,1
+Somerset draft Local Transport Plan,other,1,1,1
+"Somerset's Future Transport Plan 2011-2026 / Active Travel, Cycling (2012) and Walking (2012) Strategies",other,1,1,1
+Somerset's Future Transport Plan 2011-2026 / Cycling Strategy (2012) / Walking Strategy (2012),other,1,1,1
+South East Hampshire Rapid Transit network proposals,other,1,1,1
+South Somerset Local Plan 2006-2028 and Local Plan Review (Preferred Options 2019),other,1,1,1
+South West Hertfordshire Cycle Study (2013),other,1,1,1
+Southampton City Council Green City Plan (2020) / Green Grid,other,1,1,0
+Southend Local Plan,other,1,1,1
+Southend Local Transport Plan,other,1,1,1
+Southend Vision,other,1,1,1
+Space Syntax,gis_or_spatial_network,1,1,1
+Speed limit information,other,1,1,1
+Spin (now Tier) e-scooter hire data (March 2020 – June 2021),other,1,1,1
+Spons Civil Engineering & Highway Works Price Book 2022 (with DfT 'Cycling measures' 2017),other,1,1,1
+Sport England Active People Survey,census_or_national_dataset,1,1,1
+Sport England Local Area Estimates (Active Travel),census_or_national_dataset,1,1,1
+Sport England Local Delivery Pilot data (Exeter and Cranbrook),other,1,1,1
+Sport England Local Sport Profiles,other,1,1,1
+Sport England Place Need Classification (PNC),census_or_national_dataset,1,1,1
+Sport England's Active Design guidelines,other,1,1,1
+St Albans COMET R6 Perm Sites L3,other,1,1,1
+St Helens Borough Council 'Ensuring a Choice of Travel' SPD (revision),other,1,1,1
+St Helens Town Centre Active Travel Study,other,1,1,1
+Stafford Western Relief Road (SWAR) scheme documentation,other,1,1,0
+Staffordshire County Council journey-to-school data,other,1,1,0
+Stage 1 Prioritisation Rank (LCWIP prioritisation methodology),consultancy_bespoke_tool,1,1,1
+Stakeholder engagement / review exercises,other,1,1,1
+Stakeholder engagement workshops,other,1,1,0
+Stakeholder feedback on road danger,other,1,1,0
+Stakeholder interviews and market stall feedback,other,1,1,1
+Stakeholder-reported safety issues (real and perceived),other,1,1,0
+"Statistics on Obesity, Physical Activity and Diet England: 2018",other,1,1,1
+Stoke-on-Trent Corporate Strategy 2024–2028 / Transport Strategy 2022–2031 / Transport Vision 2026–2040,other,1,1,0
+Strategic Cycle Network (SCN),other,1,1,0
+"Strategic Cycling Analysis (TfL, 2017)",design_or_audit_tool,1,1,1
+"Strategic Cycling Analysis (TfL, 2017)",dft_or_ate_official_tool,1,1,1
+Strategic Housing Land Availability Assessment (SHLAA),other,1,1,1
+Strategic Housing Land Availability Assessment (SHLAA) 2016,other,1,1,1
+Street View data ©2020 Google,gis_or_spatial_network,1,1,1
+Street audit / roving consultation tool (Steer & Living Streets),design_or_audit_tool,1,1,1
+StreetView imagery,other,1,1,1
+Streets + Spaces Framework (2015),design_or_audit_tool,1,1,0
+Streets for All Check,design_or_audit_tool,1,1,0
+Streetscape Guidance (Transport for London),design_or_audit_tool,1,1,1
+Streetscape Guidance (Transport for London),dft_or_ate_official_tool,1,1,1
+Suffolk Design Streets Guide (2022),design_or_audit_tool,1,1,1
+Suffolk Green Access Strategy: Rights of Way Improvement Plan (ROWIP) 2020–2030,other,1,1,1
+Suffolk Highways Reporting Tool,other,1,1,1
+SuffolkSpokes cycling portal,other,1,1,1
+Surrey County Council Local Transport Plan 4 (LTP4),other,1,1,0
+Surrey Heath Local Plan development site allocations,other,1,1,1
+Surrey Police street-level crime data,other,1,1,1
+Surrey Transport Plan (LTP3 / emerging LTP4) and Surrey Cycle Strategy,other,1,1,1
+Surrey's Covid-19 Active Travel Improvements interactive map,crowdsourced_or_sensor_data,1,1,1
+Surrey's Covid-19 Active Travel Improvements interactive map,other,1,1,1
+Sussex Air Quality and Emissions Mitigation Guidance 2019,other,1,1,1
+Sussex Road Safety Partnership & DfT (KSI road safety data),census_or_national_dataset,1,1,1
+Sussex-air project,other,1,1,1
+Sustainable Modes of Travel Strategy,other,1,1,1
+Sustainable Modes of Travel to School Strategy,other,1,1,0
+Sustrans 'BikeLife' survey (2017),other,1,1,1
+Sustrans 'Cycle Network Development Study' for Dartford (2017),other,1,1,1
+Sustrans 'Hull City Council LCWIP: Walkability Review' (May 2023),consultancy_bespoke_tool,1,1,1
+Sustrans 'Paths for Everyone' National Cycle Network audit,design_or_audit_tool,1,1,0
+Sustrans 'Paths for Everyone' audit,design_or_audit_tool,1,1,0
+Sustrans 'Rate' Tool,open_active_travel_tool,1,1,1
+Sustrans 'Walking for Everyone' report (2022),other,1,1,1
+Sustrans / National Cycle Network Route 6,other,1,1,0
+Sustrans / National Cycle Network data,open_active_travel_tool,1,1,1
+Sustrans / PJA cycle route audit (site survey),design_or_audit_tool,1,1,0
+Sustrans 2023 Paths for Everyone Cost calculator,consultancy_bespoke_tool,1,1,1
+Sustrans Active Travel Toolbox (2017),other,1,1,1
+Sustrans Analysis (2016),other,1,1,1
+Sustrans Bike Life,other,1,1,1
+Sustrans Bike Life 2019 (Greater Cambridge),other,1,1,1
+Sustrans Bike Life 2021 / Walking and Cycling Index,other,1,1,1
+Sustrans Bike Life survey,other,1,1,1
+Sustrans BikeIT / Cycling UK Great Bike Revival / Living Streets Walk on Wednesdays,other,1,1,0
+Sustrans Cinder Track – Whitby Access Study (2017),other,1,1,1
+Sustrans Cost Estimator tool,consultancy_bespoke_tool,1,1,1
+Sustrans Cycling & Walking Index,other,1,1,1
+Sustrans Design Principles,consultancy_bespoke_tool,1,1,1
+Sustrans GIS,gis_or_spatial_network,1,1,1
+Sustrans Handbook for Cycle Friendly Design,design_or_audit_tool,1,1,1
+Sustrans Handbook for Cycle Friendly Design,open_active_travel_tool,1,1,1
+Sustrans National Cycle Network (NCN 5 and NCN 442),other,1,1,1
+Sustrans National Cycle Network (NCN Routes 55 and 85),other,1,1,1
+Sustrans National Cycle Network (NCN) Route 1 and Route 11 review,other,1,1,0
+Sustrans National Cycle Network (NCN) route review,other,1,1,1
+Sustrans National Cycle Network / 'Paths for Everyone Report Three Years On' (2012),other,1,1,0
+Sustrans National Cycle Network / Regional Cycle Network review,other,1,1,0
+Sustrans National Cycle Network Map,gis_or_spatial_network,1,1,1
+Sustrans National Cycle Network Route 51,other,1,1,1
+Sustrans National Cycle Network audit / 'Paths for Everyone' (2018),design_or_audit_tool,1,1,1
+Sustrans National Cycle Network data (sustrans.org.uk),other,1,1,1
+Sustrans National Cycle Network usage dataset,crowdsourced_or_sensor_data,1,1,1
+Sustrans Otter Trail feasibility study (April 2014),other,1,1,1
+Sustrans Traffic Free Routes and Greenways Design Guidance,design_or_audit_tool,1,1,1
+"Sustrans Walking and Cycling Index (Liverpool City Region, 2021 and 2023)",crowdsourced_or_sensor_data,1,1,1
+Sustrans cost calculator tool,consultancy_bespoke_tool,1,1,1
+Sustrans critical friend / peer review,other,1,1,1
+Sustrans cycling & walking network assessment (commissioned consultancy work),consultancy_bespoke_tool,1,1,1
+Sustrans design guidance (Handbook for Cycle-Friendly Design; Making Ways for the Bicycle; Connect2 Greenway Design Guide),consultancy_bespoke_tool,1,1,1
+Sustrans feasibility studies (NCN 403 North Wiltshire Rivers Route; Salisbury to New Forest Cycleway; Ford to Tanners Lane / Green Lane to Hurdcott),other,1,1,1
+Sustrans feasibility study (Binley Road corridor),other,1,1,1
+Sustrans in-house cost estimation tool,consultancy_bespoke_tool,1,1,1
+Sustrans infrastructure reviews and audits,consultancy_bespoke_tool,1,1,1
+Sustrans infrastructure reviews and audits,other,1,1,1
+"Sustrans on-site route audit framework (comments, recommendations, photographs, costed allowances)",design_or_audit_tool,1,1,0
+Sustrans peer review / 'critical friend' process,other,1,1,0
+Sustrans questionnaire survey (2022),consultancy_bespoke_tool,1,1,1
+Sustrans travel survey (LCWIP survey),other,1,1,0
+Sustrans walking and cycling audit (2020),design_or_audit_tool,1,1,1
+"Sustrans walking route audits to rail station (LSTF, 2012-2015)",other,1,1,0
+Swindon Air Quality Action Plan / AQMA (Kingshill),other,1,1,0
+Swindon Cycle Map / Swindon Travel Choices website,other,1,1,0
+Swindon Cycling Framework (2016),other,1,1,0
+Swindon and Wiltshire LEP Local Economic Assessment (2020) and Emerging Industrial Strategy (2020-2036),other,1,1,1
+TACC 'tube' style network gap map and 15 hotspots,other,1,1,1
+TEMPRO background growth,dft_or_ate_official_tool,1,1,1
+TIA (Transport Impact Assessment),other,1,1,1
+TSRGD (Traffic Signs Regulations and General Directions),design_or_audit_tool,1,1,1
+TSRGD (Traffic Signs Regulations and General Directions),dft_or_ate_official_tool,1,1,0
+Tadley walking and cycling feasibility study (commissioned study),other,1,1,0
+"Tamworth Routes Audit – Walking and Cycling Routes (Sustrans, December 2015)",design_or_audit_tool,1,1,0
+Tamworth walking and cycling route map (advisory cycle routes),other,1,1,0
+Taunton LCWIP Cycling and Walking Audit Report / TACC route audits,design_or_audit_tool,1,1,1
+Taunton LCWIP Evidence Base (City Science),consultancy_bespoke_tool,1,1,1
+Tees Valley Strategic Transport Plan 2020-2030,other,1,1,0
+Teignbridge Air Quality Annual Status Report (2019),other,1,1,1
+TeletracNavman / ANPR and Google Maps data,census_or_national_dataset,1,1,1
+TeletracNavman GPS data (DfT),census_or_national_dataset,1,1,1
+Tender Price Index (TPI) and HM Treasury business case guidance,other,1,1,1
+Terrain / elevation analysis,other,1,1,1
+Terrain / gradient analysis,other,1,1,1
+Terrain / topography analysis,other,1,1,1
+Terrain / topography analysis (Local Terrain Plan),consultancy_bespoke_tool,1,1,1
+Terrain gradient data,gis_or_spatial_network,1,1,0
+Tetra Tech route quality audit,consultancy_bespoke_tool,1,1,0
+Tetra Tech route quality audit (2015 Travel Choices network),consultancy_bespoke_tool,1,1,0
+Tewkesbury Borough Plan (Policy TRAC2),other,1,1,1
+Tewkesbury Garden Communities Charter,other,1,1,1
+TfGM Congestion Conversation 2017,other,1,1,0
+TfGM TRADS travel survey (2015-2017),commercial_transport_model,1,1,0
+TfL 'Quietway style' route design approach,design_or_audit_tool,1,1,1
+TfL 'Valuing the Health Benefits of Transport Schemes' guidance,other,1,1,1
+TfL Cycle Quality Criteria,design_or_audit_tool,1,1,1
+TfL Cycleways signing guidance / Traffic Signs Manual Chapter 3,other,1,1,1
+TfL Liveable Neighbourhoods research / 'Economic Benefits of Walking and Cycling',other,1,1,1
+TfL Pedestrian Comfort Guidance,design_or_audit_tool,1,1,1
+TfL Pedestrian Comfort Guidance,other,1,1,1
+TfL Strategic Cycling Analysis (SCA),other,1,1,1
+TfL Streets Toolkit / recent UK cycle design guidance,design_or_audit_tool,1,1,1
+TfL Streetscape Guidance / Street Types matrix,design_or_audit_tool,1,1,1
+TfL Walking and cycling economic benefits summary pack,other,1,1,1
+TfWM / West Midlands Cycle Design Guidance,design_or_audit_tool,1,1,1
+The Floow (telematics traffic data),other,1,1,1
+The Highway Code (2022),other,1,1,1
+"The Traffic Signs Regulations and General Directions (TSRGD), 2016",other,1,1,1
+TomTom Congestion Index (2018),other,1,1,1
+TomTom Congestion Index (2021),other,1,1,0
+Topographic map basemap (en-gb.topographic-map.com),gis_or_spatial_network,1,1,1
+Topography / elevation analysis,other,1,1,1
+Topography / terrain slope analysis,gis_or_spatial_network,1,1,1
+Topography data,other,1,1,1
+Topology data,gis_or_spatial_network,1,1,1
+Torbay Highways Design Guide (2020) and Urban Design Guide (2006),other,1,1,1
+Town Centre Cordon Counts (Blackburn and Darwen),crowdsourced_or_sensor_data,1,1,1
+Town Centre Cordon Counts / Automatic Counters / Manual Surveys,crowdsourced_or_sensor_data,1,1,1
+Town Centre Movement Strategy (TCMS),other,1,1,0
+Traffic / cycle / pedestrian flow counts,other,1,1,1
+"Traffic Choices Bristol (University of the West of England / Bristol City Council, 2013)",other,1,1,1
+"Traffic Signs Regulations and General Directions (TSRGD), 2016",other,1,1,1
+Traffic and collision data,census_or_national_dataset,1,1,0
+Traffic count / AADT data,other,1,1,1
+Traffic count and collision data,census_or_national_dataset,1,1,1
+Traffic count and speed survey data (2017 and 2019),other,1,1,1
+Traffic flow / peak hour vehicle count surveys,other,1,1,1
+"Traffic flow / speed screening thresholds (3,000 movements per day; 40mph)",consultancy_bespoke_tool,1,1,0
+Traffic flow and cycle flow data,other,1,1,1
+Traffic flow and speed survey data,other,1,1,0
+Traffic flow data (AADT),other,1,1,1
+Traffic in Villages toolkit (Dorset AONB),other,1,1,1
+Traffic speed and flow surveys (85th percentile speeds) / AADT counts,other,1,1,1
+Traffic speed and volume data (source not named),other,1,1,0
+Traffic survey schemes (volume and speed data),other,1,1,0
+Traffic surveys,other,1,1,0
+Traffic volume and speed data,other,1,1,1
+"Traffic/impact modelling (unnamed, referenced generically)",consultancy_bespoke_tool,1,1,1
+Trans Pennine Trail (TPT) route network,other,1,1,0
+Trans Pennine Trail Accessible Mapping,other,1,1,0
+Transforming Cities Fund (TCF) programme,other,1,1,0
+Transforming Cities Fund (TCF) schemes and Mobility Hub programme,other,1,1,0
+Transforming Cities Fund bid / Active Travel Fund,other,1,1,0
+Transport & Accessibility Evidence Paper 3 (2014) / Supplementary Part 1a (2016),consultancy_bespoke_tool,1,1,1
+Transport Asset Management Plan / Asset Management network,other,1,1,0
+Transport Decarbonisation Plan (DfT),dft_or_ate_official_tool,1,1,0
+Transport Requirements for Development,other,1,1,0
+Transport Space Allocation assessment,other,1,1,1
+Transport Statistics Great Britain 2017 (DfT),census_or_national_dataset,1,1,1
+"Transport and environment statistics (DfT, 2022)",census_or_national_dataset,1,1,1
+Transport for Greater Manchester Cycling Design Guidance (2014),other,1,1,1
+Transport for London 'Streetworks Toolkit',design_or_audit_tool,1,1,1
+Transport for London 'Streetworks Toolkit',open_active_travel_tool,1,1,1
+Transport for London Walking and Cycling Economic Benefits Toolkit,other,1,1,1
+Transport for Quality of Life and TRL meta-analysis of LSTF projects (2016),other,1,1,1
+Transport for the North TRSE Dataset,census_or_national_dataset,1,1,0
+Transport for the North Transport-Related Social Exclusion (TRSE) tool,other,1,1,1
+Transport for the West Midlands Cycle Design Guidance,design_or_audit_tool,1,1,1
+Travel Devon business toolkit (travel survey and audit tool),other,1,1,1
+"Travel to Work Survey – National Census, 2011",census_or_national_dataset,1,1,1
+Travel to school data,census_or_national_dataset,1,1,0
+Travelchoice (PCC sustainable travel behaviour change programme),other,1,1,1
+Traveline National Dataset,other,1,1,1
+Treasury Green Book costing guidance,other,1,1,1
+Trip generator mapping,gis_or_spatial_network,1,1,1
+Trowbridge Future High Streets Connectivity Strategy package,other,1,1,1
+Trowbridge Transport Strategy Refresh (2018),other,1,1,1
+Tunbridge Wells Borough Cycling Strategy (2016),other,1,1,1
+Twelve town cycle/walking maps (Suffolk town maps),other,1,1,1
+Tyne and Wear Traffic Accident Data Unit (TADU),other,1,1,1
+UK Government Cycling Delivery Plan,other,1,1,1
+UWE Bristol evaluation of citywide 20mph limits,other,1,1,1
+"Unit cost sources: DfT Cycle City Ambition interim analysis, Wiltshire Council highway works costs, Greater Manchester Cycling design guidance",other,1,1,1
+University of East Anglia LCWIP process evaluation,consultancy_bespoke_tool,1,1,0
+University of East Anglia LCWIP process evaluation,other,1,1,0
+Unnamed 'current guidance and standards' (design guidance),other,1,1,0
+Unnamed 'predictive tools',other,1,1,0
+Unnamed 'predictive tools' and local weighting factors for desire lines,other,1,1,0
+Unnamed cycling demand modelling tool,other,1,1,0
+Unnamed digital mapping / trip demand software,consultancy_bespoke_tool,1,1,1
+Unnamed existing / forecast cycle demand and walk-to-work demand datasets,other,1,1,0
+Unnamed route data analysis (school-based route identification),other,1,1,0
+Urban Forestry and Woodland Advisory Committee (FWAC) tree canopy cover guidance,other,1,1,1
+Vaisala Pavement condition data,other,1,1,1
+"Value of Cycling (DfT/PJA, March 2016) and Sustrans/UCLan model",other,1,1,1
+Visitor economy / overnight stays data (prioritisation criterion),other,1,1,0
+WHO Europe cycling and walking health evidence,other,1,1,1
+WSCC Census Bulletin 2013 (Travel to work and car or van ownership in West Sussex),census_or_national_dataset,1,1,1
+WSCC LCWIP prioritisation criteria (Likert scale -2 to +2),other,1,1,1
+WSCC cycle counters,crowdsourced_or_sensor_data,1,1,1
+WSP GIS LCWIP Model,consultancy_bespoke_tool,1,1,1
+WSP LCWIP GIS Model (bespoke WSP/WBC model),consultancy_bespoke_tool,1,1,1
+WSP LCWIP GIS model,consultancy_bespoke_tool,1,1,1
+WSP LCWIP GIS model (bespoke Essex model),consultancy_bespoke_tool,1,1,1
+WSP OD mapping (origin & destination points),consultancy_bespoke_tool,1,1,1
+WSP Safety Inclusion Assessment (SIA) tool,consultancy_bespoke_tool,1,1,1
+WSP Walking & Cycling Desire Line Tool,consultancy_bespoke_tool,1,1,1
+WSP evidence base / Bridgwater LCWIP Evidence Base,consultancy_bespoke_tool,1,1,1
+WSP in-house cost database,consultancy_bespoke_tool,1,1,1
+WSP/HCC LCWIP GIS Model (LCWIPS_Model_Suite_v4_3),consultancy_bespoke_tool,1,1,1
+WSP/HCC bespoke LCWIP GIS origin-destination model,consultancy_bespoke_tool,1,1,1
+WYG Joint Retail Assessment 2015,other,1,1,1
+Wakefield Council planned future cycle network,other,1,1,1
+Walk Wheel Cycle Trust audit of Harlow's historical cycle network (2025),design_or_audit_tool,1,1,1
+Walk Wheel Cycle Trust best practice guidance,other,1,1,0
+Walk Wheel Cycle Trust data and critical friend review,other,1,1,1
+Walkability Tool,other,1,1,1
+Walkability Tool / Walking Networks (UCL and Living Streets with DfT),open_active_travel_tool,1,1,1
+Walking Accessibility Analysis (30-minute walking isochrones),consultancy_bespoke_tool,1,1,1
+"Walking Audit (2018, Sutton Coldfield)",design_or_audit_tool,1,1,1
+Walking Audit (DfT criteria-based route audit),design_or_audit_tool,1,1,1
+Walking Audit (Phil Jones Associates format),design_or_audit_tool,1,1,1
+Walking Audit Methodology for Liverpool City Region (developed with WSP),consultancy_bespoke_tool,1,1,1
+Walking Interventions Toolkit,design_or_audit_tool,1,1,1
+Walking Route Audits,design_or_audit_tool,1,1,1
+Walking Zone feasibility studies and walking route assessments,design_or_audit_tool,1,1,0
+Walking accessibility assessment (journey time based),consultancy_bespoke_tool,1,1,1
+Walking and Cycling Index (formerly 'BikeLife'),other,1,1,1
+Walking and Cycling Index Southampton City Region 2021,other,1,1,0
+Walking and Cycling Index UK,other,1,1,1
+Walking and cycling audits,design_or_audit_tool,1,1,1
+Walking and cycling isochrone analysis,gis_or_spatial_network,1,1,1
+Walking and cycling isochrone analysis (10 and 20 minute),consultancy_bespoke_tool,1,1,1
+Walking and cycling isochrone mapping (15/30 minute walk and cycle),gis_or_spatial_network,1,1,1
+Walking and cycling isochrones,gis_or_spatial_network,1,1,1
+Walking and cycling isochrones / catchment mapping,gis_or_spatial_network,1,1,1
+Walking and cycling map (advisory route marking),other,1,1,0
+Walking audit performance score,design_or_audit_tool,1,1,0
+Walking surveys using traffic monitoring cameras,crowdsourced_or_sensor_data,1,1,1
+Walking time isochrones (5/10/15/20 minute),gis_or_spatial_network,1,1,0
+Waltham Forest Mini-Holland evaluation studies (University of Westminster; Kings College Air Quality Research Group),other,1,1,1
+Warrington Cycle Map,other,1,1,1
+Warrington Means Business regeneration framework,other,1,1,1
+Warwickshire Road Safety Strategy to 2030 (Safe System performance indicators),other,1,1,1
+Warwickshire Road Safety Strategy to 2030 (Safe System) performance indicators,other,1,1,1
+Watford Borough Council LCWIP,other,1,1,0
+Weavers Wheel local cycle network,other,1,1,1
+Well-Managed Highway Infrastructure (Roads Liaison Group Code of Practice),design_or_audit_tool,1,1,1
+Well-maintained Highways: Code of Practice for Highway Maintenance Management,other,1,1,1
+Wellington Place Plan (adopted March 2023),other,1,1,1
+Welsh Government Active Travel Design Guidance,design_or_audit_tool,1,1,1
+Welwyn Hatfield COMET R6 Employment Completions L3 and Perm Sites L3,other,1,1,1
+West Berkshire Core Strategy allocations / Development Plan Policies Map,other,1,1,1
+West Berkshire Council cycle count surveys,other,1,1,1
+West Berkshire Covid-19 Residents' Survey,other,1,1,1
+West Midlands Cycle Design Guidance,design_or_audit_tool,1,1,1
+West Midlands LCWIP (2019) Regional Priority Cycle Routes,other,1,1,1
+West Sussex County Council Cycling Design Guide (2018),design_or_audit_tool,1,1,1
+West Sussex Walking & Cycling Strategy 2016-26 route dataset (300+ potential routes),other,1,1,1
+West of England Joint Local Transport Plan 4 (JLTP4),other,1,1,1
+Weston Town Centre Regeneration SPD,other,1,1,1
+Wheels for Wellbeing 2017 survey of disabled cyclists,other,1,1,1
+Wheels for Wellbeing inclusive cycling guide (2019),design_or_audit_tool,1,1,1
+Wheels for Wellbeing standards,design_or_audit_tool,1,1,1
+Widen My Path,open_active_travel_tool,1,1,1
+Widen My Path (widenmypath.com),crowdsourced_or_sensor_data,1,1,1
+Widen my Path website reports,other,1,1,1
+WidenMyPath,other,1,1,1
+Widenmypath.org,open_active_travel_tool,1,1,1
+Wiltshire Active Travel Infrastructure Design Guide and Wiltshire Active Travel Parking Standards,design_or_audit_tool,1,1,1
+Wiltshire Active Travel Infrastructure Design Standards (draft local Active Travel Design Standards),design_or_audit_tool,1,1,1
+Wiltshire Core Strategy / Local Plan development areas (2019),gis_or_spatial_network,1,1,1
+Wiltshire Council Cost of Highway Works (2019),other,1,1,1
+Wiltshire Council highways works cost data,other,1,1,1
+Wiltshire County Council and Manchester City Council cost guidance,other,1,1,1
+Wiltshire Countywide LCWIP (2021) Framework Plan and Inter-urban Routes,other,1,1,1
+Wiltshire Highways Inspection Manual (2018),other,1,1,0
+Wiltshire Housing Site Allocations DP Document: Trowbridge Transport & Accessibility Evidence Paper (2015),other,1,1,1
+Wiltshire Joint Strategic Needs Assessment (JSNA),other,1,1,0
+Wiltshire Joint Strategic Needs Assessment (JSNA) 2022,other,1,1,1
+"Wiltshire Joint Strategic Needs Assessment (JSNA, 2022)",other,1,1,1
+Wiltshire LCWIP (county-wide Framework Plan and Inter-urban Routes),other,1,1,1
+Wiltshire LCWIP Framework Plan and Inter-urban Routes (2021 draft),other,1,1,1
+"Wiltshire Local Cycling and Walking Infrastructure Plan (2021, county-wide)",other,1,1,1
+Wiltshire Local Transport Plan 2011-2026 Cycling Strategy (LTP3),other,1,1,1
+"Wiltshire and Trowbridge Joint Strategic Needs Assessment (JSNA, 2022)",other,1,1,1
+Winchester Mini Holland Feasibility Study,other,1,1,1
+Winchester Movement Strategy (2019),other,1,1,1
+Windrush Bike Project barrier audit,other,1,1,1
+Witney Cycle Parking Report 2023 (Appendix E),other,1,1,1
+"Worcestershire County Council road safety collision data (cyclist and pedestrian injury maps, 2014-2024)",census_or_national_dataset,1,1,1
+Worcestershire Viewpoint Survey,other,1,1,1
+Worcestershire traffic and active travel counter network,crowdsourced_or_sensor_data,1,1,1
+Workplace Travel Network programme,other,1,1,0
+Yeovil LCWIP Cycling and Walking Audit Report,design_or_audit_tool,1,1,1
+Yeovil LCWIP Evidence Base / LCWIP Evidence Report (City Science),consultancy_bespoke_tool,1,1,1
+Yeovil Public Realm Design Guide (2020),other,1,1,1
+Yeovil Town Centre Refresh (2018) / Yeovil Refresh,other,1,1,1
+York Cycle Campaign 'Rate my Route' survey,other,1,1,1
+Your Funds Surrey,crowdsourced_or_sensor_data,1,1,1
+Your Funds Surrey,other,1,1,1
+Zipp Taunton e-scooter trial data,crowdsourced_or_sensor_data,1,1,1
+Zwings SSDC Yeovil e-scooter trial data (e-scooter heatmap),crowdsourced_or_sensor_data,1,1,1
+betterbybike.info regional cycle maps,other,1,1,1
+bustimes.org bus stop maps,other,1,1,1
+datashine commuter flow mapping,other,1,1,1
+mappingGM.org,gis_or_spatial_network,1,1,0
+widenmypath website,other,1,1,1
+widenmypath.com,open_active_travel_tool,1,1,0
+widenmypath.com public suggestions,crowdsourced_or_sensor_data,1,1,1

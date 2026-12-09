@@ -1,220 +1,381 @@
 ---
-title: "Open-Source Tools for Policy Delivery"
-subtitle: "Evidence from English Local Cycling and Walking Infrastructure Plans (LCWIPs) and Active Travel Fund Allocations"
+title: "Open-Source Planning Tools and Local-GPU AI for National Policy Evaluation: Evidence from England's Local Cycling and Walking Infrastructure Plans (2018–2026)"
+short-title: "Open-Source Tools and Local-GPU AI in English LCWIPs"
 author:
   - name: Robin Lovelace
     orcid: 0000-0001-5679-6536
+    email: r.lovelace@leeds.ac.uk
+    corresponding: true
     affiliations:
-      - University of Leeds
+      - name: Institute for Transport Studies, University of Leeds
+        city: Leeds
+        country: United Kingdom
   - name: Tom Auer
     affiliations:
-      - University of Leeds
+      - name: Institute for Transport Studies, University of Leeds
+        city: Leeds
+        country: United Kingdom
+  - name: Christopher Rushton
+    affiliations:
+      - name: Institute for Transport Studies, University of Leeds
+        city: Leeds
+        country: United Kingdom
+  - name: Maymon Thetkhine
+    affiliations:
+      - name: Institute for Transport Studies, University of Leeds
+        city: Leeds
+        country: United Kingdom
 date: last-modified
 abstract: |
-  Governments worldwide are committing billions in capital funding toward active travel infrastructure to meet net-zero, public health, and urban mobility targets. However, funding alone does not guarantee cost-effective or joined-up network delivery. This paper evaluates the multi-year implementation of the open-source Propensity to Cycle Tool (PCT) and its role in supporting England's parallel statutory planning policy, the Local Cycling and Walking Infrastructure Plan (LCWIP) framework (2017–2026). Using a reproducible automated pipeline combining LLM-assisted document extraction across published LCWIP strategies with official Department for Transport (DfT) and Active Travel England (ATE) funding datasets, we analyse the depth of tool adoption and its alignment with £1.5B+ in capital and revenue allocations. 
-keywords: [active travel, transport policy, open-source software, infrastructure investment, cycle network planning, LCWIP, Propensity to Cycle Tool, public spending cost-effectiveness]
+  Governments worldwide are committing billions in capital funding toward active travel infrastructure, yet local transport authorities frequently lack the analytical capacity to plan coherent, evidence-led networks. Evaluating whether open-source planning tools genuinely bridge this capability gap across hundreds of multi-hundred-page statutory plans has historically been infeasible manually and irreproducible via commercial cloud AI APIs. This paper advances a dual empirical and methodological contribution. First, we introduce a reproducible, open-weights local-GPU document synthesis pipeline running on a single consumer graphics card (NVIDIA GeForce RTX 5060 Ti, 16 GB VRAM) via Basalt (`Qwen4-35B-A3B` NVFP4/Q8, 131K context) with adaptive Vision OCR, strict Pydantic JSON decoding, and automated verbatim quote grounding. Auditing England's statutory Local Cycling and Walking Infrastructure Plans (LCWIPs, 2018–2026), we diagnose six structural failure modes in legacy automated extraction, then process 273 unique text-bearing documents (17,811 pages) across 76 of England's 78 Local Transport Authorities (LTAs) in 3.48 hours for ~£0.13 in electricity with 98.6% verbatim quote verification. Second, we quantify the policy and physical impact of the open-source Propensity to Cycle Tool (PCT) and its surrounding tool ecosystem: 63 of 76 assessed LTAs (82.9%; 62 of 71 LCWIP-holding LTAs, 87.3%) adopt the PCT, 92.1% of adopters embed it at substantive network-design or prioritisation depth, and 618 extracted practitioner critiques directly steered post-2020 open-tool development (`odjitter`, `ActDev`, `CRUSE`, `Corenet`/NPT). Direct post-build auditing confirms 18 PCT-prioritised schemes (~31.75 km, £109.31m) built across 10 LTAs since February 2021, demonstrating why governments must fund open digital public infrastructure alongside capital settlements.
+keywords:
+  - active travel policy
+  - open-source transport planning
+  - Propensity to Cycle Tool
+  - Local Cycling and Walking Infrastructure Plans
+  - local large language models
+  - reproducible policy evaluation
 bibliography: references.bib
-format: 
+format:
   html:
     toc: true
     toc-depth: 3
     number-sections: true
+  docx:
+    number-sections: true
 ---
+
+::: {.callout-note appearance="minimal"}
+**Author Note (Draft Preprint):** Author order and institutional affiliations are draft placeholders pending final co-author confirmation prior to journal submission.
+:::
+
+## Research Highlights {.unnumbered}
+
+- Local RTX 5060 Ti AI audits 273 English transport plans for £0.13 electricity.
+- Adaptive Vision OCR lifts PCT recall by 11.6% and rescues zero-text scanned PDFs.
+- 87.3% of LCWIP-holding LTAs adopt PCT; 92.1% embed it in design or scoring.
+- 618 practitioner critiques directly shaped post-2020 open tools (CRUSE, NPT).
+- 18 PCT-prioritised schemes (31.8 km, £109.3m) were built post-2020 across 10 LTAs.
+
+::: {.callout-tip title="Policy Significance Statement"}
+National governments invest billions in cycling and walking infrastructure, yet under-resourced local authorities often lack the spatial modelling capacity needed to target spending effectively. By auditing 273 English Local Cycling and Walking Infrastructure Plans (2018–2026) using open-weights AI running locally on a single consumer GPU (~£0.13 electricity, 98.6% quote verification), this study provides the first transparent, national-scale evidence of how free, open-source planning tools shape statutory policy delivery. Over 87% of LCWIP-holding authorities embed the Propensity to Cycle Tool—predominantly in corridor design and multi-criteria prioritisation—with 18 verified post-2020 schemes (£109.3m) already built on the ground. Transport ministries should routinely co-fund open analytical tools alongside capital grants and adopt reproducible local AI pipelines for continuous policy accountability.
+:::
 
 # Introduction
 
-<!-- 
-TODO: 
-- Global policy imperative for active travel infrastructure (decarbonisation, congestion, public health).
-- The implementation gap: capital availability vs planning capacity in local transport authorities.
-- The parallel evolution of policy mandates (LCWIP guidance 2017) and open-access analytical tools (PCT 2017–present).
-- Central Thesis: Providing open, standardized analytical tools alongside infrastructure capital dramatically increases policy adoption, evidence-based prioritization, and public expenditure cost-effectiveness.
--->
+Decarbonising surface transport, tackling physical inactivity, and improving urban air quality require a structural shift toward walking, wheeling, and cycling [@dft2017cycling; @dft2020gearchange]. Over the past decade, national governments across Europe and beyond have substantially expanded dedicated active travel capital programmes—including multi-billion-pound commitments in the United Kingdom, Ireland, and Scotland [@dft2023cwis2; @dft2025allocations; @lovelace2024; @wang2026corenet]. Yet capital availability alone does not guarantee coherent, safe, or high-return infrastructure networks. As the UK National Audit Office (NAO) documented in its landmark review of English active travel expenditure, short-term competitive bidding and stark disparities in sub-national technical capacity left 56% of English local authorities with low capability and ambition ratings [@nao2023activetravel]. Stakeholder research conducted at the inception of England's strategic cycle planning programme similarly identified weak spatial demand evidence, reliance on ad-hoc opportunistic routing, and scarce in-house transport modelling expertise as primary barriers to effective cycling investment [@aldred2017barriers].
 
-The transition toward sustainable transport systems requires unprecedented investment in dedicated walking and cycling infrastructure. However, funding allocations frequently suffer from fragmented planning, ad-hoc project selection, and variable analytical capability across sub-national authorities. 
+To address this planning-capacity gap, a new generation of open-source, web-accessible transport planning tools has emerged over the past decade [@lovelace2020open; @lovelace2021open]. In England, the Department for Transport (DfT) concurrently introduced statutory Local Cycling and Walking Infrastructure Plan (LCWIP) technical guidance [@dft2017lcwip] and funded the open-source **Propensity to Cycle Tool (PCT)** [@lovelace2017propensity; @goodman2019scenarios; @woodcock2021health]. Unlike proprietary four-stage transport models or bespoke consultancy spreadsheets, the PCT provided every local authority, consultancy, and community group with free, browser-accessible spatial forecasts of latent cycling potential at road-network resolution. Since 2020, this open-source lineage has expanded internationally into second-generation national systems, including Scotland's Network Planning Tool (`NPT`) and `Corenet` [@npt2024scotland; @wang2026corenet], Ireland's Cycle Route Uptake and Scenario Estimation (`CRUSE`) platform [@lovelace2024; @nta2024cruse], Lisbon's multimodal `biclaR` system [@félix2025; @tml2024biclar], and regional Norwegian adaptations [@pritchard2022norway].
 
-This paper investigates how the provision of an open-source, evidence-based planning tool—the **Propensity to Cycle Tool (PCT)**—supported the implementation of national active travel policy in England over nearly a decade. We explore how an openly available digital tool became embedded in statutory local plans and evaluate the relationship between tool usage and capital funding allocation.
+Despite widespread qualitative recognition that open-source tools democratise transport planning, evaluating their real-world policy and physical impact across an entire country presents a severe evidentiary bottleneck. England's statutory active travel evidence base is decentralised across 78 Local Transport Authorities (LTAs) and hundreds of multi-hundred-page PDF strategies, technical appendices, scanned consultation drafts, and prioritisation matrices published between 2018 and 2026. Manual coding of nearly 18,000 pages of heterogeneous local planning documentation is prohibitive under typical academic and public-sector resource constraints. Conversely, recent computational social science literature demonstrates that while large language models (LLMs) can match or exceed human annotators on structured text synthesis [@gilardi2023chatgpt; @ziems2024llm; @khraisha2024llm; @tornberg2025llm], relying on proprietary commercial cloud APIs introduces severe threats to scientific reproducibility—including opaque model updates, rate-limit throttling, paywall exhaustion, and data-sovereignty barriers [@ollion2024dangers]—while unvalidated generative extraction risks silent hallucination [@pangakis2025humans].
 
-A core message of this work is that **when national governments establish capital funds for active travel, they must concurrently invest in open-source planning tools and data infrastructure**. Providing accessible tools levels the playing field across resource-constrained local authorities, enhances scheme quality, and maximises the cost-effectiveness of taxpayer investment.
+This paper directly tackles both challenges through a unified empirical and methodological investigation. We ask four interrelated research questions:
 
-# Policy & Planning Context
+1. **Methodological ("AI for Good"):** Can a reproducible, open-weights Vision-OCR and LLM extraction pipeline running entirely on a single consumer GPU (**NVIDIA GeForce RTX 5060 Ti, 16 GB VRAM**) audit a complete national corpus of statutory transport plans accurately, transparently, and at negligible financial and energy cost—while resolving structural failure modes found in naive automated scripts?
+2. **Policy Adoption & Ecosystem:** To what extent, at what functional depth, and alongside which complementary or competing tools and consultancies has the open-source PCT been embedded across England's 78 LTAs between 2018 and 2026?
+3. **Critical Engagement & R&D Feedback:** What methodological limitations of the PCT do local transport practitioners explicitly document inside statutory plans, and how have those documented critiques shaped second-generation open-source planning tools?
+4. **Funding Alignment & Physical Delivery:** How do open-tool adoption and usage depth align with historical Active Travel Fund (2020–2025) and multi-year (2026–2030) capital settlements—accounting transparently for governance-tier confounding—and have PCT-prioritised corridors progressed from paper plans to verified post-2020 physical infrastructure on the ground?
 
-## The UK LCWIP Framework (2017–2026)
+Our contributions are fourfold. First, we present a forensic audit of six structural failure modes in legacy automated policy-extraction pipelines (pass-cache index corruption, regex pre-filter blind spots, character truncation, unscanned/garbled PDFs, incomplete reference geographies, and engine drift) and introduce a first-principles, content-addressed local-GPU pipeline achieving **98.6% verbatim quote verification** across **273 documents (17,811 pages)** in **3.48 hours** for **~£0.13** in electricity. Second, we provide controlled local hardware benchmarks spanning six PDF/OCR engines and three extraction configurations (`regex`, `Qwen4-35B-A3B-NVFP4`, and `Qwen4-35B-A3B-Q8`) with direct NVML power and energy metering. Third, we deliver the most comprehensive national audit of English LCWIPs to date, quantifying PCT adoption across **76 of 78 LTAs**, mapping **2,063** distinct co-occurring tool and dataset mentions, and synthesising **618** practitioner critiques across **54 LTAs**. Fourth, we bridge the gap from statutory plan to physical pavement by independently verifying **18 post-2020 built schemes** (~31.75 km, £109.31m) across **10 LTAs** with OpenStreetMap verification and outlining a five-pillar causal framework for post-build evaluation.
 
-<!-- 
-TODO:
-- Describe the 2017 Cycling and Walking Investment Strategy (CWIS).
-- Technical guidance on Local Cycling and Walking Infrastructure Plans (LCWIPs).
-- The requirement for local authorities to establish evidence-based long-term networks to access central government grants.
--->
+# Policy Context and Literature Review
 
-In 2017, the UK Department for Transport introduced the Local Cycling and Walking Infrastructure Plan (LCWIP) technical guidance, encouraging local authorities to develop 10-year strategic plans for active travel networks. 
+## England's LCWIP Framework and Active Travel Funding (2017–2026)
 
-## The Role of Open Tools in National Policy Delivery
+England's modern strategic active travel planning regime began with the Infrastructure Act 2015 mandate and the publication of the first *Cycling and Walking Investment Strategy* (CWIS) in April 2017 [@dft2017cycling]. Alongside CWIS, the Department for Transport published the *Local Cycling and Walking Infrastructure Plans: Technical Guidance for Local Authorities* [@dft2017lcwip], establishing a standardised six-stage process for 10-year strategic network planning: (1) determining scope, (2) gathering information, (3) network planning for cycling, (4) network planning for walking, (5) prioritising improvements, and (6) integration and application. Crucially, the guidance explicitly recommended a complementary analytical trio: the open-source **PCT** for spatial cycling demand forecasting, the **Route Selection Tool (RST)** for cycling corridor appraisal, and the **Walking Route Audit Tool (WRAT)** for pedestrian environment audits [@dft2017lcwip].
 
-<!-- 
-TODO:
-- Launch and development of the Propensity to Cycle Tool (PCT) (Lovelace et al., 2017).
-- Key design choices: open source, open data (Census commute & school flows), transparent routing algorithms, interactive web interface.
-- Scenario generation: 'Government Target', 'Go Dutch', 'E-bikes', and 'Go Cambridge'.
-- How PCT provided the exact evidence demanded by LCWIP guidance (network planning, desire lines, future potential).
--->
+Policy ambition escalated markedly in July 2020 with the publication of *Gear Change* [@dft2020gearchange] and *Cycle Infrastructure Design (Local Transport Note 1/20)* [@dft2020ltn120]. LTN 1/20 codified five core engineering principles—coherence, directness, safety, comfort, and attractiveness—and effectively disqualified paint-only advisory lanes on busy roads from central government funding, though practitioners continue to face acute physical and political friction when applying national standards to constrained urban carriageways [@hancock2024challenges]. Following the Emergency Active Travel Fund (EATF, 2020) and successive Active Travel Fund (ATF) tranches, the UK government established **Active Travel England (ATE)** in August 2022 as a dedicated executive agency, inspectorate, and statutory consultee alongside the *Second Cycling and Walking Investment Strategy* (CWIS2) [@dft2023cwis2]. ATE introduced rigorous scheme-assurance instruments—including the Route Check Tool (RCT), Area Check Tool, and Junction Assessment Tool (JAT) [@ate2024rct]—complementing DfT's Active Mode Appraisal Toolkit (AMAT) under TAG Unit A5-1 [@dft2024amat].
 
-The parallel development and national rollout of the PCT provided local authorities—many of which lacked dedicated GIS or transport modelling teams—with free, immediate access to spatial travel demand forecasts and corridor analysis.
+Funding governance simultaneously shifted from erratic annual bidding toward capability-linked multi-year settlements. Following the NAO's critique that short-term grant cycles undermined local delivery capacity [@nao2023activetravel], ATE published authority-level Capability Ratings (updated in 2025) [@ate2025capability] and DfT published multi-year 2026–2030 capital (CDEL) and revenue (RDEL) allocations alongside historical 2020/21–2024/25 ATF totals [@dft2025allocations]. Across these funding rounds, maintaining a published, evidence-based LCWIP became a de facto prerequisite for securing central capital investment—making the analytical tools embedded within LCWIPs a decisive lever in national expenditure.
 
-## Evolution of Active Travel Funding (ATF)
+## Evolution of the Propensity to Cycle Tool and International Sister Platforms
 
-<!-- 
-TODO:
-- Emergency Active Travel Fund (EATF) to Active Travel Fund tranches 1–4.
-- Establishment of Active Travel England (ATE) in 2022 and the 2025 Capability Ratings.
-- Multi-year capital (CDEL) and revenue (RDEL) settlement rounds (2026–2030).
--->
+The PCT was developed by a multi-institution academic consortium led by the University of Leeds, University of Cambridge, University of Westminster, and London School of Hygiene & Tropical Medicine, supported by ESRC Consumer Data Research Centre funding and £497,000 in phased DfT commissions from 2015 onward [@lovelace2017propensity; @lovelace2021refics]. Rather than functioning as a closed black-box website, the PCT was engineered from first principles as a modular, reproducible open-source stack [@peng2011; @lovelace2021open]. Its foundational components—built on open-source R packages including `stplanr` [@lovelace2018stplanr], `stats19` for open road-casualty analysis [@lovelace2019stats19], the `overline` travel-flow aggregation algorithm [@morgan2020travel], and the CRAN `pct` package (updated to v0.10.0 in 2025) [@lovelace2025pctpkg]—mapped 2011 Census origin–destination (OD) commuting flows at Middle and Lower Layer Super Output Area (MSOA/LSOA) resolution via CycleStreets fast and quiet routing under contrasting uptake scenarios (`Government Target`, `Gender Equality`, `Go Dutch`, `E-bikes`, and `Go Cambridge`). Subsequent extensions added cycling-to-school flows across 7.44 million pupils at 21,443 English state schools [@goodman2019scenarios], individual-level health, carbon, and distributional equity modelling underlying the `Near Market` scenario [@woodcock2021health], the Rapid Cycleway Prioritisation Tool for COVID-19 pop-up lanes [@lovelace2020methods], and scheme-level infrastructure appraisal in the Cycling Infrastructure Prioritisation Toolkit (`CyIPT`) [@cyipt2020toolkit].
 
-# Research Methodology
+In the UK's Research Excellence Framework (REF 2021), the PCT Impact Case Study documented early reach across >35,000 web users, workshop-verified uptake in at least 57 of 79 English and Welsh authorities, and early influence over >£500m of planned cycle networks (including early Greater Manchester Bee Network and Liverpool City Region bids and the 2020 EATF) [@lovelace2021refics]. Under UKRI's REF 2029 rules [@ref2023initial], however, pre-August 2020 achievements serve strictly as foundational context and cannot be double-counted; new empirical evidence is required to establish post-2020 statutory institutionalisation, physical delivery, and international operationalisation.
 
-<!-- 
-TODO:
-- Overview of the empirical evaluation methodology.
-- Combining text mining of policy documents with official spending data.
--->
+Critically, between 2021 and 2026, a second generation of open-source planning methods emerged directly in response to the technical limitations of PCT v1:
 
-## Corpus Assembly & Discovery
+- **Stochastic street-level disaggregation (`odjitter`):** @lovelace2022 resolved MSOA/LSOA centroid-aggregation artifacts (artificial demand spikes on single connector roads) by stochastically jittering OD endpoints onto road network nodes and buildings.
+- **Active travel for new housing (`ActDev`):** @talbot2022actdev created open tools to audit active travel connectivity for newly allocated housing developments—directly addressing static historical Census baselines.
+- **All-purpose national microsimulation (`CRUSE` — Ireland):** @lovelace2024 and Ireland's National Transport Authority [@nta2024cruse] expanded demand modelling beyond commute and school trips to encompass 100% of trip purposes (including shopping, leisure, personal business, and greenway tourism) across all 31 Irish local authorities, supporting Ireland's €360m/year active travel and greenways programme.
+- **Multimodal bike-and-transit integration (`biclaR` — Portugal):** @félix2025 and Transportes Metropolitanos de Lisboa [@tml2024biclar] developed reproducible methods modelling combined cycling and rail/metro access across all 18 municipalities of the Lisbon Metropolitan Area (2.87 million residents).
+- **Automated core-network generation (`Corenet` / `NPT` — Scotland):** Commissioned by Transport Scotland (£467k, 2023–2025) with Sustrans Scotland and partners, Scotland's Network Planning Tool (`npt.scot`) integrates jittered all-purpose demand, existing Cycling Level of Service, traffic/gradient layers, and the `Corenet` core-network prioritisation framework [@npt2024scotland; @wang2026corenet] across all 32 Scottish councils guiding £150m+/year in active travel expenditure.
+- **Nordic regional adaptation (Norway):** @pritchard2022norway adapted PCT `Go Dutch` and `E-bike` scenarios for Trondheim, Nord-Jæren, and Bergen urban growth packages.
 
-<!-- 
-TODO:
-- Strategy for discovering and downloading all published LCWIPs and active travel strategies in England (2018–2026).
-- 117 candidate documents across 74 Local Transport Authorities, including Combined Authorities and County Councils.
-- Download pipeline and plain-text conversion into data-govuk-2026-md.
--->
+## AI-Assisted Policy Document Synthesis and Open-Weights Reproducibility
 
-## Automated LLM-Assisted Extraction Pipeline
+Evaluating statutory policy documents at national scale has long faced a stark trade-off between depth and breadth: manual qualitative content analysis achieves high semantic fidelity on small samples, whereas keyword dictionaries scale cheaply across hundreds of documents but fail to capture functional depth, contextual negation, or multi-tool ecosystems. Recent advances in generative AI have transformed computational text annotation. Controlled experiments show that LLMs can match or surpass crowd workers and supervised classifiers on policy framing, political coding, and grey-literature data extraction [@gilardi2023chatgpt; @ziems2024llm; @khraisha2024llm; @tornberg2025llm].
 
-<!-- 
-TODO:
-- Structured 21-field extraction schema (schema_2026.json).
-- Application of open-weights LLMs for zero-cost, reproducible data extraction.
-- Classification of document types (LCWIP, LCWIP-related, other), explicit PCT mentions, scenario usage, desire line integration, and route scoring.
--->
+Yet the emerging methodological consensus raises two acute warnings for academic policy evaluation. First, @ollion2024dangers highlight the structural dangers of relying on proprietary cloud LLM APIs: silent checkpoint updates, endpoint deprecations, non-deterministic sampling, strict rate limits, per-token costs, and data-governance constraints undermine Peng's [-@peng2011] gold standard of computational reproducibility. Second, @pangakis2025humans emphasise that automated generative annotation is only scientifically credible when paired with rigorous human-in-the-loop validation, stratified gold-standard benchmarks, and deterministic verification against source text.
 
-## Entity Reconciliation & Funding Integration
+Our study operationalises both imperatives simultaneously. By deploying open-weights Mixture-of-Experts (MoE) models locally on a single consumer GPU with pinned quantised weights, structured JSON-schema grammar decoding, adaptive Vision OCR, deterministic cross-checking, and automated verbatim quote grounding, we demonstrate a low-carbon, sovereign "AI for Good" workflow that any university research group or public agency can replicate without cloud vendor lock-in.
 
-<!-- 
-TODO:
-- Administrative hierarchy mapping using uktransportauthorities (Combined Authorities, Unitary Authorities, County Councils, and constituent LADs).
-- Fuzzy string distance matching (Jaro-Winkler) with manual alias resolution for reorganised local authorities.
-- Merging with DfT ATF allocations (2020/21–2024/25) and multi-year future allocations (2026–2030).
--->
+# Methodology: First-Principles Local-GPU Synthesis Pipeline
 
-## Metric Formulation
+To move from exploratory text mining to a submission-grade empirical evidence base, we first performed a programmatic, disk-verified forensic audit of the repository's legacy LCWIP extraction pipeline, then engineered a clean, content-addressed local-GPU pipeline (`lcwip_pipeline`) from first principles, and finally conducted direct post-build infrastructure verification.
 
-<!-- 
-TODO:
-- Operationalising "Depth of Usage":
-  - Level 1: Contextual / background mention.
-  - Level 2: Substantive corridor identification and desire line validation ('Go Dutch' modeling).
-  - Level 3: Direct integration into multi-criteria route prioritisation matrices.
-- Calculating adoption rate, mention density, and funding per capita.
--->
+## Forensic Audit of Legacy Pipeline Failure Modes
 
-# Empirical Findings
+Prior to refactoring, we programmatically audited every raw file (`data-govuk-2026-raw/`, 231 files), markdown extract (`data-govuk-2026-md/`, 244 files), pass cache (`results/extracted_passes/`, 632 files), extraction JSON (`results/extracted/`, 235 files), and merged output (`results/results.json`, 232 rows) in the legacy pipeline. This audit uncovered **six structural failure modes** (@tbl-forensic-audit) that serve as critical cautionary lessons for applied LLM document pipelines in transport research.
 
-## Widespread and Sustained National Adoption
+| # | Legacy Failure Mode | Forensic Evidence (Disk-Verified) | Empirical Distortion & First-Principles Fix |
+|:-:|:---|:---|:---|
+| 1 | **Mutable-index pass-cache corruption** | Legacy scripts sorted URLs alphabetically into mutable integer `idx` keys (`03_build_documents.py`) while caching passes by `idx` (`{sidx}_pass1..4.json`). Inserting URLs caused **132 pass-cache drifts** and **33 confirmed cross-authority corrupted records** (including **5 failed downloads** populated with unrelated councils' metadata). | Silently grafted e.g. Durham/Shildon onto Blackburn, Crawley onto Wiltshire, and Hull onto Luton. **Fix:** Immutable content-addressed `doc_id` + SHA-256 hashing in SQLite (`lcwip.db`). |
+| 2 | **Regex pre-filter blind spot** | `04_run_extract.py` skipped LLM Passes 1, 2, and 4 whenever 3 narrow PCT regexes returned zero hits, skipping **81 / 235 (34.5%)** documents. | Forced `other_tools_used = null` on **81/81 (100%)** and `prioritisation_integration = null` on **80/81 (98.8%)** non-PCT docs; missed `"PCTx6"` in Blackburn (`0199`). **Fix:** Zero regex skipping—every valid document runs all 3 passes. |
+| 3 | **Hard character truncation** | Markdown truncated at **200k chars** (**33** docs); Gemini input truncated at **120k chars** (**87** docs); OpenRouter at **80k chars** (**119** docs). | Confirmed false negative on West of England LCWIP (`0119`, 231,733 chars; first PCT mention at **char 224,678**); blinded Gemini on TravelWest (`0114`, char 186,484) and Dorset ATIP (`0208`, char 136,193). **Fix:** 131K-token context + signal-anchored page windowing (>300k chars). |
+| 4 | **Scanned, garbled & HTML-as-PDF blind spot** | **9 PDFs** had **0.0 chars/page** in `pdftotext` (Portsmouth 58p main draft `0076` + all 8 Isles of Scilly PDFs, 39 pp); **1** PDF had **15.07%** PUA/CMap font garbage (Brentwood `0101`, 45 pp); **1** HTML page saved as `.pdf` (Wiltshire `0141`); **5** 0-byte PDFs; **15** byte-identical duplicates. | Lost entire authorities (Portsmouth main draft, Isles of Scilly) and misparsed multi-column tables. **Fix:** `%PDF-` magic-byte checks, `sort=False` column reading order, and adaptive local VLM Vision OCR. |
+| 5 | **Incomplete 74-LTA geography & lookup errors** | `transport_authorities_2026.geojson` contained only **74** features, omitting **4** real 2026 English LTAs (**Leicester**, **Leicestershire**, **Rutland**, **Lincolnshire**); lookup CSV mis-mapped Berkshire → Surrey, West Berkshire → Reading, TfSE → Hampshire, and Leics/Rutland → EMCCA. | Distorted national denominator and spatial funding joins. **Fix:** Complete **78 canonical English LTAs** with validated ONS LAD-to-LTA alias resolution and Cumbria split (Cumberland / Westmorland & Furness). |
+| 6 | **Mixed engines, non-LCWIP pollution & depth truncation** | Mixed **111** Ollama (`gemma4-12b-hermes`) and **124** Gemini (`gemini-3.1-flash-lite`, silently overriding `--model gemini-2.5-flash`) outputs; retained **40** non-LCWIP docs (LTN 1/20, Capability Ratings, AtkinsRéalis homepage); aggregated 0–4 depth onto 1–3, silently dropping Level 4. | Broke reproducibility and understated deepest integrations. **Fix:** Single pinned local model checkpoint (`Qwen/Qwen4-35B-A3B`), explicit `doc_type` taxonomy, full 0–4 depth reporting. |
 
-<!-- 
-TODO:
-- Presentation of adoption statistics: 91% of analysed transport authorities embed the PCT.
-- Document-level frequency: mean of 12 mentions per report.
-- Longitudinal trends (2018–2026) showing sustained reliance on the tool across successive funding rounds.
--->
+: Forensic audit of six structural failure modes uncovered in the legacy automated LCWIP pipeline and first-principles architectural remediations implemented in `lcwip_pipeline`. {#tbl-forensic-audit}
 
-## Substantive Application vs. Tokenistic Citation
+## England Corpus Assembly and 78-LTA Backfilling
 
-<!-- 
-TODO:
-- Breakdown of depth-of-use scores: 95% of assessed authorities demonstrate substantive usage (Level 2 or Level 3).
-- Qualitative evidence:
-  - Corridor selection: Portsmouth City Council.
-  - Desire line validation: Cumberland and Westmorland & Furness (Carlisle, Workington).
-  - Prioritisation matrices: Durham County Council (Shildon).
--->
+To construct an authoritative national corpus covering all **78 canonical English Local Transport Authorities** (Mayoral Combined Authorities, County Councils, Unitary Authorities, and Greater London), we reconciled the legacy corpus (240 legacy entries plus 13 orphan raw files) with a systematically discovered and HTTP-verified **backfill manifest of 75 official URLs across 29 English LTAs** (`pipeline/data/backfill_urls.json`). Backfill discovery specifically targeted five coverage gaps identified in the forensic audit: (i) missing LTAs (`Greater London`, `Leicester`, `Lincolnshire`, `North Lincolnshire`); (ii) replacement of non-LCWIP records (`Greater Manchester CA` Bee Network proposals, `South Yorkshire CA` Sheffield/Rotherham/Barnsley strategies, `Bedford` WWCIP portal); (iii) replacement of standalone appendices (`Blackburn with Darwen` Phases 1–3, `York` Annex B); (iv) false-negative checks for authorities with zero legacy PCT hits (`Southampton`, `Staffordshire`, `Central Bedfordshire`, `Swindon`, `Stoke-on-Trent`, `West of England CA`); and (v) 2024–2026 LCWIP updates (`North East CA`, `Essex`, `Cheshire East`, `East Midlands CA`, `North Somerset`, `Bournemouth, Christchurch and Poole`). Of the 75 backfill URLs, 64 returned live HTTP 200 responses (59 direct PDFs, 5 official HTML portals), 11 were live council PDFs behind bot/Cloudflare Web Application Firewalls (HTTP 403), and zero returned HTTP 404.
 
-## Geographic Coverage & Spatial Distribution
+All 328 candidate records (`240` legacy + `75` backfill + `13` legacy orphans) were registered in a resumable SQLite provenance store (`pipeline/data/lcwip.db`). Every downloaded file underwent strict `%PDF-` / HTML magic-byte inspection—rejecting HTML error pages saved with `.pdf` extensions and 5 empty zero-byte files—and SHA-256 content hashing, eliminating **16** byte-identical duplicate files. After excluding **50** invalid, missing, zero-byte, HTML-as-PDF, or WAF-blocked records (including 9 HTTP 403 and 1 connection error among backfill targets), **278 unique valid documents** remained (`267` PDFs registered across valid/legacy sets and `24` HTML pages). Of these 278 unique valid files, **273 substantive text-bearing documents** were parsed and fully extracted across **76 of 78 English LTAs** (the remaining 5 valid files comprised 3 near-empty Devon SharePoint HTML viewer wrappers, 1 brief North Lincolnshire consultation stub, and 1 small WECA appendix table).
 
-<!-- 
-TODO:
-- Cross-regional analysis (North West, North East, Yorkshire, Midlands, East of England, South East, South West).
-- Uptake among Combined Authorities (e.g. Liverpool City Region, West Yorkshire, Greater Manchester) vs rural county councils.
--->
+## Local-GPU Architecture on an RTX 5060 Ti via Basalt
 
-## Capital Allocation Alignment
+All document parsing, Vision OCR, and structured LLM extraction ran **100% locally** on a single workstation equipped with a consumer **NVIDIA GeForce RTX 5060 Ti (16 GB VRAM)** GPU—a retail ~£430 graphics card—paired with a 32-core CPU. Inference was served locally via **Basalt**, an OpenAI-compatible inference engine supporting long-context Mixture-of-Experts (MoE) decoding, strict JSON-schema grammar constraints, and multimodal Vision-Language OCR within a 16 GB VRAM envelope.
 
-<!-- 
-TODO:
-- Financial correlation findings:
-  - 93% of historical ATF funding (£2020–2025) and 95% of future multi-year allocations (£2026–2030) awarded to PCT-adopting authorities.
-  - Funding allocation differentials: £9.4m average for adopting authorities vs £4.5m for non-adopters (historical); £9.2m vs £3.5m (future).
-  - Caveats regarding authority population scale and the need for per-capita normalisation.
--->
+We deployed **`Qwen/Qwen4-35B-A3B`**—an open-weights sparse MoE model with 35 billion total parameters and 3 billion active parameters per token, configured with a **131K-token context window** and `reasoning_effort = "low"`. Production extraction used **NVFP4** 4-bit floating-point quantisation (retaining full 131K context within ~15.9 GB peak VRAM), benchmarked directly against higher-precision **UD-Q8_K_XL (Q8)** quantisation.
 
-# Discussion: Why Open Tools Increase Funding Cost-Effectiveness
+Document ingestion followed a two-stage adaptive architecture:
 
-## Overcoming Analytical Inequalities Across Local Authorities
+1. **Multi-Column Digital Parsing & Adaptive Vision OCR (`parse.py`):** Every PDF page is first extracted via PyMuPDF (`pymupdf`) with `sort=False`—preserving native PDF text-block reading order across two- and three-column council layouts rather than shredding columns horizontally. Each page is then evaluated by a deterministic quality detector (`_page_needs_ocr`): any page exhibiting >8% broken ToUnicode CMap / Unicode Private Use Area (PUA) glyph corruption (`\uE000–\uF8FF`, `(cid:N)`, or `\uFFFD`), or fewer than 120 clean characters while containing embedded raster images or dense vector drawings (>25 paths), is automatically rasterised and transcribed locally using Basalt's multimodal Vision OCR. Across the 273 extracted documents (**17,811 total pages**, **29,992,798 characters**), adaptive Vision OCR automatically targeted **2,132** scanned, map-heavy, or font-garbled pages across **197 documents**, leaving clean digital pages to sub-millisecond CPU extraction.
+2. **Zero-Skip 3-Pass Pydantic Structured Extraction & Verbatim Grounding (`extract.py`, `signals.py`):** Every single valid document passes through **three strict Pydantic v2 JSON-schema passes** sharing an identical byte-for-byte `(system_prompt + document_text)` prefix:
+   - *Pass 1 (Metadata & Scope):* Document type (`main_lcwip`, `lcwip_technical_appendix`, `lcwip_summary_or_consultation`, `active_travel_strategy`, `local_transport_plan`, `national_guidance`, `meeting_minutes_or_admin`, `other`), publication year, authoring consultancies vs. in-house preparation, covered authorities, proposed cycle network length (km), route count, capital cost estimates (£), and funding streams.
+   - *Pass 2 (PCT Usage, Limitations & Tool Ecosystem):* Explicit `mentions_pct` boolean (with strict disambiguation excluding NHS Primary Care Trusts, Patent Cooperation Treaty, and generic prose), ordinal `pct_usage_depth` (0 = None; 1 = Passing mention; 2 = Contextual background / data input; 3 = Spatial network design & mapping; 4 = Core prioritisation matrix / economic appraisal), PCT scenarios and spatial layers used, exact prioritisation weighting details, every explicit practitioner critique or limitation of the PCT (`pct_limitations`), up to three **verbatim quotes with 1-based page numbers**, and **all other planning tools, audit standards, models, and datasets** (preventing the legacy 81-document non-PCT blind spot).
+   - *Pass 3 (Priority Corridors & Post-Build Readiness):* Named priority corridors, whether each corridor was explicitly linked to PCT demand/scoring, and any stated post-build monitoring or evaluation mechanisms.
 
-<!-- 
-TODO:
-- Discussion of the "postcode lottery" in local government GIS and modeling capability.
-- How free, open-access tools enable under-resourced authorities to submit competitive, evidence-backed funding bids.
-- Reduced reliance on costly commercial consultancy fees for baseline demand modeling.
--->
+For ultra-long documents exceeding 300,000 characters (~75K tokens), a deterministic signal-anchored page selector retains the opening 15 pages, every PCT-hit page plus $\pm 1$ neighbouring pages, all prioritisation and cost pages, non-PCT tool pages, and the final 4 pages—guaranteeing that late-document technical annexes are never silently truncated.
 
-## Preventing Stranded Assets Through Evidence-Based Prioritisation
+Finally, every extracted record passes through two deterministic audit gates: (a) **automated verbatim quote verification**, checking exact and whitespace/punctuation-normalised substring containment ($\ge 90\%$ fuzzy alignment) against the parsed source page text; and (b) **deterministic regex cross-checking**, scanning 40+ transport planning tools and PCT patterns to flag any semantic disagreement between regex heuristics and the local LLM (`disagreement_regex_yes_llm_no` or `disagreement_regex_no_llm_yes`) for targeted human inspection.
 
-<!-- 
-TODO:
-- Risks of politically driven vs evidence-driven infrastructure routing.
-- How demand forecasting and desire-line validation ensure cycleways connect genuine origin-destination pairs.
-- Improving benefit-cost ratios (BCRs) across public active travel investment portfolios.
--->
+## Controlled Benchmark Protocol (OCR, LLM, and NVML Energy Metering)
 
-## Open Science, Transparency, and Public Trust
+To evaluate performance rigorously rather than relying on anecdotal impressions, we executed two controlled benchmarks on the RTX 5060 Ti workstation while sampling GPU peak VRAM (MiB), instantaneous power draw (W), and integrated energy consumption (Wh) via NVIDIA Management Library (`pynvml`) telemetry, converting energy into UK electricity costs at £0.25/kWh:
 
-<!-- 
-TODO:
-- The value of publicly inspectable routing models, open datasets, and citizen-accessible scenario planning.
-- Enabling advocacy groups and community stakeholders to engage in constructive co-design using the same data available to planners.
--->
+- **Benchmark A (PDF & Local OCR Engine Suite, `bench_ocr.py`):** Compared six parsing engines—`pymupdf_raw` (CPU text only), `pypdf` (legacy CPU baseline), `pdfplumber` (table-aware CPU), `pymupdf4llm` (layout markdown CPU), `pymupdf_rapidocr` (PyMuPDF + CPU ONNX RapidOCR), and `pymupdf_adaptive` (PyMuPDF + local Basalt VLM Vision OCR on RTX 5060 Ti)—across a stratified suite of **8 real English LCWIP PDFs (232 pages)** spanning scanned/image-heavy, mixed map-and-text, medium digital, and large digital documents.
+- **Benchmark B (Structured Extraction vs. Hand-Verified Gold Standard, `bench_llm.py`):** Evaluated three extraction configurations—`deterministic_regex` (rule-based baseline), `Qwen4-35B-A3B-NVFP4 (low)`, and `Qwen4-35B-A3B-Q8 (low)`—against a hand-verified **10-document Gold Standard** (`gold_standard.json`) covering `main_lcwip`, `lcwip_summary_or_consultation`, `national_guidance` (LTN 1/20), and `meeting_minutes_or_admin` across depths 0–4. Metrics tracked PCT detection F1, document-type exact accuracy, ordinal depth Mean Absolute Error (MAE) and within-1 accuracy, prioritisation accuracy, scenario set F1, canonical tool recall, verbatim quote verification rate, wall-clock speed, VRAM, energy (Wh), and scaled cost per 250 documents.
 
-## The Policy Imperative: Fund the Tools with the Infrastructure
+## Post-Build Infrastructure Verification Protocol
 
-<!-- 
-TODO:
-- Synthesis of the central message: Capital expenditure without analytical tool provision leads to sub-optimal outcomes.
-- Quantifying the leverage ratio: a modest investment in open software (~£100k–£500k) directs and de-risks hundreds of millions in capital (£1B+).
--->
+Documenting PCT mentions inside strategy reports proves *policy adoption*, not *physical delivery*. To test whether PCT-prioritised corridors actually translated into constructed cycling infrastructure on the ground—and to establish post-August 2020 eligibility for REF 2029—we implemented a conservative three-pillar verification protocol (`docs/postbuild_infrastructure_evidence.md`; `pipeline/data/verified_built_schemes.csv`):
 
-# International Transferability & Comparative Lessons
+1. **Direct Raw-PDF Grounding:** Rather than trusting legacy metadata, we directly read **15 substantive PCT-using English LCWIP PDFs** (published 2018–2023) across **13 distinct LTAs/regional partnerships** spanning 7 of England's 8 non-London regions using `pymupdf` (`sort=False`), extracting verbatim quotes, printed page numbers, and PCT scenarios for **25 named priority corridors**.
+2. **Independent Physical Completion Proof:** Each corridor was conservatively classified into one of three mutually exclusive statuses using independent primary sources (council completion press releases, scheme webpages, Active Travel England / DfT ATF, Transforming Cities Fund [TCF], CRSTS, and Future High Streets Fund records): `VERIFIED_BUILT` (independent public proof of physical opening and opening date), `UNDER_CONSTRUCTION_OR_FUNDED` (confirmed capital award or active works without full-corridor completion), or `PLANNED_ONLY_OR_UNVERIFIED` (feasibility, consultation, or unfunded pipeline—explicitly retained to avoid cherry-picking).
+3. **Spatial OSM & Counter-Readiness Indexing:** Each corridor was geocoded with bounding boxes (`bbox_swne`) ready for OpenStreetMap `ohsome` historical geometry diffs [@raifer2019oshdb; @ferster2020osm], verified via live Overpass API queries on five flagship corridors, and audited for permanent Automatic Cycle Counters (ACCs), VivaCity AI optical sensors, open portals (`wmcycledata.com`, Leeds Data Mill North, Oxfordshire real-time tracker), and DfT Annual Average Daily Flow (AADF) count points.
 
-<!-- 
-TODO:
-- Extension of the English experience to international sister tools:
-  - Scotland: Network Planning Tool (NPT).
-  - Ireland: Cycle Route Uptake & Scenario Estimation (CRUSE).
-  - Portugal: biclaR (Lisbon Metropolitan Area).
-  - Norway: Propensity to Cycle Tool Norway (Trondheim & Nord-Jæren).
-- Key transferable principles for international transport ministries.
--->
+# Local AI Benchmarks: Accuracy, Speed, VRAM, and Energy Cost
 
-# Conclusion & Policy Recommendations
+## Benchmark A: PDF Parsing and Adaptive Local Vision OCR
 
-<!-- 
-TODO:
-- Summary of core findings (91% adoption, 95% substantive depth, 93–95% funding linkage).
-- Three key recommendations for transport policymakers:
-  1. Mandate and resource open-source planning tools alongside national funding programs.
-  2. Maintain long-term digital tool infrastructure to avoid fragmentation across funding rounds.
-  3. Expand open tool capabilities to cover all trip purposes (e.g. leisure/social as in CRUSE) and multimodal public transit integration.
--->
+@tbl-bench-ocr summarises controlled performance across the six PDF/OCR engines on the 8-document stratified LCWIP suite (232 pages). Pure CPU text extractors (`pymupdf_raw` and `pypdf`) execute rapidly (0.29 s and 3.47 s) at negligible energy (<0.11 Wh), but recover only **43 PCT hits** and a mean of **2.00 distinct tools** per document because scanned image pages and map legends yield zero text. `pdfplumber` adds 1 additional PCT hit (44) via slower table parsing (12.96 s). Notably, `pymupdf4llm` suffered severe layout-engine stalls and failed/returned empty parses on four of the eight complex council PDFs (completing only 102 of 232 pages in 124.17 s and dropping recall to 38 PCT hits and 0.88 tools/doc)—illustrating why off-the-shelf markdown converters must be empirically benchmarked on real government PDFs before deployment.
+
+| Engine | Docs | Pages Parsed | Total Time (s) | Mean Speed (p/s) | Total Chars | OCR Pages | PCT Hits Recovered | Mean Tools / Doc | Energy (Wh) | Mean Power (W) |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `pymupdf_raw` (CPU text) | 8 | 232 | 0.29 | 818.6 | 343,020 | 0 | 43 | 2.00 | 0.005 | 42.7 |
+| `pypdf` (legacy CPU) | 8 | 232 | 3.47 | 100.5 | 340,417 | 0 | 43 | 2.00 | 0.109 | 113.2 |
+| `pdfplumber` (CPU tables) | 8 | 232 | 12.96 | 27.0 | 468,498 | 0 | 44 | 2.00 | 0.176 | 66.1 |
+| `pymupdf4llm` (CPU layout) | 8 | 102\* | 124.17 | 0.2 | 192,648 | 0 | 38 | 0.88 | 0.512 | 26.1 |
+| `pymupdf_rapidocr` (CPU OCR) | 8 | 232 | 50.71 | 117.6 | 374,697 | 28 | 46 | 2.13 | 0.255 | 18.2 |
+| **`pymupdf_adaptive` (RTX 5060 Ti VLM)** | **8** | **232** | **161.09** | **101.2** | **390,027** | **30** | **48 (+11.6%)** | **2.50 (+25.0%)** | **6.066** | **112.2** |
+
+: Controlled Benchmark A comparing six PDF parsing and local OCR engines across 8 stratified English LCWIP PDFs (232 pages total) on a single workstation (NVIDIA GeForce RTX 5060 Ti 16 GB + 32-core CPU). \*`pymupdf4llm` failed/returned empty output on 4 complex PDFs. {#tbl-bench-ocr}
+
+Adding local CPU OCR (`pymupdf_rapidocr`) recovered 28 scanned pages and lifted recall to 46 PCT hits (2.13 tools/doc) in 50.71 s. However, **adaptive local GPU Vision OCR (`pymupdf_adaptive`)** achieved the highest recovery across every metric: **48 PCT hits (+11.6% over text-only baselines)** and **2.50 distinct tools per document (+25.0%)**, transcribing 30 scanned/map pages in 161.09 s (101.2 mean pages/s across mixed digital/scanned documents) for just 6.07 Wh of GPU energy (~£0.0015).
+
+Crucially, across the full national corpus, adaptive Vision OCR and 131K-context ingestion rescued **four concrete statutory cases** that completely defeated legacy extraction:
+
+1. **Portsmouth Main LCWIP Consultation Draft (`leg_0093`, legacy `0076`):** A 58-page zero-text image PDF (0.0 chars/page in `pdftotext`). Adaptive Vision OCR transcribed all 58 pages, recovering **48,156 clean characters** and identifying substantive PCT integration at **Depth 3**.
+2. **Isles of Scilly LCWIP Suite (`leg_0159`–`leg_0166`):** Eight consecutive zero-text scanned PDFs totalling 39 pages covering LCWIP Stages 1–6. Adaptive OCR transcribed all 39 pages (**81,375 characters recovered**), rescuing PCT evidence in Stage 2 (`leg_0161`, **Depth 2**) for England's smallest LTA.
+3. **Essex / Brentwood Technical Report Appendix D (`leg_orphan_008`, legacy `0101`):** A 45-page PDF whose broken ToUnicode CMap produced **15.07% garbled non-ASCII/PUA glyphs**. Our garbage-ratio trigger routed all 45 pages to Vision OCR, recovering **78,730 clean characters** and detecting PCT usage at **Depth 2**.
+4. **West of England Combined Authority LCWIP (`leg_0072` / `bf_0057`, legacy `0119`):** A 74-page, 240k–245k-character report whose first PCT mention occurred at character 224,678—causing a verified false negative under the legacy 200k-character cutoff. Full 131K-context parsing recovered PCT integration cleanly at **Depth 3**.
+
+## Benchmark B: Local Open-Weights LLM Accuracy, Quantisation Trade-Offs, and Energy Cost
+
+@tbl-bench-llm and @fig-benchmarks present controlled Benchmark B results across the 10-document hand-verified Gold Standard. While the `deterministic_regex` baseline runs instantaneously (0.05 s/doc) and achieves 1.00 binary PCT F1 on clean benchmark texts, it collapses on every substantive policy dimension required for rigorous evaluation: **0.60 document-type accuracy** (unable to separate main LCWIPs from committee minutes or national guidance), **0.50 prioritisation accuracy** (coin-flip performance), **0.719 scenario F1**, higher depth error (MAE 0.40), and **0.00 verified verbatim quote grounding**.
+
+| Configuration | Gold Docs | PCT F1 | Doc Type Acc. | Depth MAE (≤1 Acc.) | Prio. Acc. | Scenario F1 | Key Tools Recall | Quote Verified | Mean s / Doc | Peak VRAM (MiB) | Mean Power (W) | Energy (Wh) | Est. Cost / 250 Docs (£) |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `deterministic_regex` | 10 | 1.00 | 0.60 | 0.40 (1.00) | 0.50 | 0.719 | 1.000 | 0.00 | 0.05 | 15,943\* | 109.2\* | 0.014 | £0.0001 |
+| **`Qwen4-35B-A3B-NVFP4` (low)** | **10** | **1.00** | **1.00** | **0.30 (1.00)** | **0.80** | **0.822** | **0.948** | **1.00** | **38.73** | **15,943** | **148.0** | **15.92** | **£0.10** |
+| `Qwen4-35B-A3B-Q8` (low) | 10 | 1.00 | 1.00 | 0.30 (1.00) | 0.90 | 0.822 | 0.968 | 1.00 | 81.02 | 15,967 | 141.7 | 31.90 | £0.20 |
+
+: Controlled Benchmark B comparing deterministic regex heuristics against two local quantisations of `Qwen4-35B-A3B` via Basalt on an NVIDIA GeForce RTX 5060 Ti (16 GB VRAM) across the 10-document hand-verified Gold Standard. Electricity priced at £0.25/kWh. \*Resident Basalt server VRAM/idle baseline during CPU regex measurement. {#tbl-bench-llm}
+
+Both local open-weights LLM configurations achieved **1.00 PCT F1**, **1.00 document-type accuracy**, **0.30 ordinal depth MAE** (100% within $\pm 1$ level), **0.822 scenario F1**, and **1.00 (100%) verbatim quote verification**. Comparing quantisations reveals a decisive efficiency advantage for **NVFP4**: `Qwen4-35B-A3B-NVFP4` ran **2.09× faster** (38.73 vs. 81.02 s/doc) and consumed **2.00× less electrical energy** (15.92 vs. 31.90 Wh across 10 documents; **£0.10 vs. £0.20 per 250 documents**) than Q8 while matching Q8 on five of seven accuracy metrics (trailing Q8 by only 1 of 10 prioritisation edge cases: 0.80 vs. 0.90, and 0.948 vs. 0.968 tool recall).
+
+![Controlled local-GPU benchmarks on an NVIDIA GeForce RTX 5060 Ti (16 GB VRAM). **Panel A:** PDF parsing and local OCR recall across six engines on the 8-document stratified LCWIP suite (232 pages), demonstrating +11.6% PCT hit recovery and +25.0% tool recall via adaptive Basalt Vision OCR. **Panel B:** Structured extraction accuracy, throughput, and electricity cost per 250 documents comparing deterministic regex against `Qwen4-35B-A3B` NVFP4 and Q8 on the 10-document hand-verified Gold Standard.](images/paper_2026/fig1_local_gpu_benchmarks.png){#fig-benchmarks width="100%"}
+
+Deploying `Qwen4-35B-A3B-NVFP4` across the entire national corpus of **273 documents** (processing 21.15 million prompt tokens and 2.42 million completion tokens) completed in **12,522.3 seconds (3.48 hours; mean 45.87 s/doc)**, consuming approximately **514.6 Wh (0.515 kWh)** of GPU energy—equivalent to **~£0.13 in UK electricity** (and ~100 gCO₂e at UK grid intensity). Crucially, automated verbatim verification confirmed **503 of 510 extracted quotes (98.6%)** directly inside the parsed page text.
+
+The value of semantic reasoning over rigid regex rules is demonstrated most vividly by the **disagreement audit** across all 273 documents. Only **7 extracted records** (6 unique documents, as Blackburn's Phase 3 report appeared in both legacy and backfill sets) triggered a regex-vs-LLM disagreement flag. Manual inspection of the source text showed the local LLM **outperformed deterministic regex on 5 of 5 clear semantic failure cases**:
+
+1. **Sheffield Walking, Wheeling & Cycling Investment Plan (`bf_0020`, South Yorkshire CA):** Contained the phrase `"High propensity to cycle"`, triggering 2 regex hits. The local LLM read the adjacent table cell (`"Bespoke analysis by consultancy WSP using the Experience Mosaic consumer classification tool and bespoke surveys"`) and correctly classified `mentions_pct = False`.
+2. **Greater Manchester Bee Network Proposal (`bf_0016`, GMCA):** An image-only map page carried a Vision OCR annotation stating `"*(No PCT / Propensity to Cycle Tool / Go Dutch ... are present on this page)*"`. The regex blindly matched `"PCT"` and `"Propensity to Cycle Tool"` inside the negative caption, whereas the local LLM understood the negation and correctly returned `mentions_pct = False`.
+3. **Blackburn with Darwen Phase 3 Prioritisation Report (`leg_0018` & `bf_0028`):** Embedded PCT in Table 2.1 as `"Cycling demand (PCTx6)"`. Because `x` is a word character, `\bPCT\b` scored zero hits (`regex_hits = 0`), yet the local LLM caught the token and accurately scored it at **Depth 4**.
+4. **Tees Valley LCWIP Executive Summary (`leg_0219`):** Used generic English prose (`"increase people's propensity to cycle and to walk short journeys"`). Regex generated a false positive; the local LLM correctly distinguished general language from the PCT software tool (`mentions_pct = False`).
+5. **Northumberland LCWIP Strategic Overview (`bf_0051`, North East CA):** Listed generic `"Town specific propensity to cycle analysis"` without naming the PCT tool or its outputs; the LLM conservatively returned `mentions_pct = False`.
+
+In the sixth flagged case—**Salisbury LCWIP (`bf_0046`, Wiltshire)**—the text discussed demographic propensity to cycle with a bibliographic footnote to DfT's 2016 *National Propensity to Cycle first-phase development study* without applying the PCT tool to Salisbury's network, illustrating how dual LLM–regex disagreement flagging transparently surfaces borderline citation cases for rapid human adjudication rather than burying them silently.
+
+# Empirical Findings: Open Tools in English LCWIPs (2018–2026)
+
+## National Adoption and Functional Depth Across 78 English LTAs
+
+Across England's **78 canonical Local Transport Authorities**, our refactored pipeline successfully assessed **76 LTAs (97.4%)** across **273 extracted documents** (spanning 2010–2026, with 225 dated documents concentrated between 2019 and 2026; only **Blackpool** standalone—covered jointly under Fylde Coast materials—and **North Lincolnshire**, which has not yet published a standalone LCWIP, lacked extractable documents). Of the 76 assessed LTAs, **71** held formal LCWIP-family documents (`175` `main_lcwip`, `29` `lcwip_summary_or_consultation`, `16` `lcwip_technical_appendix` = `220` LCWIP-family documents), while 5 held broader strategies or committee papers without a published LCWIP (`Bedford`, `Greater London`, `Herefordshire`, `Lincolnshire`, and `North Somerset`).
+
+Headline national adoption of the open-source PCT is strikingly high and geographically pervasive (@fig-england-map):
+
+- **Authority-level adoption:** **63 of 76 assessed LTAs (82.9%)** adopt the PCT—representing **88.7%** relative to England's 71 LCWIP-holding authorities. Strictly within the 71 LCWIP-holding LTAs, **62 (87.3%)** cite the PCT directly inside LCWIP-family documents, while **Herefordshire** documents Depth-3 PCT integration inside its 2023 LCWIP Connected Communities Scrutiny Committee report.
+- **Document-level adoption:** Across all 273 extracted documents, **175 (64.1%)** mention the PCT; within the 220 LCWIP-family documents, **162 (73.6%)** use the PCT; and among **175 primary `main_lcwip` reports**, **154 (88.0%)** embed the PCT.
+- **Substantive depth vs. tokenistic citation:** Adoption is overwhelmingly operational rather than decorative. Across the 63 PCT-adopting LTAs, **29 LTAs (46.0%)** reach **Depth 4** (core route prioritisation matrices or BCR/economic appraisal) and **29 LTAs (46.0%)** reach **Depth 3** (spatial network design, desire-line validation, and corridor mapping)—meaning **58 of 63 adopting LTAs (92.1%)** use the PCT substantively at Depth 3 or 4. Only **3 LTAs (4.8%)** sit at Depth 2 (contextual baseline evidence) and **2 LTAs (3.2%)** at Depth 1 (passing reference). Furthermore, **40 distinct LTAs** (63.5% of adopters; 52.6% of all assessed LTAs) explicitly integrate PCT demand outputs directly into multi-criteria route prioritisation frameworks.
+- **Scenario usage:** Across the 273 documents, local authorities rely most heavily on the aspirational **`Go Dutch`** scenario (**97 documents**) and the policy-aligned **`Government Target`** scenario (**88 documents**), followed by **`E-bike`** (**48 documents**, increasingly prominent in hilly and rural shire counties), **`Baseline`** (**35**), **`Near Market`** (**29**), **`Gender Equality`** (**14**), **`Go Cambridge`** (**7**), and **`School Travel`** (**6**). At the corridor level, the pipeline extracted **2,551 named priority corridors**, of which **953** were explicitly linked to PCT demand or scoring in the document text.
+
+Equally informative are the **9 LCWIP-holding LTAs** where our assessed LCWIP documents recorded `mentions_pct = False`: `Greater Manchester CA` (whose Bee Network proposals relied on bespoke neighbourhood-openness mapping and workshops, even though earlier TfGM technical work used PCT [@lovelace2021refics]), `South Yorkshire CA` (where Sheffield's 2025 WWCIP used WSP's Experience Mosaic segmentation), `Tees Valley CA` (executive summary only), `Norfolk`, `Staffordshire` (main report without technical GIS annex), `Southampton` (walking-focused LWIP), `Swindon` (where PCT appears in a separate 2026 Local Plan technical note), `Central Bedfordshire`, and `Stoke-on-Trent` (draft strategy). Meanwhile, `Greater London` serves as England's clearest institutional counterfactual, operating Transport for London's bespoke *Strategic Cycling Analysis* rather than the DfT LCWIP/PCT framework.
+
+![Maximum Propensity to Cycle Tool (PCT) usage depth across English Local Transport Authorities (LTAs) derived from the refactored 2026 local-GPU extraction pipeline, overlaid with orange stars denoting the 18 independently verified post-2020 built cycling schemes prioritised using the PCT. Note: `transport_authorities_2026.geojson` maps 74 polygons; the four East Midlands/Lincolnshire LTAs omitted from the legacy GeoJSON (Leicester, Leicestershire, Rutland, and Lincolnshire) are included in all 78-LTA statistical tables.](images/paper_2026/fig2_england_lta_pct_map.png){#fig-england-map width="76%"}
+
+## The Broader Active Travel Tool Ecosystem and Consultancy Dynamics
+
+Because our refactored pipeline eliminated regex-based skipping, it captured the first comprehensive national map of **all** analytical tools, design standards, and datasets co-occurring across English LCWIPs—totalling **2,063 distinct tool and dataset mentions**. @fig-tools displays the top 20 canonical tools and datasets ranked by LTA reach.
+
+![Top 20 canonical planning tools, design standards, and datasets co-occurring across English LCWIPs (excluding the PCT), coloured by functional category and annotated with distinct LTA and document counts.](images/paper_2026/fig3_tool_ecosystem.png){#fig-tools width="96%"}
+
+The empirical pattern decisively confirms **functional complementarity rather than substitution**. Planners assemble a modular multi-tool stack mapped onto the six LCWIP stages:
+
+- **Statutory DfT/ATE standards & audit toolkits:** `LTN 1/20` (58 LTAs, 152 docs), `DfT LCWIP Technical Guidance` (50 LTAs, 110 docs), `WRAT` (44 LTAs, 110 docs), `Route Selection Tool (RST)` (44 LTAs, 105 docs), `AMAT` (19 LTAs, 33 docs), `DfT TAG / WebTAG` (10 LTAs, 13 docs), and `Junction Assessment Tool (JAT)` (7 LTAs, 10 docs). Crucially, **96.4%** of WRAT documents (106/110), **93.3%** of RST documents (98/105), and **97.0%** of AMAT documents (32/33) co-occur with the PCT: the PCT identifies *where latent cycling demand lies*, RST/WRAT/LTN 1/20 audit *street-level engineering quality*, and AMAT monetises *economic Benefit–Cost Ratios*.
+- **National demographic & safety datasets:** `Census 2011` (59 LTAs, 154 docs), `Index of Multiple Deprivation (IMD)` (34 LTAs, 61 docs), `Census 2021` (32 LTAs, 59 docs), `National Travel Survey` (27 LTAs, 46 docs), `STATS19 Collision Data` (23 LTAs, 40 docs), and `Active Lives Survey` (17 LTAs, 32 docs).
+- **Crowdsourced telemetry & open geospatial platforms:** `Ordnance Survey / MasterMap` (35 LTAs, 55 docs), `Strava Metro` (29 LTAs, 67 docs—**95.5%** co-occurring with PCT, used to cross-validate observed recreational/commuter flows against PCT's latent demand [@nelson2021crowdsourced]), `Healthy Streets` (27 LTAs, 43 docs), `ArcGIS` (18 LTAs, 21 docs), `CLoS` (17 LTAs, 27 docs), `OpenStreetMap` (15 LTAs, 28 docs), `Commonplace` (12 LTAs, 23 docs), `CycleStreets` (10 LTAs, 17 docs—100% co-occurring with PCT), and `CyIPT` (5 LTAs, 11 docs—100% co-occurring with PCT). By contrast, proprietary commercial transport models (`TRACC`, `TEMPro`, `SATURN`) and standalone spatial syntax tools (`sDNA`, `Space Syntax`) [@cooper2020sdna] appear in only a small handful of LCWIPs.
+
+Authorship extraction simultaneously reveals a striking structural feature of English active travel governance: **consultancy dominance**. Among the **175 primary `main_lcwip` reports**, **122 (69.7%)** were prepared externally by consultancies or NGOs, compared with only **37 (21.1%)** authored in-house by local authority teams (with 16, or 9.1%, unspecified/hybrid). Across the full 273-document corpus, the most frequent external producers were **WSP** (48 documents), **Sustrans** (32 documents), **Phil Jones Associates (PJA)** (16 documents across variants), **Living Streets** (8), **AtkinsRéalis** (7), **Mott MacDonald** (5), **Mobycon** (5), and **Cycling UK** (5). Rather than being displaced by proprietary consultancy software, the open-source PCT became the **shared analytical lingua franca** embedded inside both Tier-1 engineering consultancy templates (WSP, PJA, AtkinsRéalis) and in-house shire/unitary council plans—amplifying national consistency while reducing redundant baseline demand-modelling fees.
+
+## Practitioner-Identified Limitations of PCT and the Research–Impact Feedback Loop
+
+A rigorous evaluation of an open-source planning tool must examine not only where it succeeded, but where practitioners encountered its boundaries. Our pipeline extracted **618 explicit practitioner limitation statements** concerning the PCT across **137 documents spanning 54 English LTAs** (`pipeline/data/exports/pct_limitations.csv`). Rather than signalling rejection, these critiques demonstrate sophisticated, critical professional engagement—and reveal an extraordinary **research-to-practice feedback loop** (@tbl-limitations).
+
+| Practitioner Critique Theme | Statements | Docs | LTAs | Representative Evidence from English LCWIPs | Post-2020 Open-Tool R&D Response |
+|:---|---:|---:|---:|:---|:---|
+| **1. Commute & school trip scope** | 229 | 124 | **50** | Winchester (2024) & Hart (2023) note commute+school represent *"only 27% of all journeys"*; Central Lancashire (2024) & Herefordshire (2023) built bespoke "Everyday Trips" layers for shopping/leisure. | **CRUSE (Ireland)** models 100% of trip purposes including leisure & tourism [@lovelace2024]; **NPT Scotland** integrates multi-purpose demand [@wang2026corenet]. |
+| **2. 2011 Census age & pandemic shift** | 187 | 125 | **50** | Peterborough (2024) flags *"data quality is decayed"*; Cheshire East (2026) & Hampshire (2024) note 2021 Census lockdown WFH distortion forced continued reliance on 2011 Census. | **NPT Scotland** & **CRUSE** decouple demand estimation from single-year commute censuses via multi-source synthesis [@lovelace2024; @npt2024scotland]. |
+| **3. Omission of future housing & growth** | 82 | 64 | **34** | Harlow & Gilston (2026) notes gaps at new neighbourhoods (*Newhall*); Crawley (2021) misses *Forge Wood*; Banbury (2023) flags E-bike layer omits Local Plan allocations. | **`ActDev`** evaluates active travel connectivity for new housing sites [@talbot2022actdev]; **`Corenet`** supports dynamic future-growth overlays [@wang2026corenet]. |
+| **4. No walking equivalent & multimodal gaps** | 61 | 46 | **28** | Crewe (2021) & Hart (2023) note *"no equivalent of the Propensity to Cycle Tool available"* for walking; Crawley & Winchester flag missing bike-to-rail first/last-mile legs. | **`biclaR` (Lisbon)** explicitly models combined cycling + rail/metro trips [@félix2025]; **NPW Scotland** extends open network planning to walking. |
+| **5. Centroid snapping & routing artifacts** | 38 | 31 | **21** | Harlow & Gilston (2021, 2026) reports LSOA centroids displace *The Pinnacles* employment zone; Crawley flags *Manor Royal* displacement; Devon flags CycleStreets missing *Exe Estuary Trail*. | **Stochastic jittering (`odjitter`)** disaggregates OD endpoints to street nodes/buildings, eliminating centroid spikes [@lovelace2022]. |
+| **6. Rural & inter-urban sparsity** | 20 | 16 | **12** | Winchester (2024) & rural shires note urban 400m mesh guidance and short-trip commute layers under-represent dispersed rural villages and inter-urban e-bike corridors. | **CRUSE** rural/greenway layers [@lovelace2024] & **Norway PCT** regional e-bike models [@pritchard2022norway]. |
+
+: Thematic synthesis of 618 practitioner-documented limitations of the Propensity to Cycle Tool (PCT) across 137 English LCWIP documents (54 LTAs) and their direct correspondence with post-2020 open-source research innovations. Counts are non-mutually-exclusive across multi-part statements. {#tbl-limitations}
+
+Three insights stand out from @tbl-limitations. First, two structural limitations—reliance on **2011 Census baselines** (50 LTAs) and **commute/school-only trip scope** (50 LTAs)—are nearly universal across English local plans, yet planners explicitly noted a nuanced empirical paradox: because the 2021 UK Census took place during COVID-19 lockdown restrictions, councils across Cheshire East, Hampshire, Devon, and Surrey deliberately retained 2011 PCT commute baselines as a less distorted pre-pandemic benchmark while supplementing them with Strava Metro, Local Plan growth allocations, or bespoke "everyday trip" hexagon models. Second, the exact operational frictions documented in English LCWIPs between 2019 and 2024—centroid displacement onto residential streets (21 LTAs), unmodelled housing allocations (34 LTAs), missing bike–rail legs (28 LTAs), and commute-only coverage (50 LTAs)—map **one-to-one** onto the Leeds research group's 2021–2026 methodological breakthroughs (`odjitter`, `ActDev`, `biclaR`, `CRUSE`, and `Corenet`/NPT). This provides rigorous empirical proof of co-produced, demand-driven open scientific software evolution.
+
+## Capital Funding Alignment and Methodological Caution
+
+Linking our 78-LTA dataset to DfT's published Active Travel Fund allocations [@dft2025allocations] reveals that the vast majority of England's public active travel capital flows through PCT-adopting authorities (@fig-depth-funding):
+
+- **Historical ATF (2020/21–2024/25):** Across the 69 assessed LTAs with published historical ATF totals (£566.80m combined), the 57 PCT-adopting LTAs received **£427.17m (75.4%)**.
+- **Multi-Year Active Travel Settlements (2026–2030):** Across the 74 assessed LTAs with published 4-year CDEL/RDEL settlements (£580.09m combined), the 62 PCT-adopting LTAs were allocated **£486.85m (83.9%)** (total across both funding windows: **£914.0m, or 79.7%**, of £1,146.9m published allocations across assessed LTAs).
+
+However, @fig-depth-funding (Panel B) also demonstrates why **raw, un-normalised mean comparisons between "adopters" and "non-adopters" must be interpreted with extreme methodological caution**. Among PCT-adopting LTAs, mean allocations rise monotonically with functional PCT usage depth across both historical and 2026–2030 settlements: from **£2.08m historical / £3.55m future** at Depth 2 ($n=3$), to **£6.10m / £7.32m** at Depth 3 ($n=29$), and **£7.71m / £8.70m** at Depth 4 ($n=29$). Yet the Depth 0–1 group ($n=15$) exhibits a *higher* raw historical mean (**£10.68m**, future **£6.98m**) purely because it contains four populous metropolitan authorities whose assessed documents either do not use the LCWIP template or use bespoke regional models: **Greater Manchester CA** (£66.36m historical / £35.42m future), **Greater London** (£25.00m historical), **South Yorkshire CA** (£17.00m historical / £16.97m future), and **Tees Valley CA** (£8.99m historical / £4.19m future).
+
+![**Panel A:** Distribution of maximum PCT usage depth across the 76 assessed English LTAs (out of 78 canonical LTAs), illustrating that 58 of 63 adopters (92.1%) operate at substantive Depth 3 (network design) or Depth 4 (core prioritisation/BCR). **Panel B:** Mean historical Active Travel Fund (2020–2025) and multi-year (2026–2030) allocations by PCT depth group—showing a clear monotonic increase from Depth 2 through Depth 4 alongside scale confounding in the Depth 0–1 group driven by non-LCWIP metropolitan Combined Authorities.](images/paper_2026/fig4_pct_depth_and_funding.png){#fig-depth-funding width="100%"}
+
+This finding directly invalidates naive claims that "PCT adoption doubles council funding" without population and governance controls. Rather, it highlights two policy-relevant realities: (1) once metropolitan scale is accounted for, deeper integration of open-source demand evidence (Depth 3–4) aligns tightly with sustained multi-year settlement awards under ATE's capability regime; and (2) formal econometric evaluation requires per-capita and per-commuter normalisation controlling for ONS population, governance tier (Mayoral Combined Authority vs. Shire vs. Unitary), urban–rural share, Index of Multiple Deprivation (IMD), hilliness, and ATE Capability Ratings (Section 6.3).
+
+## From Plan to Pavement: Verified Post-2020 Built Infrastructure
+
+A persistent critique of strategic transport planning evaluations is that statutory plans frequently "sit on the shelf". Our direct raw-PDF and delivery-record audit of **25 PCT-prioritised corridors** across **15 English LCWIPs (13 LTAs, 7 English regions)** proves decisively that PCT-prioritised routes have progressed into physical construction (@fig-postbuild; @tbl-postbuild).
+
+Across the 25 audited corridors:
+
+- **18 schemes across 10 distinct LTAs** are **`VERIFIED_BUILT`** with independent public proof of physical opening—representing **~31.75 km** of new or upgraded cycling and active travel infrastructure and **£109.31 million** in reported capital expenditure across 14 costed schemes (~£46.0m in standalone active travel builds and ~£63.3m in integrated multimodal/public-realm packages such as Birmingham's A34 Perry Barr flyover replacement and Nottingham's Broadmarsh/Maid Marian Way transformation).
+- **18 of 18 (100%)** verified built schemes opened **after August 2020** (spanning February 2021 to October 2026), establishing a clean post-REF 2021 delivery cohort.
+- **3 schemes** are **`UNDER_CONSTRUCTION_OR_FUNDED`** (Birmingham A456 Hagley Road Phase 1, West Sussex A259 Shoreham–Hove, and Plymouth A3064 Wolseley Road), while **4 schemes** remain **`PLANNED_ONLY_OR_UNVERIFIED`** (Bradford A650 Wakefield Road, Abingdon Ock Street/Drayton Road, Cumberland Workington–Seaton [@westmorland2023workington; @cumberland2025carlisle], and Durham Shildon [@durham2023shildon])—retaining transparent counter-examples of real-world delivery friction. Notably, **Abingdon Ock Street (`OXF-02`)** illustrates both impact and constraint: Oxfordshire's 2023 LCWIP states verbatim that the PCT-powered Rapid Cycleway Prioritisation Tool secured DfT ATF Tranche 3 feasibility funding, yet historic conservation-area carriageway widths have delayed capital construction. Similarly, verified post-2020 completions span Liverpool City Region [@liverpool2023lcwip], Portsmouth [@portsmouth2020lcwip], and Oxfordshire's Kidlington corridor [@oxfordshire2020kidlington].
+- Live **OpenStreetMap Overpass API** verification on five flagship corridors confirmed extensive on-the-ground cycleway mapping across every sampled bounding box: **247** cycleway/track ways around Leeds Clay Pit Lane, **137** along Coventry Binley Cycleway, **78** along Birmingham A34 Perry Barr, **48** along Solihull Blossomfield Road, and **25** around Nottingham's brand-new Waterside Bridge.
+
+![Verified post-2020 built cycling infrastructure originally prioritised using the Propensity to Cycle Tool (PCT) across 10 English Local Transport Authorities (18 `VERIFIED_BUILT` schemes totalling ~31.75 km and £109.31m across 14 costed schemes). **Panel A:** Verified capital investment (£ millions) by LTA. **Panel B:** Verified physical built length (km) by LTA.](images/paper_2026/fig5_postbuild_schemes.png){#fig-postbuild width="100%"}
+
+| ID | LTA / Authority | Verified Built Corridor | LCWIP (Yr) & PCT Link | Opening Date | Length (km) | Cost (£m) | Post-Build Telemetry & Early Empirical Outcome |
+|:---|:---|:---|:---|:---|---:|---:|:---|
+| `WMCA-01` | WMCA (Coventry) | **Binley Cycleway** (A428 Binley Rd) | `0216` (2018); Gov Target (+5.5% mode shift; 21/30 MCA) | 2022–mid-2026 | 6.00 | £8.60m | VivaCity AI + ACCs + `wmcycledata.com`; **+125% cyclists** (175–401/day); OSM: 137 ways |
+| `WMCA-02` | WMCA (Coventry) | **Coundon Cycleway & Keresley Ext.** | `0216` (2018); Gov Target high propensity | 2022–mid-2025 | 4.25 | £2.20m+ | Coventry ACCs + VivaCity + `wmcycledata.com` |
+| `WMCA-03` | WMCA (Birmingham) | **A34 Perry Barr Cycleway Ext.** | `0216` (2018); Gov Target (+5.5% growth; 23/30 MCA) | Jul 2022 | 2.00 | £27.10m\* | Birmingham ACCs + `wmcycledata.com`; OSM: 78 ways |
+| `WMCA-04` | WMCA (Solihull) | **B4102 Blossomfield Rd Cycleway** | `0216` (2018); Gov Target (+6.5% shift; 22/30 MCA) | Early 2022 (kerbs Jul 2026) | 2.00 | £0.50m† | Solihull sensors + `wmcycledata.com`; **~+41% cycling**; OSM: 48 ways |
+| `WYCA-01` | WYCA (Leeds) | **Clay Pit Lane & Roseville Rd** | `0222` (2019); Go Dutch LSOA + CyIPT (732–878 flows) | Jun 2021 | 1.30 | £6.30m\* | Open Leeds ACCs (Data Mill North; ~+8% city-wide); OSM: 247 ways |
+| `D2N2-01` | EMCCA / D2N2 (Nottingham) | **Waterside Bridge** (River Trent) | `0019` (2021); Gov Target, Near Market, E-Bikes (BCR 1.36–8.05) | Jun 2026 | 0.09 | £18.00m | Nottingham VivaCity AI + ACCs (clean June 2026 step-change); OSM: 25 ways |
+| `D2N2-02` | EMCCA / D2N2 (Nottingham) | **Broadmarsh / Canal St & Maid Marian Way** | `0019` (2021); Gov Target, Near Market, E-Bikes | 2022–Sep 2025 | 1.80 | £28.90m\* | Nottingham VivaCity AI (40+ city sensors) + ACCs |
+| `PCC-01/02` | Portsmouth CC | **Eastern Rd Ph.1** & **Goldsmith Ave (E–W)** | `0086` (2020); Gov Target Equality (Rank =2nd & =6th) | Feb 2022 & Apr 2024 | 4.00 | £0.45m+ | Permanent Eastern Rd & city ACCs + DfT AADF |
+| `OXF-01` | Oxfordshire CC | **Kidlington Roundabout** (A4260) | `0029` (2022); Go Dutch (23%) & E-Bikes (28%) | Aug 2024 | 1.20 | £4.90m | Oxfordshire ACCs + VivaCity real-time tracker |
+| `CHE-01` | Cheshire East | **Wilmslow Manchester Rd Ph.1** (Route W1) | `0035` (2021); Gov Target (+177% Wilmslow) & Go Dutch | Mar 2026 | 1.20 | £1.97m | ATE ATF4 mandatory post-build ACC monitoring |
+
+: Flagship counter-ready post-2020 verified built cycling schemes originally prioritised using the Propensity to Cycle Tool (PCT) in English LCWIPs (excerpt of 11 flagship entries from the 18 verified built schemes across 10 LTAs; additional verified builds include `D2N2-03` Bennerley Viaduct, `D2N2-04` A612 Colwick, `WSX-01` A24 Worthing–Findon, `LCR-01` Wirral Fender Lane, `LCR-02` Halton Silver Jubilee Bridge, `ESX-01` Eastbourne Town Centre Ph.2, and `RDG-01` Reading Shinfield Road). \*Includes wider multimodal highway/public-realm package. †2026 permanent kerbing upgrade cost; initial 2022 build funded separately. {#tbl-postbuild}
+
+Crucially, early post-implementation monitoring on two flagship WMCA corridors already demonstrates large empirical ridership responses on PCT-prioritised builds: Coventry City Council and VivaCity AI optical sensor monitoring along the 6.0 km kerb-segregated **Binley Cycleway (`WMCA-01`)** recorded a **+125% increase in cyclists** (175 to 401 daily trips), while Solihull's **B4102 Blossomfield Road (`WMCA-04`)**—originally prioritised on a PCT forecast of +6.5% mode-shift growth—reported an approximate **+41% increase in cycling** following initial light segregation, triggering a £500,000 permanent concrete kerb upgrade in July 2026. Combined with brand-new openings equipped with continuous telemetry (Nottingham's £18m **Waterside Bridge** opened June 2026; Cheshire East's ATE ATF4-funded **Wilmslow Manchester Road** opened March 2026; Oxfordshire's **Kidlington Roundabout** opened August 2024; Leeds **Clay Pit Lane** on Data Mill North), these 18 schemes form an immediately evaluable national cohort of natural experiments.
+
+# Discussion
+
+## Policy Imperative: Fund Open Digital Public Infrastructure Alongside Capital
+
+Our central policy finding is stark in its public-finance arithmetic. Total DfT commissioning investment across four phases of PCT development from 2015 onward was **£497,000** [@lovelace2021refics], mirrored internationally by Transport Scotland's **£467,000** investment in `NPT Scotland` [@npt2024scotland; @wang2026corenet]. Yet in England alone, our audited corpus proves that the PCT is embedded in statutory LCWIPs across **63 Local Transport Authorities** governing **£427.2m** of historical ATF grants (2020–2025) and **£486.9m** of multi-year 2026–2030 settlements—representing **£914m** in direct active travel settlements (and over £1.5B when wider Transforming Cities Fund and City Region Sustainable Transport Settlements are included), a public R&D-to-capital leverage ratio exceeding **1,800:1 to 3,000:1**. Even if standardised open demand modelling improves capital allocation efficiency, prevents stranded assets, boosts scheme BCRs, or avoids duplicative consultancy baseline modelling by a conservative **1–2%**, the net return to taxpayers exceeds tens of millions of pounds.
+
+Equally important is **institutional equity across local authorities**. Our consultancy audit reveals that 69.7% of English main LCWIPs are authored externally by engineering consultancies or NGOs. Without an open, free, nationally consistent demand layer like the PCT, smaller shire counties, rural unitaries, and island councils (such as the Isles of Scilly, Cumberland, Westmorland & Furness, or Durham) face an acute analytical "postcode lottery" relative to well-resourced metropolitan transport executives [@nao2023activetravel; @lovelace2020open]. Open digital tools operate simultaneously as a **capability equaliser** for in-house officers, an **open standard** preventing black-box vendor lock-in across consultancies, and a **civic transparency layer** enabling residents and advocacy groups to scrutinise proposed corridors using the exact same spatial evidence available to planners.
+
+National transport ministries establishing multi-year active travel capital funds should therefore institutionalise **continuous revenue funding for open digital planning infrastructure**—typically 0.1–0.5% of total capital budgets—to maintain up-to-date multi-purpose demand data, street-level routing, and walking/multimodal layers rather than allowing national tools to decay against decadal censuses.
+
+## Local Consumer-GPU AI for Good in Transport Policy Evaluation
+
+From a methodological standpoint, our results challenge the prevailing assumption that large-scale AI policy synthesis requires expensive proprietary cloud APIs or hyperscale data-centre clusters. Running open-weights **`Qwen4-35B-A3B` (NVFP4)** and adaptive Vision OCR locally on a single consumer **NVIDIA GeForce RTX 5060 Ti (16 GB VRAM)** via Basalt processed **273 multi-hundred-page statutory plans (17,811 pages, 30 million characters)** in **3.48 hours** for **~£0.13 in electricity**, achieving **1.00 PCT F1**, **1.00 document-type accuracy**, and **98.6% verbatim quote verification**.
+
+Compared to commercial cloud pipelines—which in earlier iterations of this very project failed due to per-session rate caps and HTTP 402 credit exhaustion after just 4 documents—local consumer-GPU AI delivers four decisive public-interest advantages aligned with "AI for Good" governance:
+
+1. **Full Scientific Reproducibility & Sovereignty:** Pinned model weights, deterministic JSON-schema grammar decoding, local PDF/SQLite archival, and zero third-party API deprecation directly answer @ollion2024dangers and @peng2011. Public agencies can even audit unpublished or draft statutory plans without transmitting sensitive material to external cloud vendors.
+2. **Negligible Marginal Cost & Carbon Footprint:** At ~0.515 kWh for an entire national sweep of 273 statutory plans, continuous annual monitoring across England, Scotland, Ireland, Portugal, and Norway becomes routine rather than a multi-year funded research project.
+3. **Auditability Through Verbatim Grounding & Disagreement Flagging:** Pairing strict structured schemas with automated verbatim quote checks (503/510 verified) and regex cross-checking satisfies @pangakis2025humans's requirement for verifiable human-in-the-loop oversight.
+4. **Transferable Engineering Guardrails:** Our forensic audit (@tbl-forensic-audit) yields four concrete guardrails for any policy-AI workflow: (i) **never key caches by mutable integer indices** (always hash content/URLs via SHA-256); (ii) **never skip LLM passes with narrow regex pre-filters** (which erased 100% of non-PCT tool intelligence in the legacy pipeline); (iii) **never truncate long statutory PDFs blindly** (which caused verified false negatives at char 224,678); and (iv) **always verify `%PDF-` magic bytes, multi-column reading order (`sort=False`), and PUA/scan OCR triggers** before text extraction.
+
+## Towards Causal Post-Build Evaluation of Open Planning Tools
+
+While this study establishes national policy adoption, practitioner critique, funding alignment, and 18 verified post-2020 built schemes, proving *causal* behavioural and safety impacts across the full chain—from open tool $\rightarrow$ statutory plan $\rightarrow$ capital funding $\rightarrow$ built infrastructure $\rightarrow$ cycling uptake and casualty reduction—requires integrating five analytical pillars [@lovelace2021open]:
+
+1. **Pillar 1 — Audited Policy Depth & Critical Engagement (Implemented here):** Verbatim-grounded 0–4 functional depth, tool ecosystems, and practitioner limitation tracking across all 78 LTAs.
+2. **Pillar 2 — Comparative Tool Counterfactuals (Implemented here):** Quantifying complementarity with LTN 1/20, WRAT, RST, Strava Metro, and AMAT, while identifying bespoke-model counterfactuals (`Greater London`, `Sheffield WWCIP`, `GMCA`).
+3. **Pillar 3 — Normalised Econometric Funding Models (Next Step):** Linking our 78-LTA panel to ONS mid-year population estimates, DEFRA rural–urban classifications, IMD 2019 deprivation scores, baseline cycling/hilliness, and ATE 2023/2025 Capability Ratings [@ate2025capability] to estimate per-capita lagged panel regressions ($\log(\text{ATF\_per\_capita}_{i,t})$ on lagged $\text{PCT\_Depth}_{i,t-1}$ and controls) and test spatial allocative equity against latent `Go Dutch` demand [@woodcock2021health].
+4. **Pillar 4 — Spatio-Temporal Infrastructure Tracking via OSM History (`ohsome` / OSHDB):** Exploiting HeiGIT's `ohsome` API [@raifer2019oshdb; @ferster2020osm] across annual 2017–2026 snapshots of physically segregated cycleways (`highway=cycleway`, `cycleway=track`, `segregated=yes`, excluding paint-only lanes) to compute an LTA-level **PCT-to-Ground Alignment Ratio** testing whether Depth 3–4 authorities build disproportionately more LTN 1/20-compliant kilometres along top-decile PCT corridors (controlling for OSM mapper-activity trends).
+5. **Pillar 5 — Quasi-Experimental Ridership & Safety Evaluation:** Extending natural-experiment designs from the UK iConnect study [@goodman2014iconnect], Outer London Mini-Hollands [@aldred2019minihollands; @aldred2021outerlondon], Glasgow cycleways [@hong2020glasgow], and European COVID pop-up lanes [@kraus2021provisional] via **staggered Difference-in-Differences** [@callaway2021did] and **Synthetic Control Methods** [@abadie2021synthetic] applied to permanent ACC/VivaCity telemetry, DfT AADF counts, lockdown-adjusted Census/Active Lives mode shares, and `stats19` pedal-cyclist KSI casualty rates [@lovelace2019stats19] across our Tier-1 counter-ready cohort (Coventry Binley, Solihull Blossomfield, Leeds Clay Pit Lane, Nottingham Waterside Bridge, Oxfordshire Kidlington, Portsmouth Eastern Road, and Cheshire East Wilmslow).
+
+## Limitations and Future Work
+
+Four limitations warrant transparent acknowledgement. First, **10 live council backfill PDFs** (9 HTTP 403 WAF-gated files—including adopted summaries for Portsmouth, Salisbury, Trowbridge, Lancaster, Horsham, Leicestershire, and BCP technical appendices—plus 1 SSL connection error) could not be fetched by automated HTTP clients without bypassing bot protections; respecting access controls, we excluded them from automated ingestion and flagged them explicitly. Second, **2 of 78 English LTAs** (`Blackpool` standalone and `North Lincolnshire`) lacked extractable documents in this release, and several LTAs (e.g., `Tees Valley CA`, `Staffordshire`) had only executive summaries or main reports without technical GIS annexes—meaning true national PCT adoption is likely slightly higher than our conservative 82.9% assessed-LTA floor. Third, our **18 verified post-2020 built schemes** establish clear documentary attribution and physical delivery across 10 LTAs, but do not yet constitute a national census of all built LCWIP schemes or a causal counterfactual estimate of what would have been built absent the PCT; executing the `ohsome` historical diff and staggered DiD counter analysis above is our immediate next research phase. Fourth, extending this exact local-GPU synthesis pipeline to **Scotland (32 LAs)**, **Ireland (31 LAs)**, **Portugal (18 Lisbon municipalities)**, and **Norway** will enable cross-national comparative evaluation of second-generation open planning tools (`NPT`, `CRUSE`, `biclaR`).
+
+# Conclusion
+
+This study demonstrates how combining open-source transport planning tools with reproducible, low-energy local-GPU AI transforms both active travel policy delivery and public policy evaluation. Auditing **273 English statutory active travel documents (17,811 pages)** across **76 of 78 Local Transport Authorities** on a single consumer **NVIDIA GeForce RTX 5060 Ti** GPU in **3.48 hours** for **~£0.13 in electricity** (with **98.6% verbatim quote verification**), we show that the open-source Propensity to Cycle Tool has become deeply institutionalised across England: **82.9% of assessed LTAs** (**87.3% of LCWIP-holding LTAs**) adopt the PCT, **92.1% of adopters** embed it substantively in spatial network design or multi-criteria prioritisation, and **£914m** across historical (2020–2025) and multi-year (2026–2030) active travel settlements flows through PCT-adopting authorities. Equally important, **618 extracted practitioner critiques** across 54 LTAs directly steered second-generation open tools (`odjitter`, `ActDev`, `CRUSE`, `biclaR`, and `Corenet`/NPT), while direct post-build verification confirms **18 PCT-prioritised schemes (~31.75 km, £109.31m)** physically opened across 10 LTAs since February 2021—with early counter telemetry already documenting +41% to +125% ridership increases.
+
+Three actionable recommendations follow for transport ministries, funding agencies, and researchers:
+
+1. **Co-fund open digital planning tools alongside every national capital programme:** Dedicating a modest fraction (<0.5%) of active travel capital budgets to maintained, open-source spatial tools levels local-authority analytical capability, reduces consultancy lock-in, and de-risks hundreds of millions in infrastructure expenditure.
+2. **Invest in continuous multi-purpose, multimodal, and walking-inclusive data updates:** Directly addressing the top practitioner critiques documented in English LCWIPs requires updating open tools beyond static commute censuses to cover everyday utility trips, future housing allocations, rural corridors, bike–transit integration, and pedestrian network demand.
+3. **Adopt reproducible local-GPU AI with verbatim grounding for ongoing policy accountability:** Public bodies and researchers can audit statutory local plans continuously, transparently, and sovereignly on modest consumer hardware—provided pipelines enforce content-addressed provenance, zero regex skipping, adaptive OCR, and human-verified benchmarking.
+
+# Statements {.unnumbered}
+
+## CRediT Author Contribution Statement {.unnumbered}
+
+**Robin Lovelace:** Conceptualisation, Methodology, Supervision, Writing – review & editing, Funding acquisition. **Tom Auer:** Investigation, Data curation, Writing – review & editing. **Christopher Rushton:** Methodology, Software, Validation, Writing – review & editing. **Maymon Thetkhine:** Data curation, Investigation, Validation, Writing – review & editing. *(Draft author roles pending final co-author sign-off.)*
+
+## Data and Code Availability {.unnumbered}
+
+All refactored pipeline source code (`lcwip_pipeline`), Pydantic schemas, controlled OCR/LLM benchmark harnesses (`bench_ocr.py`, `bench_llm.py`, `gold_standard.json`), verified backfill manifests, analysis-ready CSV/JSON exports (`documents_extracted.csv`, `lta_summary.csv`, `tools_ecosystem.csv`, `pct_limitations.csv`, `priority_corridors.csv`, `verified_built_schemes.csv`), and figure-generation scripts are openly archived at `https://github.com/itsleeds/ics` (to be minted with a persistent Zenodo DOI upon publication).
+
+## Declaration of Generative AI and AI-Assisted Technologies {.unnumbered}
+
+**AI as Research Methodology:** Open-weights local language and vision-language models (`Qwen/Qwen4-35B-A3B` NVFP4 and Q8 served locally via Basalt on an NVIDIA GeForce RTX 5060 Ti) were used as an integral empirical data-extraction instrument for structured parsing and Vision OCR of the 273 statutory policy documents. All prompts, Pydantic schemas, hardware telemetry, 10-document Gold Standard benchmarks, regex disagreement audits, and automated verbatim quote grounding rates (98.6%) are fully documented in Sections 3–4 and archived in the public repository. **AI in Manuscript Preparation:** AI-assisted coding and drafting tools were used to assist software refactoring, pipeline validation, and manuscript structuring under direct researcher supervision; all empirical numbers, citations, tables, and conclusions were verified programmatically against source files and remain the sole responsibility of the authors.
+
+## Declaration of Competing Interests {.unnumbered}
+
+Robin Lovelace is the lead developer of the open-source Propensity to Cycle Tool (PCT) and co-author of several successor open-source tools evaluated in this paper (`stplanr`, `odjitter`, `ActDev`, `CRUSE`, `biclaR`, `Corenet`/NPT), and has held advisory/research engagements with Active Travel England and national transport agencies. To mitigate developer confirmation bias, this study relies exclusively on openly archived third-party statutory documents, uses deterministic verbatim quote grounding (98.6% verified), explicitly extracts and foregrounds 618 practitioner-documented limitations of the PCT, retains non-built and non-adopting counter-examples, and cautions explicitly against un-normalised causal claims linking tool adoption to capital allocations.
 
 # References {.unnumbered}
 

@@ -28,4 +28,27 @@ site_libs/
 *.json
 .DS_Store
 
+# Refactored local-GPU pipeline heavy artifacts
+pipeline/.venv/
+pipeline/.pytest_cache/
+pipeline/src/*.egg-info/
+pipeline/data/raw_backfill/
+pipeline/data/parsed/
+pipeline/data/extracted/
+pipeline/data/lcwip.db*
 
+# Track lightweight reproducible manifests, benchmarks, and aggregated exports
+!pipeline/benchmarks/*.csv
+!pipeline/benchmarks/*.json
+!pipeline/data/backfill_urls.json
+!pipeline/data/backfill_urls.csv
+!pipeline/data/verified_built_schemes.json
+!pipeline/data/verified_built_schemes.csv
+!pipeline/data/exports/*.csv
+!pipeline/data/exports/*.json
+
+
+
+
+**/__pycache__/
+*.pyc
