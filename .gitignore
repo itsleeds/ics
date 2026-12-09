@@ -35,6 +35,7 @@ pipeline/src/*.egg-info/
 pipeline/data/raw_backfill/
 pipeline/data/parsed/
 pipeline/data/extracted/
+pipeline/data/external/
 pipeline/data/lcwip.db*
 
 # Track lightweight reproducible manifests, benchmarks, and aggregated exports
@@ -46,6 +47,8 @@ pipeline/data/lcwip.db*
 !pipeline/data/verified_built_schemes.csv
 !pipeline/data/exports/*.csv
 !pipeline/data/exports/*.json
+!pipeline/data/econometrics/*.csv
+!pipeline/data/econometrics/*.json
 
 
 
